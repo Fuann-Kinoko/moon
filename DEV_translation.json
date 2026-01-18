@@ -991,7 +991,7 @@
     "label": "zukan40",
     "id": "39",
     "text": "【フリップ】[n]電話の音が大好き。夜行性。[n]サクリファイス・アニマルズのメンバー。",
-    "translation": "【菲利普】[n]超爱电话铃声。夜行性。[n]「牺牲动物」乐队成员。"
+    "translation": "【菲利普】[n]超爱电话铃声。夜行性。[n]「牺牲动」」乐队成员。"
   },
   {
     "file": "monster.c",
@@ -8439,7 +8439,7 @@
     "label": "message202",
     "id": "202",
     "text": "パパスの本",
-    "translation": "帕帕斯的绘本"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
@@ -28739,7 +28739,7 @@
     "label": "message13",
     "id": "13",
     "text": "ムーンワールドの地質学",
-    "translation": "月世界地质学"
+    "translation": "月球世界地质学"
   },
   {
     "file": "syuh_str.c",
@@ -28781,7 +28781,7 @@
     "label": "message19",
     "id": "19",
     "text": "実験プラント観察日誌[n]シュタイン・ヘイガー著[p]地水の年　七月　山びこの日　[n]実験プラント完成、ＴＲー０型[n]をプラントに投入。　　　　　[p]大河の年　十月　　三日月の日[n]ＴＲーＧ０～１５を投入。プラ[n]ント内の周期行動を観測開始。[p]滝壷の年　四月　ネカの日　　[n]Ｌ１を投入。プラント内に変化[n]をもたらす実験を試みるが失敗",
-    "translation": "实验工厂观察日志[n]施泰因・黑格 著[p]地水之年　七月　　山响之日　[n]实验工厂完工，将ＴＲー０型投[n]入工厂。　　　　　　　　　　[p]大河之年　十月　　新月之日　[n]投入ＴＲーＧ０～１５。开始观[n]测其周期性行为。　　　　　　[p]瀑布之年　四月　　才贝之日　[n]投入Ｌ１。尝试进行实验，测试[n]是否为工厂带来变化。失败。　"
+    "translation": "实验工厂观察日志[n]施泰因·黑格 著[p]地水之年　七月　　山响之日　[n]实验工厂完工，将ＴＲー０型投[n]入工厂。　　　　　　　　　　[p]大河之年　十月　　新月之日　[n]投入ＴＲーＧ０～１５。开始观[n]测其周期性行为。　　　　　　[p]瀑布之年　四月　　才贝之日　[n]投入Ｌ１。尝试进行实验，测试[n]是否为工厂带来变化。失败。　"
   },
   {
     "file": "syuh_str.c",
@@ -28816,7 +28816,7 @@
     "label": "message24",
     "id": "24",
     "text": "世の為！？[p]人の為！？[p]ぬわ～っ！[n]偽善者のセリフに[n]虫ずが走るわい！[p]あっちも偽善者[n]こっちも偽善者[n]きィィィィィィィィィ[p]いくら王様の提案とはいえ[n]わしはお前をパイロットとして[n]認めたわけではないからな！[p]お前はたんに[n]パイロット候補である！[p]見習いである[n]弟子である[n]青にさいであ～る[p]ロケットに乗りたいなら[n]残っている開発作業を[n]手伝うのであ～る！[p]んじゃま、説明するから[n]よく聞けい！[p]ヘイガーグラフィーオン！",
-    "translation": "为了世界！？[p]为了人们！？[p]恶心至极！[n]这种伪善者的台词[n]起死我的鸡皮疙瘩了！[p]那边也是伪善者[n]这边也是伪善者[n]烦死了ーー！[p]就算是国王陛下如此提议[n]吾辈可没承认你能当[n]什么飞行员啊！[p]你只不过是[n]飞行员的候选人而已！[p]是学徒[n]是弟子[n]是菜鸟啊ーー！[p]想坐火箭的话[n]就去帮忙完成[n]剩下的开发工作！[p]好了，吾辈来解释[n]你仔细听着！[p]黑格图形演示　ＯＮ！"
+    "translation": "为了世界！？[p]为了人们！？[p]恶心至极！[n]这种伪善者的台词[n]起死我的鸡皮疙瘩了！[p]那边也是伪善者[n]这边也是伪善者[n]烦死了ーー！[p]就算是国王陛下如此提议[n]吾辈可没承认你能当[n]什么飞行员啊！[p]你只不过是[n]飞行员的候选人而已！[p]是学徒[n]是弟子[n]是菜鸟啊ーー！[p]想坐火箭的话[n]就去帮忙完成[n]剩下的开发工作！[p]好了，我来解释[n]你仔细听着！[p]黑格图形演示　ＯＮ！"
   },
   {
     "file": "syuh_str.c",
@@ -28830,7 +28830,7 @@
     "label": "message26",
     "id": "26",
     "text": "これから言う開発資材を[n]集めてくるのだっ！",
-    "translation": "把吾辈接下来要说的[n]开发材料都收集回来！"
+    "translation": "把我接下来要说的[n]开发材料都收集回来！"
   },
   {
     "file": "syuh_str.c",
@@ -28949,7 +28949,7 @@
     "label": "message43",
     "id": "43",
     "text": "お～ま～え～は～[p]ボケナスかぁ～[p]お前が何にも持ってこんのに[n]開発が進むはずなかろう！[p]ゴミでも何でも持ってきてみろ！[p]吾輩は天才であるからして[n]インスピレーションで[n]問題解決であ～る",
-    "translation": "你～这～个～[p]大蠢猪啊～！[p]你什么都不拿来[n]开发怎么可能推进！[p]就算是垃圾也好[n]什么也好[n]都拿过来试试！[p]吾辈可是天才[n]靠灵感[n]就能解决所有问题！"
+    "translation": "你～这～个～[p]大蠢猪啊～！[p]你什么都不拿来[n]开发怎么可能推进！[p]就算是垃圾也好什么也好都拿来试试！[p]吾辈可是天才[n]靠灵感[n]就能解决所有问题！"
   },
   {
     "file": "syuh_str.c",
@@ -29040,14 +29040,14 @@
     "label": "message56",
     "id": "56",
     "text": "解読成功[p]これはムーンワールドで[n]奇盤と呼ばれている[n]古代の石板です[p]何かの隠し場所が[n]記されているようです[p]しかし、それ以上は[n]解読できません",
-    "translation": "解密成功[p]这是月世界中[n]被称为奇盘的[n]古代石板[p]上面似乎记载着[n]某个隐藏地点。[p]但除此之外[n]无法进一步解密"
+    "translation": "解密成功[p]这是月球世界中[n]被称为奇盘的[n]古代石板[p]上面似乎记载着[n]某个隐藏地点。[p]但除此之外[n]无法进一步解密"
   },
   {
     "file": "syuh_str.c",
     "label": "message57",
     "id": "57",
     "text": "解読成功[p]これはムーンワールドで[n]奇盤と呼ばれている[n]古代の石板です[p]何かの隠し場所が[n]記されているようです[p]しかし、それ以上は[n]解読できません",
-    "translation": "解密成功[p]这是月世界中[n]被称为奇盘的[n]古代石板[p]上面似乎记载着[n]某个隐藏地点。[p]但除此之外[n]无法进一步解密"
+    "translation": "解密成功[p]这是月球世界中[n]被称为奇盘的[n]古代石板[p]上面似乎记载着[n]某个隐藏地点。[p]但除此之外[n]无法进一步解密"
   },
   {
     "file": "syuh_str.c",
@@ -29082,7 +29082,7 @@
     "label": "message62",
     "id": "62",
     "text": "ふん！[p]言っておくが、わしは[n]お前に助けられたなどと[n]思っとらんからなっ！[p]研究のじゃまであ～る[n]きィィィィィィ",
-    "translation": "哼！[p]先说清楚，吾辈可没[n]觉得是被你给救了！[p]你只是在打扰[n]吾辈的研究而已～～"
+    "translation": "哼！[p]先说清楚，吾辈可没[n]觉得是被你[n]帮助了！[p]你只是在打扰[n]吾辈的研究而已～～"
   },
   {
     "file": "syuh_str.c",
@@ -29110,7 +29110,7 @@
     "label": "message66",
     "id": "66",
     "text": "何だそれは？[p]研究のじゃまであ～る[n]きィィィィィィ",
-    "translation": "那是什么？[p]别打扰吾辈的研究[n]烦死了！"
+    "translation": "那是什么？[p]别打扰我的研究[n]烦死了！"
   },
   {
     "file": "syui_str.c",
@@ -29789,14 +29789,14 @@
     "label": "message01",
     "id": "1",
     "text": "はじめまして、ロボ町長です[n]",
-    "translation": "初次见面，我是机器人镇长[n]"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message02",
     "id": "2",
     "text": "次期町長もこの私を！",
-    "translation": "下一届镇长也请支持我！"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
@@ -29873,49 +29873,49 @@
     "label": "message13",
     "id": "13",
     "text": "私たちは、リーマングループＡとよばれています",
-    "translation": "我们是　班人集团Ａ"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message14",
     "id": "14",
     "text": "私たちは、リーマングループＡとよばれています",
-    "translation": "我们是　班人集团Ａ"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message15",
     "id": "15",
     "text": "私たちは、リーマングループＡとよばれています",
-    "translation": "我们是　班人集团Ａ"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message16",
     "id": "16",
     "text": "俺たちは、リーマン　グループＡとよばれてんだ",
-    "translation": "我们是　班人集团Ａ"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message17",
     "id": "17",
     "text": "毎日、仕事におわれています",
-    "translation": "每天都被工作缠身"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message18",
     "id": "18",
     "text": "ローンの返済におわれています",
-    "translation": "每天都被贷款催收缠身"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message19",
     "id": "19",
     "text": "決して、スパイではありません",
-    "translation": "我们绝对不是间谍"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
@@ -29999,21 +29999,21 @@
     "label": "message31",
     "id": "31",
     "text": "私たちは、リーマン　グループＢとよばれています",
-    "translation": "我们是　班人集团Ｂ"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message32",
     "id": "32",
     "text": "私たちは、リーマン　グループＢとよばれています",
-    "translation": "我们是　班人集团Ｂ"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message33",
     "id": "33",
     "text": "私たちは、リーマン　グループＢとよばれています",
-    "translation": "我们是　班人集团Ｂ"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
@@ -30062,42 +30062,42 @@
     "label": "message40",
     "id": "40",
     "text": "私たちは、リーマン　グループＣとよばれています",
-    "translation": "我们是　班人集团Ｃ"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message41",
     "id": "41",
     "text": "私たちは、リーマン　グループＣとよばれています",
-    "translation": "我们是　班人集团Ｃ"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message42",
     "id": "42",
     "text": "私たちは、リーマン　グループＣとよばれています",
-    "translation": "我们是　班人集团Ｃ"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message43",
     "id": "43",
     "text": "私の年収は１００００ネカです",
-    "translation": "我的年收入是１００００才贝"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message44",
     "id": "44",
     "text": "私には趣味はありません",
-    "translation": "我没有任何爱好"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message45",
     "id": "45",
     "text": "私に過労死はありません",
-    "translation": "我可不会过劳死"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
@@ -30125,42 +30125,42 @@
     "label": "message49",
     "id": "49",
     "text": "私たちは、リーマン　グループＤとよばれています",
-    "translation": "我们是　班人集团Ｄ"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message50",
     "id": "50",
     "text": "私たちは、リーマン　グループＤとよばれています",
-    "translation": "我们是　班人集团Ｄ"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message51",
     "id": "51",
     "text": "私たちは、リーマン　グループＤとよばれています",
-    "translation": "我们是　班人集团Ｄ"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message52",
     "id": "52",
     "text": "ロボットですよ",
-    "translation": "我们是机器人"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message53",
     "id": "53",
     "text": "人間ではありませんよ",
-    "translation": "我们不是人类"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message54",
     "id": "54",
     "text": "心？・・・・どうですかね？",
-    "translation": "心？・・・・这个嘛，谁知道呢？"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
@@ -30223,7 +30223,7 @@
     "label": "message01",
     "id": "1",
     "text": "はじめまして、ロボ町長です",
-    "translation": "初次见面，我是机器人镇长"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
@@ -30244,7 +30244,7 @@
     "label": "message04",
     "id": "4",
     "text": "あなた、人間じゃないわね。[n]・・私は、レディ・テクノ[n]よろしく",
-    "translation": "你看起来不是人类呢。[n]・・我是科技女士[n]你好"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
@@ -30258,7 +30258,7 @@
     "label": "message06",
     "id": "6",
     "text": "これからはロボットの時代よ",
-    "translation": "今后是机器人的时代哦"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
@@ -30272,14 +30272,14 @@
     "label": "message08",
     "id": "8",
     "text": "はじめまして、サイケです",
-    "translation": "初次见面，我是赛克"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message09",
     "id": "9",
     "text": "クラブは夜営業してます",
-    "translation": "夜间运营着俱乐部"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
@@ -30307,42 +30307,42 @@
     "label": "message13",
     "id": "13",
     "text": "私たちは、リーマン　グループＡとよばれています",
-    "translation": "我们是　班人集团Ａ"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message14",
     "id": "14",
     "text": "私たちは、リーマン　グループＡとよばれています",
-    "translation": "我们是　班人集团Ａ"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message15",
     "id": "15",
     "text": "私たちは、リーマン　グループＡとよばれています",
-    "translation": "我们是　班人集团Ａ"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message16",
     "id": "16",
     "text": "毎日、仕事におわれています",
-    "translation": "每天都被工作缠身"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message17",
     "id": "17",
     "text": "ローンの返済におわれています",
-    "translation": "每天都被贷款催收缠身"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message18",
     "id": "18",
     "text": "決して、スパイではありません",
-    "translation": "我们绝对不是间谍"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
@@ -30370,42 +30370,42 @@
     "label": "message22",
     "id": "22",
     "text": "私たちは、リーマン　グループＢとよばれています",
-    "translation": "我们是　班人集团Ｂ"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message23",
     "id": "23",
     "text": "私たちは、リーマン　グループＢとよばれています",
-    "translation": "我们是　班人集团Ｂ"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message24",
     "id": "24",
     "text": "私たちは、リーマン　グループＢとよばれています",
-    "translation": "我们是　班人集团Ｂ"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message25",
     "id": "25",
     "text": "恐喝ですか？",
-    "translation": "你是来恐吓的吗？"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message26",
     "id": "26",
     "text": "勧誘ですか？",
-    "translation": "你是来推销的吗？"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message27",
     "id": "27",
     "text": "聞き込みですか？",
-    "translation": "你是来打听消息的吗？"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
@@ -30433,42 +30433,42 @@
     "label": "message31",
     "id": "31",
     "text": "私たちは、リーマン　グループＣとよばれています",
-    "translation": "我们是　班人集团Ｃ"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message32",
     "id": "32",
     "text": "私たちは、リーマン　グループＣとよばれています",
-    "translation": "我们是　班人集团Ｃ"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message33",
     "id": "33",
     "text": "私たちは、リーマン　グループＣとよばれています",
-    "translation": "我们是　班人集团Ｃ"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message34",
     "id": "34",
     "text": "私の年収は１００００ネカです",
-    "translation": "我的年收入是１００００才贝"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message35",
     "id": "35",
     "text": "私には趣味はありません",
-    "translation": "我没有任何爱好"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message36",
     "id": "36",
     "text": "私に過労死はありません",
-    "translation": "我可不会过劳死"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
@@ -30517,49 +30517,49 @@
     "label": "message43",
     "id": "43",
     "text": "私たちは、リーマン　グループＤとよばれています",
-    "translation": "我们是　班人集团Ｄ"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message44",
     "id": "44",
     "text": "私たちは、リーマン　グループＤとよばれています",
-    "translation": "我们是　班人集团Ｄ"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message45",
     "id": "45",
     "text": "私たちは、リーマン　グループＤとよばれています",
-    "translation": "我们是　班人集团Ｄ"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message46",
     "id": "46",
     "text": "ロボットですよ",
-    "translation": "我们是机器人"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message47",
     "id": "47",
     "text": "人間ではありませんよ",
-    "translation": "我们不是人类"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message48",
     "id": "48",
     "text": "心？・・・・どうですかね？",
-    "translation": "心？・・・・这个嘛，谁知道呢？"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message49",
     "id": "49",
     "text": "エントランスに行きますか？",
-    "translation": "要去入口吗？"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
@@ -30580,7 +30580,7 @@
     "label": "message52",
     "id": "52",
     "text": "営業時間　夜から朝まで[n]定休日　太陽の日[z8]",
-    "translation": "营业时间　夜晚至早晨[n]休息日　太阳之日[z8]"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
@@ -30636,21 +30636,21 @@
     "label": "message06",
     "id": "6",
     "text": "あなた、人間じゃないわね。[n]・・私、レディ・テクノ",
-    "translation": "你看起来不是人类呢。[n]・・你好，我是科技女士"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message07",
     "id": "7",
     "text": "別に用はないんでしょ。",
-    "translation": "有什么事么？"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message08",
     "id": "8",
     "text": "これからはロボットの時代よ",
-    "translation": "今后是机器人的时代哦"
+    "translation": ""
   },
   {
     "file": "club_str.c",
@@ -30748,14 +30748,14 @@
     "label": "message22",
     "id": "22",
     "text": "私、サイケといいます[n]クラブで働いています",
-    "translation": "我叫赛克[n]在俱乐部工作"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message23",
     "id": "23",
     "text": "サクリファイス・アニマルズは[n]メンバー６名が揃っていないので[n]ライブを延期しています",
-    "translation": "由于牺牲动物乐队[n]６名成员没有找齐[n]Ｌｉｖｅ只能被迫延期了"
+    "translation": ""
   },
   {
     "file": "club_str.c",
@@ -30818,7 +30818,7 @@
     "label": "message32",
     "id": "32",
     "text": "サクリファイス・アニマルズ",
-    "translation": "牺牲动物乐队"
+    "translation": ""
   },
   {
     "file": "club_str.c",
@@ -30923,42 +30923,42 @@
     "label": "message47",
     "id": "47",
     "text": "私たちは、リーマン　グループＡとよばれています",
-    "translation": "我们是　班人集团Ａ"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message48",
     "id": "48",
     "text": "私たちは、リーマン　グループＡとよばれています",
-    "translation": "我们是　班人集团Ａ"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message49",
     "id": "49",
     "text": "私たちは、リーマン　グループＡとよばれています",
-    "translation": "我们是　班人集团Ａ"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message50",
     "id": "50",
     "text": "毎日、仕事におわれています",
-    "translation": "每天都被工作缠身"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message51",
     "id": "51",
     "text": "ローンの返済におわれています",
-    "translation": "每天都被贷款催收缠身"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message52",
     "id": "52",
     "text": "決して、スパイではありません",
-    "translation": "我们绝对不是间谍"
+    "translation": ""
   },
   {
     "file": "club_str.c",
@@ -30986,21 +30986,21 @@
     "label": "message56",
     "id": "56",
     "text": "私たちは、リーマン　グループＢとよばれています",
-    "translation": "我们是　班人集团Ｂ"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message57",
     "id": "57",
     "text": "私たちは、リーマン　グループＢとよばれています",
-    "translation": "我们是　班人集团Ｂ"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message58",
     "id": "58",
     "text": "私たちは、リーマン　グループＢとよばれています",
-    "translation": "我们是　班人集团Ｂ"
+    "translation": ""
   },
   {
     "file": "club_str.c",
@@ -31049,42 +31049,42 @@
     "label": "message65",
     "id": "65",
     "text": "私たちは、リーマン　グループＤとよばれています",
-    "translation": "我们是　班人集团Ｄ"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message66",
     "id": "66",
     "text": "私たちは、リーマン　グループＤとよばれています",
-    "translation": "我们是　班人集团Ｄ"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message67",
     "id": "67",
     "text": "私たちは、リーマン　グループＤとよばれています",
-    "translation": "我们是　班人集团Ｄ"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message68",
     "id": "68",
     "text": "ロボットですよ",
-    "translation": "我们是机器人"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message69",
     "id": "69",
     "text": "人間ではありませんよ",
-    "translation": "我们不是人类"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message70",
     "id": "70",
     "text": "心？・・・・どうですかね？",
-    "translation": "心？・・・・这个嘛，谁知道呢？"
+    "translation": ""
   },
   {
     "file": "club_str.c",
@@ -31287,14 +31287,14 @@
     "label": "message01",
     "id": "1",
     "text": "はじめまして、ロボ町長です",
-    "translation": "初次见面，我是机器人镇长"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message02",
     "id": "2",
     "text": "次期町長もこの私を！",
-    "translation": "下一届镇长也请支持我！"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
@@ -31308,21 +31308,21 @@
     "label": "message04",
     "id": "4",
     "text": "あなた、人間じゃないわね。[n]・・私は、レディ・テクノ",
-    "translation": "你看起来不是人类呢。[n]・・你好，我是科技女士"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message05",
     "id": "5",
     "text": "別に用はないんでしょ。",
-    "translation": "有什么事么？"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message06",
     "id": "6",
     "text": "これからはロボットの時代よ",
-    "translation": "今后是机器人的时代哦"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
@@ -31336,42 +31336,42 @@
     "label": "message08",
     "id": "8",
     "text": "ワタシノシゴトハ[n]ジュウデンデス",
-    "translation": "我的工作是[n]充电"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message09",
     "id": "9",
     "text": "ナニカ　ゴヨウデスカ",
-    "translation": "请问有[n]什么事吗"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message10",
     "id": "10",
     "text": "何もない",
-    "translation": "没什么事"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message11",
     "id": "11",
     "text": "きみの名前は？",
-    "translation": "你的名字是？"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message12",
     "id": "12",
     "text": "ロビ　デス",
-    "translation": "我叫　罗比"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message13",
     "id": "13",
     "text": "（＊＊）！",
-    "translation": "（＊＊）！"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
@@ -31385,14 +31385,14 @@
     "label": "message15",
     "id": "15",
     "text": "はじめまして、サイケです",
-    "translation": "初次见面，我是赛克"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message16",
     "id": "16",
     "text": "ぜひクラブに来てください[n]真ん中のエレベータにのれば[n]すぐです[p]尚、営業は夜のみ[n]太陽の日[z8]は休みです",
-    "translation": "一定要来我的俱乐部哦[n]乘坐正中间的电梯[n]马上就能到[p]另外，营业时间仅限夜晚[n]太阳之日[z8]休息"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
@@ -31420,42 +31420,42 @@
     "label": "message20",
     "id": "20",
     "text": "私たちは、リーマン　グループＡとよばれています",
-    "translation": "我们是　班人集团Ａ"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message21",
     "id": "21",
     "text": "私たちは、リーマン　グループＡとよばれています",
-    "translation": "我们是　班人集团Ａ"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message22",
     "id": "22",
     "text": "私たちは、リーマン　グループＡとよばれています",
-    "translation": "我们是　班人集团Ａ"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message23",
     "id": "23",
     "text": "毎日、仕事におわれています",
-    "translation": "每天都被工作缠身"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message24",
     "id": "24",
     "text": "ローンの返済におわれています",
-    "translation": "每天都被贷款催收缠身"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message25",
     "id": "25",
     "text": "決して、スパイではありません",
-    "translation": "我们绝对不是间谍"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
@@ -31483,42 +31483,42 @@
     "label": "message29",
     "id": "29",
     "text": "私たちは、リーマン　グループＢとよばれています",
-    "translation": "我们是　班人集团Ｂ"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message30",
     "id": "30",
     "text": "私たちは、リーマン　グループＢとよばれています",
-    "translation": "我们是　班人集团Ｂ"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message31",
     "id": "31",
     "text": "私たちは、リーマン　グループＢとよばれています",
-    "translation": "我们是　班人集团Ｂ"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message32",
     "id": "32",
     "text": "恐喝ですか？",
-    "translation": "你是来恐吓的吗？"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message33",
     "id": "33",
     "text": "勧誘ですか？",
-    "translation": "你是来推销的吗？"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message34",
     "id": "34",
     "text": "聞き込みですか？",
-    "translation": "你是来打听消息的吗？"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
@@ -31546,42 +31546,42 @@
     "label": "message38",
     "id": "38",
     "text": "私たちは、リーマン　グループＣとよばれています",
-    "translation": "我们是　班人集团Ｃ"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message39",
     "id": "39",
     "text": "私たちは、リーマン　グループＣとよばれています",
-    "translation": "我们是　班人集团Ｃ"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message40",
     "id": "40",
     "text": "私たちは、リーマン　グループＣとよばれています",
-    "translation": "我们是　班人集团Ｃ"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message41",
     "id": "41",
     "text": "私の年収は１００００ネカです",
-    "translation": "我的年收入是１００００才贝"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message42",
     "id": "42",
     "text": "私には趣味はありません",
-    "translation": "我没有任何爱好"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message43",
     "id": "43",
     "text": "私に過労死はありません",
-    "translation": "我可不会过劳死"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
@@ -31609,56 +31609,56 @@
     "label": "message47",
     "id": "47",
     "text": "私たちは、リーマン　グループＤとよばれています",
-    "translation": "我们是　班人集团Ｄ"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message48",
     "id": "48",
     "text": "私たちは、リーマン　グループＤとよばれています",
-    "translation": "我们是　班人集团Ｄ"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message49",
     "id": "49",
     "text": "私たちは、リーマン　グループＤとよばれています",
-    "translation": "我们是　班人集团Ｄ"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message50",
     "id": "50",
     "text": "ロボットですよ",
-    "translation": "我们是机器人"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message51",
     "id": "51",
     "text": "人間ではありませんよ",
-    "translation": "我们不是人类"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message52",
     "id": "52",
     "text": "心？・・・・どうですかね？",
-    "translation": "心？・・・・这个嘛，谁知道呢？"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message53",
     "id": "53",
     "text": "屋上に行きますか？",
-    "translation": "要去屋顶吗？"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message54",
     "id": "54",
     "text": "クラブにいきますか？",
-    "translation": "要去俱乐部吗？"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
@@ -31679,7 +31679,7 @@
     "label": "message57",
     "id": "57",
     "text": "[n][n]入力された番号はこの部屋です。",
-    "translation": "[n][n]输入编号对应的是此房间。"
+    "translation": ""
   },
   {
     "file": "tel_str.c",
@@ -32183,42 +32183,42 @@
     "label": "message03",
     "id": "3",
     "text": "私たちは、リーマン　グループＡとよばれています",
-    "translation": "我们是　班人集团Ａ"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message04",
     "id": "4",
     "text": "私たちは、リーマン　グループＡとよばれています",
-    "translation": "我们是　班人集团Ａ"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message05",
     "id": "5",
     "text": "私たちは、リーマン　グループＡとよばれています",
-    "translation": "我们是　班人集团Ａ"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message06",
     "id": "6",
     "text": "毎日、仕事におわれています",
-    "translation": "每天都被工作缠身"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message07",
     "id": "7",
     "text": "ローンの返済におわれています",
-    "translation": "每天都被贷款催收缠身"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message08",
     "id": "8",
     "text": "決して、スパイではありません",
-    "translation": "我们绝对不是间谍"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
@@ -32246,42 +32246,42 @@
     "label": "message12",
     "id": "12",
     "text": "私たちは、リーマン　グループＢとよばれています",
-    "translation": "我们是　班人集团Ｂ"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message13",
     "id": "13",
     "text": "私たちは、リーマン　グループＢとよばれています",
-    "translation": "我们是　班人集团Ｂ"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message14",
     "id": "14",
     "text": "私たちは、リーマン　グループＢとよばれています",
-    "translation": "我们是　班人集团Ｂ"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message15",
     "id": "15",
     "text": "恐喝ですか？",
-    "translation": "你是来恐吓的吗？"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message16",
     "id": "16",
     "text": "勧誘ですか？",
-    "translation": "你是来推销的吗？"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message17",
     "id": "17",
     "text": "聞き込みですか？",
-    "translation": "你是来打听消息的吗？"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
@@ -32309,42 +32309,42 @@
     "label": "message21",
     "id": "21",
     "text": "私たちは、リーマン　グループＣとよばれています",
-    "translation": "我们是　班人集团Ｃ"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message22",
     "id": "22",
     "text": "私たちは、リーマン　グループＣとよばれています",
-    "translation": "我们是　班人集团Ｃ"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message23",
     "id": "23",
     "text": "私たちは、リーマン　グループＣとよばれています",
-    "translation": "我们是　班人集团Ｃ"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message24",
     "id": "24",
     "text": "私の年収は１００００ネカです",
-    "translation": "我的年收入是１００００才贝"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message25",
     "id": "25",
     "text": "私には趣味はありません",
-    "translation": "我没有任何爱好"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message26",
     "id": "26",
     "text": "私に過労死はありません",
-    "translation": "我可不会过劳死"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
@@ -32372,189 +32372,189 @@
     "label": "message30",
     "id": "30",
     "text": "私たちは、リーマン　グループＤとよばれています",
-    "translation": "我们是　班人集团Ｄ"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message31",
     "id": "31",
     "text": "私たちは、リーマン　グループＤとよばれています",
-    "translation": "我们是　班人集团Ｄ"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message32",
     "id": "32",
     "text": "私たちは、リーマン　グループＤとよばれています",
-    "translation": "我们是　班人集团Ｄ"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message33",
     "id": "33",
     "text": "ロボットですよ",
-    "translation": "我们是机器人"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message34",
     "id": "34",
     "text": "人間ではありませんよ",
-    "translation": "我们不是人类"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message35",
     "id": "35",
     "text": "心？・・・・どうですかね？",
-    "translation": "心？・・・・这个嘛，谁知道呢？"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message36",
     "id": "36",
     "text": "今　私たちのあいだでは[n]この部屋での携帯電話使用[n]について問題になっています",
-    "translation": "现在　我们对于[n]如何在这个房间内使用手机[n]这件事有不同意见"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message37",
     "id": "37",
     "text": "使用禁止にするかどうか[n]一度みんなの意見をまとめる[n]必要にせまられているのです",
-    "translation": "关于是否要禁止使用[n]我们必须先收集[n]大家的意见"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message38",
     "id": "38",
     "text": "でも私たちは忙しくて[n]人に話しを聞いている時間が[n]ありません",
-    "translation": "但我们都很忙[n]根本没有时间[n]倾听别人的想法"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message39",
     "id": "39",
     "text": "それに一度仕事に出かけると[n]意見が変わってしまう人も[n]いるのです",
-    "translation": "而且有些人一旦外出工作[n]想法就会发生改变[n]这种情况也是存在的"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message40",
     "id": "40",
     "text": "ちょうどみんな[n]この部屋にいるようです",
-    "translation": "刚好现在大家[n]都在这个房间里"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message41",
     "id": "41",
     "text": "あなたがもしよければ[n]今のうちに使用禁止について[n]全員の意見を聞いて欲しいのです",
-    "translation": "如果你愿意的话[n]能否现在就关于禁止使用的问题[n]征求一下所有人的意见"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message42",
     "id": "42",
     "text": "私は反対です[n]賛成と言っているくせに[n]使っている人もいますよ",
-    "translation": "我反对[n]明明有人嘴上说赞成禁止[n]自己却还在使用呢"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message43",
     "id": "43",
     "text": "私は賛成です",
-    "translation": "我赞成禁止"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message44",
     "id": "44",
     "text": "私はどちらでもいいです[n]これは各個人のモラル[n]の問題じゃないかと思います",
-    "translation": "我无所谓[n]我觉得这是每个人[n]道德层面的问题"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message45",
     "id": "45",
     "text": "私は賛成です[n]ここは密閉された空間です[n]うるさくて迷惑なんですよ",
-    "translation": "我赞成禁止[n]这里是密闭空间[n]手机铃声太吵了，很烦人"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message46",
     "id": "46",
     "text": "私は賛成です[n]便利ばかりを追いかけると[n]ろくな世の中にはなりません",
-    "translation": "我赞成禁止[n]一味追求便利的话[n]这个社会是不会变好的"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message47",
     "id": "47",
     "text": "私は賛成です[n]なんか人前で携帯電話って[n]かっこ悪いですからね",
-    "translation": "我赞成禁止[n]总觉得在别人面前用手机[n]有点太逊了"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message48",
     "id": "48",
     "text": "私はみんなの意見に従います",
-    "translation": "我听从大家的意见"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message49",
     "id": "49",
     "text": "私は反対です[n]以上",
-    "translation": "我反对禁止[n]完毕"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message50",
     "id": "50",
     "text": "私は反対です[n]そんな事いってると[n]山奥でしか使用できませんよ",
-    "translation": "我反对禁止[n]要是真这么规定的话[n]就只能在深山里用手机了"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message51",
     "id": "51",
     "text": "私は・・そうですね[n]変えるのはめんどくさいから[n]反対にしときます",
-    "translation": "我嘛・・嗯[n]改变现状太麻烦了[n]所以我反对禁止"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message52",
     "id": "52",
     "text": "私はどちらかといえば反対です",
-    "translation": "我更倾向于反对"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message53",
     "id": "53",
     "text": "私は反対です[n]うるさいっていうけど[n]たいした事ないと思いますよ",
-    "translation": "我反对禁止[n]虽说有点吵[n]但也没到无法忍受的地步"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message54",
     "id": "54",
     "text": "反対６、賛成４[n]どちらでもよい２[n]・・・となりましたか",
-    "translation": "反对６票、赞成４票[n]无所谓２票[n]・・・结果是这样啊"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message55",
     "id": "55",
     "text": "いままで通りという事ですね[n]ありがとうございました[n]これですっきりしました",
-    "translation": "那就维持现状吧[n]谢谢你[n]这下事情总算解决了"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message56",
     "id": "56",
     "text": "[n][n]入力された番号はこの部屋です。",
-    "translation": "[n][n]输入编号对应的是此房间。"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
@@ -32855,7 +32855,7 @@
     "label": "message00",
     "id": "0",
     "text": "エントランスに行きますか？",
-    "translation": "要去入口吗？"
+    "translation": ""
   },
   {
     "file": "roof_str.c",
@@ -33947,7 +33947,7 @@
     "label": "message19",
     "id": "19",
     "text": "やめとく",
-    "translation": "放弃"
+    "translation": ""
   },
   {
     "file": "test_str.c",
@@ -39232,7 +39232,7 @@
     "label": "message00",
     "id": "0",
     "text": "エントランスに行きますか？",
-    "translation": "要去入口吗？"
+    "translation": ""
   },
   {
     "file": "roof_zing_str.c",
@@ -40590,7 +40590,7 @@
     "label": "item_name",
     "id": "56",
     "text": "ロビの電子頭脳",
-    "translation": "罗比的电子大脑"
+    "translation": ""
   },
   {
     "file": "itemdata.c",
