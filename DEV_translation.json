@@ -13850,7 +13850,7 @@
     "label": "message84",
     "id": "84",
     "text": "[n]（メモがある‥）[p][L]黄色い箱の後ろ！[n][L]宝物欲しいでショ？[n]　　　　　　　ビーハヴは大海賊",
-    "translation": "[n]（有张纸条‥）[p][L]接着找黄色箱子的后面！[n][L]你想要宝藏对吧？[n]　　　　　　　大海盗比哈夫"
+    "translation": "[n]（有张纸条……）[p][L]接着找黄色箱子的后面！[n][L]你想要宝藏对吧？[n]　　　　　　　大海盗比哈夫"
   },
   {
     "file": "s02_str_field.c",
@@ -26247,147 +26247,147 @@
     "label": "message01",
     "id": "1",
     "text": "[z11]美好的[n][n]イメージ・ソウル",
-    "translation": "[z11]美好的[n][n]イメージ・ソウル"
+    "translation": ""
   },
   {
     "file": "box1_str.c",
     "label": "message02",
     "id": "2",
     "text": "[z11]ＨＯＲＩＺＯＮ[n][n]ＵＢＩＫ",
-    "translation": "[z11]ＨＯＲＩＺＯＮ[n][n]ＵＢＩＫ"
+    "translation": ""
   },
   {
     "file": "box1_str.c",
     "label": "message03",
     "id": "3",
     "text": "[z11]ＡＤＤＩＯＳ　ＰＩＳＴＯＬＡ[n][n]ニムラ・オーバードライヴ",
-    "translation": "[z11]ＡＤＤＩＯＳ　ＰＩＳＴＯＬＡ[n][n]ニムラ・オーバードライヴ"
+    "translation": ""
   },
   {
     "file": "box1_str.c",
     "label": "message04",
     "id": "4",
     "text": "[z11]ＨＡＩＡ[n][n][z13][z14]ＣＯＮＳＴＲＵＣＴＩＯＮ",
-    "translation": "[z11]ＨＡＩＡ[n][n][z13][z14]ＣＯＮＳＴＲＵＣＴＩＯＮ"
+    "translation": ""
   },
   {
     "file": "box1_str.c",
     "label": "message05",
     "id": "5",
     "text": "[z11]１７[z17]　Ｓ．Ｃ．ＤＲＩＦＴ[n][n]ＧＡＬＡＫＴＩＣＡ　ＡＫＡ",
-    "translation": "[z11]１７[z17]　Ｓ．Ｃ．ＤＲＩＦＴ[n][n]ＧＡＬＡＫＴＩＣＡ　ＡＫＡ"
+    "translation": ""
   },
   {
     "file": "box1_str.c",
     "label": "message06",
     "id": "6",
     "text": "[z11]ＴＩＬＴ[n][n]ＦＩＮＡＬＯＦＦＳＥＴ",
-    "translation": "[z11]ＴＩＬＴ[n][n]ＦＩＮＡＬＯＦＦＳＥＴ"
+    "translation": ""
   },
   {
     "file": "box1_str.c",
     "label": "message07",
     "id": "7",
     "text": "[z11]ＳＩＭＯＮＥ[n][n]Ｕ．Ｍ．Ａ．",
-    "translation": "[z11]ＳＩＭＯＮＥ[n][n]Ｕ．Ｍ．Ａ．"
+    "translation": ""
   },
   {
     "file": "box1_str.c",
     "label": "message08",
     "id": "8",
     "text": "ターンテーブル２台で作り上げた[n][L]ＤＪワークＨＩＰＨＯＰ。スクラ[n][L]ッチも聞きごたえアリ。",
-    "translation": "用两台碟机打造的[n][L]ＤＪ嘻哈作品。搓碟的音效[n][L]也很有嚼头。"
+    "translation": ""
   },
   {
     "file": "box1_str.c",
     "label": "message09",
     "id": "9",
     "text": "ファンクベースのエレクトリック[n][L]サウンドに、ドラムんベースも取[n][L]り入れた意欲作。",
-    "translation": "以放克贝斯为基底的电子曲风，[n][L]还融入了ＤＮＢ元素，[n][L]绝对是诚意满满的作品。"
+    "translation": ""
   },
   {
     "file": "box1_str.c",
     "label": "message10",
     "id": "10",
     "text": "複雑なプログラミングで構成され[n][L]たトリッキーなリズムがうなる、[n][L]それが醍醐味なのさ。わかる？",
-    "translation": "复杂编程构建出的[n][L]电子节拍真是神中神[n][L]要的就是这股醍醐味。"
+    "translation": ""
   },
   {
     "file": "box1_str.c",
     "label": "message11",
     "id": "11",
     "text": "うねりベースが分身の術。ビート[n][L]がマカロニウェスタンと融合し、[n][L]西部をダンスフロアに変えた。",
-    "translation": "律动感十足的贝斯堪称点睛之笔。[n][L]节拍与意大利西部片风格完美融合，[n][L]直接将西部荒野变成了舞池。"
+    "translation": ""
   },
   {
     "file": "box1_str.c",
     "label": "message12",
     "id": "12",
     "text": "ファンカデリック色濃いＨＩＰＨ[n][L]ＯＰをベースに、フィメールボイ[n][L]スとアーシーなホーンが絡むよ。",
-    "translation": "迷幻放克色彩浓郁的嘻哈为基底，[n][L]异域的女声唱腔与粗粝的管乐完美交织。"
+    "translation": ""
   },
   {
     "file": "box1_str.c",
     "label": "message13",
     "id": "13",
     "text": "ヘヴィーでアブストラクトなイン[n][L]ダストリアルグルーヴが圧倒的重[n][L]圧感を持って君の耳を直撃。",
-    "translation": "厚重又抽象的工业风律动[n][L]带着压倒性的压迫感，直击你的耳膜。"
+    "translation": ""
   },
   {
     "file": "box1_str.c",
     "label": "message14",
     "id": "14",
     "text": "躍動感とストレートなエモーショ[n][L]ンが聞く者を挑発する。デジタル[n][L]な腰で聞けよ！感じろよ！",
-    "translation": "鼓点迸发的能量配上直白的情绪宣泄[n][L]直击你的神经。[n][L]用电子的身躯去感受，去聆听吧！"
+    "translation": ""
   },
   {
     "file": "box1_str.c",
     "label": "message15",
     "id": "15",
     "text": "交錯するＳＡＸ。うなれチョッパ[n][L]ーベース。魂をゆさぶるサウンド[n][L]でテクノロジーの壁は崩壊寸前。",
-    "translation": "交织缠绕的萨克斯，搭配[n][L]轰鸣震颤的电贝斯。这震撼灵魂的旋律，即将冲破科技的壁垒。"
+    "translation": ""
   },
   {
     "file": "box1_str.c",
     "label": "message16",
     "id": "16",
     "text": "これください（１００ネカ）",
-    "translation": "就要这个（１００才贝）"
+    "translation": ""
   },
   {
     "file": "box1_str.c",
     "label": "message17",
     "id": "17",
     "text": "批評を聞く",
-    "translation": "听听乐评"
+    "translation": ""
   },
   {
     "file": "box1_str.c",
     "label": "message18",
     "id": "18",
     "text": "もどる",
-    "translation": "返回"
+    "translation": ""
   },
   {
     "file": "box1_str.c",
     "label": "message19",
     "id": "19",
     "text": "売り切れです",
-    "translation": "已出售"
+    "translation": ""
   },
   {
     "file": "box1_str.c",
     "label": "message20",
     "id": "20",
     "text": "まいどありー",
-    "translation": "多谢惠顾ー"
+    "translation": ""
   },
   {
     "file": "box1_str.c",
     "label": "message21",
     "id": "21",
     "text": "ネカが足りないんだよね",
-    "translation": "你的才贝不够了"
+    "translation": ""
   },
   {
     "file": "box2_str.c",
@@ -26856,224 +26856,224 @@
     "label": "message00",
     "id": "0",
     "text": "[z11]ＫＩＬＬＡＨ　ＢＬＵＥＳ",
-    "translation": "[z11]ＫＩＬＬＡＨ　ＢＬＵＥＳ"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message01",
     "id": "1",
     "text": "[z11]美好的",
-    "translation": "[z11]美好的"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message02",
     "id": "2",
     "text": "[z11]ＨＯＲＩＺＯＮ",
-    "translation": "[z11]ＨＯＲＩＺＯＮ"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message03",
     "id": "3",
     "text": "[z11]ＡＤＤＩＯＳ　ＰＩＳＴＯＬＡ",
-    "translation": "[z11]ＡＤＤＩＯＳ　ＰＩＳＴＯＬＡ"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message04",
     "id": "4",
     "text": "[z11]ＨＡＩＡ",
-    "translation": "[z11]ＨＡＩＡ"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message05",
     "id": "5",
     "text": "[z11]１７[z17]　Ｓ．Ｃ．ＤＲＩＦＴ",
-    "translation": "[z11]１７[z17]　Ｓ．Ｃ．ＤＲＩＦＴ"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message06",
     "id": "6",
     "text": "[z11]ＴＩＬＴ",
-    "translation": "[z11]ＴＩＬＴ"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message07",
     "id": "7",
     "text": "[z11]ＳＩＭＯＮＥ",
-    "translation": "[z11]ＳＩＭＯＮＥ"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message08",
     "id": "8",
     "text": "[z11]水の情景",
-    "translation": "[z11]水の情景"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message09",
     "id": "9",
     "text": "[z11]ＭＩＳＴＹ　ＩＳＬＡＮＤ",
-    "translation": "[z11]ＭＩＳＴＹ　ＩＳＬＡＮＤ"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message10",
     "id": "10",
     "text": "[z11]くつしたの穴",
-    "translation": "[z11]くつしたの穴"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message11",
     "id": "11",
     "text": "[z11]ＬＯＶＥ　ＭＯＯＮＣＨＩＬＤ",
-    "translation": "[z11]ＬＯＶＥ　ＭＯＯＮＣＨＩＬＤ"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message12",
     "id": "12",
     "text": "[z11]ヘッズ・イン・クラウズ",
-    "translation": "[z11]ヘッズ・イン・クラウズ"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message13",
     "id": "13",
     "text": "[z11]ＳＰＯＯＮＪＡＭ２ＭＤ",
-    "translation": "[z11]ＳＰＯＯＮＪＡＭ２ＭＤ"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message14",
     "id": "14",
     "text": "[z11]２２６　Ｗ．４６[z17]　[z15]",
-    "translation": "[z11]２２６　Ｗ．４６[z17]　[z15]"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message15",
     "id": "15",
     "text": "[z11]銀の糸のつむぎ歌",
-    "translation": "[z11]銀の糸のつむぎ歌"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message16",
     "id": "16",
     "text": "[z11]ＰＯＰ　ＭＡＹ　ＤＡＹ",
-    "translation": "[z11]ＰＯＰ　ＭＡＹ　ＤＡＹ"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message17",
     "id": "17",
     "text": "[z11]ＥＭＯＴＩＯＮ　２",
-    "translation": "[z11]ＥＭＯＴＩＯＮ　２"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message18",
     "id": "18",
     "text": "[z11]ＭＡＤＡＭＣＡＲ　ＣＬＡＳＨ",
-    "translation": "[z11]ＭＡＤＡＭＣＡＲ　ＣＬＡＳＨ"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message19",
     "id": "19",
     "text": "[z11]ＷＡＲＰーＷＥＴーＷＯＯＤＳ",
-    "translation": "[z11]ＷＡＲＰーＷＥＴーＷＯＯＤＳ"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message20",
     "id": "20",
     "text": "[z11]Ｉ’Ｍ　ＷＡＩＴＩＮＧ‥",
-    "translation": "[z11]Ｉ’Ｍ　ＷＡＩＴＩＮＧ‥"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message21",
     "id": "21",
     "text": "[z11]ＢＵＢＢＬＥ　ＳＴＡＲ",
-    "translation": "[z11]ＢＵＢＢＬＥ　ＳＴＡＲ"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message22",
     "id": "22",
     "text": "[z11]ＴＨＥ　ＯＴＨＥＲ　ＪＥＴ",
-    "translation": "[z11]ＴＨＥ　ＯＴＨＥＲ　ＪＥＴ"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message23",
     "id": "23",
     "text": "[z11]ＭＡＮＯＮ　ＭＡ　ＶＩＥ",
-    "translation": "[z11]ＭＡＮＯＮ　ＭＡ　ＶＩＥ"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message24",
     "id": "24",
     "text": "[z11]月アカリじょんがらロード",
-    "translation": "[z11]月アカリじょんがらロード"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message25",
     "id": "25",
     "text": "[z11]父よ私に神の力をください",
-    "translation": "[z11]父よ私に神の力をください"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message26",
     "id": "26",
     "text": "[z11]面",
-    "translation": "[z11]面"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message27",
     "id": "27",
     "text": "[z11]ＢＬＵＥ",
-    "translation": "[z11]ＢＬＵＥ"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message28",
     "id": "28",
     "text": "[z11]アワの唄",
-    "translation": "[z11]アワの唄"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message29",
     "id": "29",
     "text": "[z11]宇宙のお祭り日",
-    "translation": "[z11]宇宙のお祭り日"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message30",
     "id": "30",
     "text": "[z11]スケルツァーレ　ア　ノッテ",
-    "translation": "[z11]スケルツァーレ　ア　ノッテ"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message31",
     "id": "31",
     "text": "[z11]月魚",
-    "translation": "[z11]月魚"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
@@ -27094,203 +27094,203 @@
     "label": "message34",
     "id": "34",
     "text": "音楽と一言で言っても、アーティストの主張とそれを受け入れるだけのリスナーの感性っていうのが",
-    "translation": "虽说都叫音乐，但创作者的主张，还有听众与之共鸣的鉴赏力"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message35",
     "id": "35",
     "text": "相互に作用して成り立つわけで、それが音楽というものが今まで淘汰されながらも続いてる証拠さ。",
-    "translation": "本就是相互作用才成立的，这正是音乐能历经大浪淘沙延续至今的证明。"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message36",
     "id": "36",
     "text": "自己紹介がおくれたけど、僕はバーン。音楽の知識に関しては‥ちょっと自信アリ‥‥かナ？（笑）",
-    "translation": "差点忘了自我介绍，我叫巴恩。要说音乐知识嘛‥我可是相当有自信的‥大概吧？（笑）"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message37",
     "id": "37",
     "text": "１枚１００ネカだからね。ジャケットデザインで買っちゃうもまたよし。僕の批評も参考にしなよ。",
-    "translation": "１张１００才贝。就冲着封面设计买也完全没问题。当然，也可以参考下我的乐评。"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message38",
     "id": "38",
     "text": "[n]よろしくお願いし‥",
-    "translation": "[n]那就请多‥"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message39",
     "id": "39",
     "text": "‥よろしくたのむゼ！[n]ヘイ！　ヘイ！[n]ファッキン！　ロールオーヴァー！",
-    "translation": "‥请多支持邦摇！[n]嘿！　嘿！[n]躁动的夏天到了！"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message40",
     "id": "40",
     "text": "[n]アイ　ライク　イット！",
-    "translation": "[n]Ｉ　ｌｉｋｅ　ｉｔ！"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message41",
     "id": "41",
     "text": "シケた気分の時こそクールなサウ[n][L]ンドが必要なんじゃねえか！？そ[n][L]れに気づけよフレンド！",
-    "translation": "越是丧的时候，越该来点Ｃｏｏｌ的音乐[n][L]不是吗！？[n][L]搞明白了吗朋友！"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message42",
     "id": "42",
     "text": "[L]あっ、いらっしゃいま‥",
-    "translation": "[L]啊，欢迎光‥"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message43",
     "id": "43",
     "text": "ヘイ！プッシーキャット！よく来[n][L]たな！オマエのセンスで好きなの[n][L]選びな！",
-    "translation": "光顾我的地下丝绒！[n][L]按你的品味[n][L]自己挑一张吧！"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message44",
     "id": "44",
     "text": "ドント　ストップ　ミー！ゴキゲ[n][L]ンなディスク買っていきなよ親友！",
-    "translation": "Ｄｏｎ’ｔ　ｓｔｏｐ　ｍｅ！[n][L]选一张自己心仪的碟子吧朋友！"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message45",
     "id": "45",
     "text": "どれでも１００ネカだぜオール！[n][L]ライト！ナウ！だぜイエー！ジャ[n][L]ケットもアートだしね！",
-    "translation": "全场通通１００才贝！[n][L]就是现在！冲就完事了！[n][L]我选的封面设计也都超有艺术感的！"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message46",
     "id": "46",
     "text": "ヘックス！トラック！ロックえん[n][L]ロール！ディアマイリアルフレン[n][L]ド！",
-    "translation": "Ｈｅｘ！Ｔｒａｃｋ！[n][L]摇滚！致我的挚友！"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message47",
     "id": "47",
     "text": "[L]グルーブ‥",
-    "translation": "[L]今天你‥"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message48",
     "id": "48",
     "text": "グルーヴしてるかい！？しろよ！[n][L]１枚１００ネカ！",
-    "translation": "你跟着律动燥起来了么？快！[n][L]１张只要１００才贝！"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message49",
     "id": "49",
     "text": "ハード！ヘヴィー！メロウ‥どの[n][L]ディスクもゴキゲンだぜ！！損さ[n][L]せねえったら！",
-    "translation": "硬核！重型！旋律‥不管哪种类型[n][L]都包你满意！！[n][L]绝对不亏！"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message50",
     "id": "50",
     "text": "あっ、今のキミの目つき、すごく気になった。自分も音楽には詳し[n][L]いという挑戦的な目だったな。",
-    "translation": "啊，刚才你那眼神，成功引起我的注意了。你那分明是挑衅的眼神啊。[n][L]是想说自己对音乐也很懂啊。"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message51",
     "id": "51",
     "text": "めっそうもない",
-    "translation": "完全不懂"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message52",
     "id": "52",
     "text": "くわしいよ",
-    "translation": "我很懂哦"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message53",
     "id": "53",
     "text": "あ、ならいいんだ。僕の思い過ご[n][L]しだったって事だね。[p][L]君はどう見ても音楽に詳しそうには見えないもんな。ＲＯＣＫが足[n][L]りないからね、ルックス的にも。",
-    "translation": "啊，不懂就好。是我想多了啊。[p][L]你怎么看都不像是懂音乐的样子。[n][L]不管是气质还是穿搭[n][L]都缺了点ＲＯＣＫ的范儿。"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message54",
     "id": "54",
     "text": "ははは（爆笑）、僕はダテにＭＤショップの店員やってないよ。中途半端な知識だったら恥かくぜ。",
-    "translation": "哈哈哈（爆笑），我可不是白当这家ＭＤ店店员的。你半吊子的音乐知识，只会让人笑掉大牙。"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message55",
     "id": "55",
     "text": "じゃあ、この曲のタイトルが分か[n][L]るのかな？",
-    "translation": "那我考考你，你知道[n][L]这首歌的名字么？"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message56",
     "id": "56",
     "text": "ははは（軽笑）、全然違うよ。なっ、恥ずかしいだろ？赤面しちゃ[n][L]うでしょ？[p][L]あんまり中途半端に音楽語ろうとすると、そういうミジメな気分を[n][L]味わうのさ。",
-    "translation": "哈哈哈（轻笑），完全不对。怎么，[n][L]丢不丢人？脸都红了吧？[p][L]半桶水就敢侃侃而谈音乐，[n][L]迟早要体会这种狼狈的滋味。"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message57",
     "id": "57",
     "text": "あっ、これは知ってるんだ。へえ。[n][L]じゃあこれは？",
-    "translation": "啊，这首你居然知道。行啊。[n][L]那这首呢？"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message58",
     "id": "58",
     "text": "ふうん。けっこう知ってるじゃな[n][L]いか。そっか。じゃあ、これはど[n][L]うなの？",
-    "translation": "哦～。没想到你还挺懂行的嘛。[n][L]这样啊。[n][L]那这首又是什么？"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message59",
     "id": "59",
     "text": "ああ、そういう事ね。つまり、キミは僕にあこがれて、それで一生[n][L]懸命勉強したって事か。[p][L]うん、そういえばけっこう音楽わかってる風のルックスになってき[n][L]た様に感じるよ。[p][L]意外と僕たち、似た者同志かもね。うん、そうだね。これからはちょ[n][L]っぴりフランクな関係だね。[p][L]簡単に言うと‥　音楽仲間？いやちがうな。まあ、ぶっちゃけて言えば親友かな。リアルフレンドか。[p][L]そんな感じだよね。お願いさ、し・ん・ゆ・う。ああ、いい言葉だね。[n][L]じゃ、また！",
-    "translation": "啊，原来是这么回事。也就是说，你是因为崇拜我，[n][L]才拼命恶补音乐知识的对吧。[p][L]嗯，这么一说，你身上的音乐气质[n][L]确实越来越浓了。[p][L]说不定我们俩，其实是同一类人呢。嗯，没错。从今天起我们就[n][L]算半个朋友了。[p][L]简单来说‥　音乐同好？不对，这么说太见外了。其实说白了就是亲友，是真心朋友。[p][L]就是这种感觉啦。拜托啦，好・朋・友。啊，这词可真不错。[n][L]那回头见！"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message60",
     "id": "60",
     "text": "もう売るディスクがないよ！つま[n][L]り君はすべてのディスク買ったと[n][L]いう事！この音楽野郎！",
-    "translation": "碟已经卖光啦！也就是说[n][L]你把所有碟都买走了！[n][L]你也挺迪哥的嘛！"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message61",
     "id": "61",
     "text": "[n]～つれづれ新聞　号外！～",
-    "translation": "[n]～闲趣新闻　号外！～"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message62",
     "id": "62",
     "text": "たずね人[n]勇者[y][p][L]竜の城へ向かっていると[n][L]思われていた勇者は消息不明。[p][L]勇者を探せ[n][L]勇者を探せ[n][L]勇者を探せ",
-    "translation": "寻人启事[n]勇者[y][p][L]本应前往龙之城的勇者，[n][L]如今下落不明。[p][L]请寻找勇者[n][L]请寻找勇者[n][L]请寻找勇者"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
@@ -27304,28 +27304,28 @@
     "label": "message64",
     "id": "64",
     "text": "[n]（メモがある‥）[p][L]オレンジボディに目ん玉ふたつ。[n][L]草を食べるアイツの下に‥[n]　　　　　　偉大な海賊ビーハヴ",
-    "translation": "[n]（有张纸条‥）[p][L]接着找橙色身子，两颗圆眼睛。[n][L]就在那只啃草的家伙脚下‥[n]　　　　　　伟大海盗比哈夫"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message65",
     "id": "65",
     "text": "[n]（メモがある‥）[p][L]ｘ１０[n]　　　　　　偉大な海賊ビーハヴ",
-    "translation": "[n]（有张纸条‥）[p][L]ｘ１０[n]　　　　　　伟大海盗比哈夫"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message66",
     "id": "66",
     "text": "[n]（メモがある‥）[p][L]「王」‥‥じゃなかった。[n][L]点があるじゃねーかよ。[n]　　　　　　偉大な海賊ビーハヴ",
-    "translation": "[n]（有张纸条‥）[p][L]要找的并不是「王」‥‥[n][L]上面明明还有个点啊喂。[n]　　　　　　伟大海盗比哈夫"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message67",
     "id": "67",
     "text": "[n]（メモがある‥）[L]はじめチョロチョロなかパッパ。[n][L]キャンプの飯はうまいネ。[n]　　　　偉大な海の賊がビーハヴ",
-    "translation": "[n]（有张纸条‥）[L]什么东西跳跃明灭、噼啪作响？[n][L]营火炊出的饭菜格外香。[n]　　　　伟大海盗比哈夫"
+    "translation": ""
   },
   {
     "file": "mtv_str.c",
@@ -34787,7 +34787,7 @@
     "label": "message00",
     "id": "0",
     "text": "ベッドで眠りますか？",
-    "translation": "要上床睡觉吗？"
+    "translation": ""
   },
   {
     "file": "tmin_str.c",
@@ -34815,7 +34815,7 @@
     "label": "message04",
     "id": "4",
     "text": "ニッカとポッカのおもいで",
-    "translation": "尼卡与波卡的回忆"
+    "translation": ""
   },
   {
     "file": "tmin_str.c",
