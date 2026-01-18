@@ -3161,49 +3161,49 @@
     "label": "message00",
     "id": "0",
     "text": "「何かよう？」",
-    "translation": "「干什么？」"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message01",
     "id": "1",
     "text": "「う・・・・・・」",
-    "translation": "「呃・・・・・」」"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message02",
     "id": "2",
     "text": "「それなんじゃ？」",
-    "translation": "「这玩意儿是啥？」"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message03",
     "id": "3",
     "text": "「不眠不休で店休み」",
-    "translation": "「天天都睡不着，店也开不了！」"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message04",
     "id": "4",
     "text": "「ホイ！」",
-    "translation": "「喂！」"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message05",
     "id": "5",
     "text": "「ハッスル！」",
-    "translation": "「搞快点！」"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message06",
     "id": "6",
     "text": "「寝たから　元気モリモリ！」",
-    "translation": "「睡了一觉　感觉超好！」"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
@@ -3224,49 +3224,49 @@
     "label": "message09",
     "id": "9",
     "text": "買いたい",
-    "translation": "我想买东西"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message10",
     "id": "10",
     "text": "売りたい",
-    "translation": "我想卖东西"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message11",
     "id": "11",
     "text": "[L]どうくつのおっさんの店[n]「イラッシャイ！」",
-    "translation": "[L]洞穴大叔的小店[n]「欢迎光临！」"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message12",
     "id": "12",
     "text": "「[ig]を売るのだな[n][v]ネカで買いますよ！」",
-    "translation": "「原来是要卖[ig]啊[n]我出[v]才贝收了！」"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message13",
     "id": "13",
     "text": "「それは残念[n]さようなら！」",
-    "translation": "「那真是遗憾[n]再见咯！」"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message14",
     "id": "14",
     "text": "「残念ですけど買えません！」",
-    "translation": "「抱歉啊，这个不买！」"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message15",
     "id": "15",
     "text": "[ig]を売りました[p]いま[v]ネカ持ってます",
-    "translation": "成功卖掉了[ig][p]现在持有[v]才贝"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
@@ -3434,14 +3434,14 @@
     "label": "message39",
     "id": "39",
     "text": "[n]～つれづれ新聞　号外！～",
-    "translation": "[n]～闲趣新闻　号外！～"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message40",
     "id": "40",
     "text": "たずね人[n]勇者[y][p][L]竜の城へ向かっていると[n][L]思われていた勇者は消息不明。[p][L]勇者を探せ[n][L]勇者を探せ[n][L]勇者を探せ",
-    "translation": "寻人启事[n]勇者[y][p][L]本应前往龙之城的勇者，[n][L]如今下落不明。[p][L]请寻找勇者[n][L]请寻找勇者[n][L]请寻找勇者"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
@@ -3462,7 +3462,7 @@
     "label": "message43",
     "id": "43",
     "text": "・・・・・・",
-    "translation": "・・・・・・"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
@@ -5485,14 +5485,14 @@
     "label": "message72",
     "id": "72",
     "text": "美しさをたもつ秘訣は[n]なんといっても[n]人間達のかける音楽ざ～ます",
-    "translation": "不管怎么说[n]保持美丽的秘诀[n]还得是人类播放的音乐呢"
+    "translation": "保持美丽的秘诀[n]不管怎么说[n]还得是人类播放的音乐呢"
   },
   {
     "file": "hana_str.c",
     "label": "message73",
     "id": "73",
     "text": "美しいメロディーは[n]わたくし達の栄養分に[n]なるざ～ます",
-    "translation": "毕竟优美的旋律[n]就是我们最好的养分～"
+    "translation": "优美的旋律[n]就是我们最好的养分"
   },
   {
     "file": "hana_str.c",
@@ -8404,7 +8404,7 @@
     "label": "message197",
     "id": "197",
     "text": "…そ、そんなもん[n]どこで拾ったん？[p]…やばいで[p]…やばい匂いがするで[p]陰謀の匂いやで…",
-    "translation": "…这、这玩意儿[n]您在哪儿捡的啊？[p]…不妙啊[p]…一股子怪味[p]咱嗅到了阴谋的味道啊…"
+    "translation": "…这、这玩意儿[n]您在哪儿捡的啊？[p]…不妙啊[p]…一股子怪味[p]我嗅到了阴谋的味道啊…"
   },
   {
     "file": "fnsi_str.c",
@@ -14207,42 +14207,42 @@
     "label": "message13",
     "id": "13",
     "text": "キリキリ虫を集めてるんだ",
-    "translation": "我正在收集唧唧虫"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message14",
     "id": "14",
     "text": "キリキリ虫ってのは[n]釣りに使う餌の事だよ",
-    "translation": "它们用来做鱼饵正合适"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message15",
     "id": "15",
     "text": "月の光を食べる虫なんだ",
-    "translation": "吸食月光的虫子"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message16",
     "id": "16",
     "text": "最近、めっきり[n]少なくなってなあ…",
-    "translation": "最近啊[n]数量真是越来越少了…"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message17",
     "id": "17",
     "text": "…こんばんわ",
-    "translation": "…晚上好"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message18",
     "id": "18",
     "text": "今日も少しだけとれたよ",
-    "translation": "今天也钓到了一点"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
@@ -14347,7 +14347,7 @@
     "label": "message33",
     "id": "33",
     "text": "やるじゃん‥‥",
-    "translation": "有两下子嘛‥‥"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
@@ -14438,14 +14438,14 @@
     "label": "message46",
     "id": "46",
     "text": "月のかけらを[n]あげるでチュピピ",
-    "translation": "送你一片月之碎片[n]啾哔哔哔"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message47",
     "id": "47",
     "text": "月のかけらを[n]あげるでチュピピ",
-    "translation": "送你一片月之碎片[n]啾哔哔哔"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
@@ -14459,14 +14459,14 @@
     "label": "message49",
     "id": "49",
     "text": "[n]～つれづれ新聞　号外！～",
-    "translation": "[n]～闲趣新闻　号外！～"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message50",
     "id": "50",
     "text": "たずね人[n]勇者[y][p][L]竜の城へ向かっていると[n][L]思われていた勇者は消息不明。[p][L]勇者を探せ[n][L]勇者を探せ[n][L]勇者を探せ",
-    "translation": "寻人启事[n]勇者[y][p][L]本应前往龙之城的勇者，[n][L]如今下落不明。[p][L]请寻找勇者[n][L]请寻找勇者[n][L]请寻找勇者"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
@@ -17007,7 +17007,7 @@
     "label": "message66",
     "id": "66",
     "text": "助けてあげたいけど、どうしたらいいのか・・・",
-    "translation": "我很想帮它，可又不知道该怎么做[n][L]才好・・・"
+    "translation": "我很想帮它，可又不知道该怎么做才好・・・"
   },
   {
     "file": "doku_str_gama.c",
@@ -17581,7 +17581,7 @@
     "label": "message66",
     "id": "66",
     "text": "助けてあげたいけど、どうしたらいいのか・・・",
-    "translation": "我很想帮它，可又不知道该怎么做[n][L]才好・・・"
+    "translation": "我很想帮它，可又不知道该怎么做才好・・・"
   },
   {
     "file": "gama_str.c",
