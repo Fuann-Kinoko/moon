@@ -3287,7 +3287,7 @@
     "label": "message18",
     "id": "18",
     "text": "[L]どうくつおじさんの店[n]「売り専ショップにいらっしゃい[n]探し物はナンですか？」　　　　",
-    "translation": "[L]洞穴大叔的小店[n]「欢迎光临专卖店　　　　　　　[n]请问你要找些什么？」　　　　　"
+    "translation": "[L]洞穴大叔的小店[n]「欢迎光临专卖店[n]请问你要找些什么？」"
   },
   {
     "file": "ana_str.c",
@@ -5695,21 +5695,21 @@
     "label": "message25",
     "id": "25",
     "text": "おう[p]ちょいと今夜の掘り出し物[n][v]ネカとちと高い[p]買うかい？",
-    "translation": "噢对了[p]今晚刚淘到的好东西[n][v]才贝，有点小贵[p]买不买？"
+    "translation": "噢[p]今晚刚淘到的好东西[n][v]才贝，有点小贵[p]买不买？"
   },
   {
     "file": "kot_str.c",
     "label": "message26",
     "id": "26",
     "text": "おう[p]ちょいと今夜の掘り出し物[n][v]ネカとちと高い[p]買うかい？",
-    "translation": "噢对了[p]今晚刚淘到的好东西[n][v]才贝，有点小贵[p]买不买？"
+    "translation": "噢[p]今晚刚淘到的好东西[n][v]才贝，有点小贵[p]买不买？"
   },
   {
     "file": "kot_str.c",
     "label": "message27",
     "id": "27",
     "text": "おう[p]ちょいと今夜の掘り出し物[n][v]ネカとちと高い[p]買うかい？",
-    "translation": "噢对了[p]今晚刚淘到的好东西[n][v]才贝，有点小贵[p]买不买？"
+    "translation": "噢[p]今晚刚淘到的好东西[n][v]才贝，有点小贵[p]买不买？"
   },
   {
     "file": "kot_str.c",
@@ -5737,7 +5737,7 @@
     "label": "message31",
     "id": "31",
     "text": "掘り出し物とは[n]石のことよ[p]石は石でも[n]そんじょそこらの石でなし[p]奇妙な文様に[n]奇妙な文字[p]謎が謎呼ぶ奇妙な石板[p]よし！[n]オマエに売った！[p]受け取れい！",
-    "translation": "说是挖出来的宝贝啊[n]其实就是块石头[p]但说是石头[n]可又不是寻常石头[p]奇异的纹样[n]古怪的文字[p]身上藏着无数谜团的古怪石板[p]好！[n]卖给你小子了！[p]接好咯！"
+    "translation": "说的挖出来的宝贝啊[n]就是石头啦[p]说是石头[n]可又不是寻常石头[p]奇异的纹样[n]古怪的文字[p]身上藏着无数谜团的古怪石板[p]好！[n]卖给你小子了！[p]接好咯！"
   },
   {
     "file": "kot_str.c",
@@ -6010,7 +6010,7 @@
     "label": "message34",
     "id": "34",
     "text": "俺は食パンの方が好きだぜ[n]何か違いを感じるしな[p]‥うまさが胃の中から[n]語りかけてくるって味だな[p]すげぇうまい",
-    "translation": "老子还是更喜欢面包[n]反正就是感觉要好一些[p]‥那种好吃[n]就是你直接从胃里能感觉到的[p]真是绝了"
+    "translation": "老子还是更喜欢吐司[n]反正就是感觉要好一些[p]‥那种好吃[n]就是你直接从胃里能感觉到的[p]真是绝了"
   },
   {
     "file": "pan_str.c",
@@ -7207,7 +7207,7 @@
     "label": "message26",
     "id": "26",
     "text": "俺は食パンの方が好きだぜ[n]何か違いを感じるしな[p]‥うまさが胃の中から[n]語りかけてくるって味だな[p]すげぇうまい",
-    "translation": "老子还是更喜欢面包[n]反正就是感觉要好一些[p]‥那种好吃[n]就是你直接从胃里能感觉到的[p]真是绝了"
+    "translation": "老子还是更喜欢吐司[n]反正就是感觉要好一些[p]‥那种好吃[n]就是你直接从胃里能感觉到的[p]真是绝了"
   },
   {
     "file": "fnsi_str.c",
@@ -8747,7 +8747,7 @@
     "label": "message29",
     "id": "29",
     "text": "俺は食パンの方が好きだぜ[n]何か違いを感じるしな[p]‥うまさが胃の中から[n]語りかけてくるって味だな[p]すげぇうまい",
-    "translation": "老子还是更喜欢面包[n]反正就是感觉要好一些[p]‥那种好吃[n]就是你直接从胃里能感觉到的[p]真是绝了"
+    "translation": "老子还是更喜欢吐司[n]反正就是感觉要好一些[p]‥那种好吃[n]就是你直接从胃里能感觉到的[p]真是绝了"
   },
   {
     "file": "shop_str.c",
@@ -9636,14 +9636,14 @@
     "label": "message65",
     "id": "65",
     "text": "クリスは[n]勇者に抱き着かれて[n]アルバイト辞めちゃうし[p]お客さんは寄り付かないしで[n]迷惑もいいとこです",
-    "translation": "克莉丝[n]被勇者缠着不放[n]辞掉打工了[p]客人也不敢来了[n]真是麻烦透顶"
+    "translation": "克莉丝我[n]被勇者缠着不放[n]差点就辞掉打工了[p]客人也不敢来了[n]真是麻烦透顶呀"
   },
   {
     "file": "cyun_str.c",
     "label": "message66",
     "id": "66",
     "text": "早いとこ竜の城が[n]見つかってくれると[n]いいんですが…",
-    "translation": "真希望他能快点[n]找到龙之城…"
+    "translation": "真希望他能快点[n]找到龙之城呀…"
   },
   {
     "file": "cyun_str.c",
@@ -9860,14 +9860,14 @@
     "label": "message14",
     "id": "14",
     "text": "それに勇者がサイテーでね[n]お酒飲むし[n]暴れるし…　抱きつくし…[p]思い出しただけでも[n]アタマきちゃう！！",
-    "translation": "而且那个勇者超级讨厌的[n]又喝酒[n]又大闹…　还抱着我不放…[p]光是想想[n]就头疼死啦！！"
+    "translation": "而且勇那个者超级讨厌的[n]又喝酒[n]又大闹…　还抱着我不放…[p]光是想想[n]就头疼死啦！！"
   },
   {
     "file": "cyus_str.c",
     "label": "message15",
     "id": "15",
     "text": "だから貯金を全部使って[n]自分でＭＤプレスしたんだ[n]インディーズアイドルってやつ…[p]あとは衣装さえそろえば[n]ファンの集いが[n]できるのに…",
-    "translation": "所以我把积蓄全花光了[n]自己压制了一张ＭＤ[n]就像那种独立偶像一样…[p]要是有谁能帮我找个演出服[n]举办粉丝见面会就好了…"
+    "translation": "所以我把积蓄全花光了[n]自己压制了一张ＭＤ[n]就像那种独立偶像一样…[p]要是能凑齐演出服[n]举办粉丝见面会就好了…"
   },
   {
     "file": "cyus_str.c",
@@ -9944,7 +9944,7 @@
     "label": "message26",
     "id": "26",
     "text": "ぽい",
-    "translation": "剪刀"
+    "translation": "布"
   },
   {
     "file": "cyus_str.c",
@@ -15579,7 +15579,7 @@
     "label": "message20",
     "id": "20",
     "text": "…しかし[n]昔は隣りの家ほどに[n]近かった月世界…[p]…今では宇宙を[n]越えなければならないほど[n]遠くの遠くにあるぞなもし…",
-    "translation": "…但从前[n]近如邻家的[n]月世界…[p]…如今却远到[n]必须穿越宇宙[n]才能抵达了…"
+    "translation": "…但从前[n]近如邻家的[n]月亮世界…[p]…如今却远到[n]必须穿越宇宙[n]才能抵达了…"
   },
   {
     "file": "toum_gako_str.c",
@@ -20304,7 +20304,7 @@
     "label": "message83",
     "id": "83",
     "text": "ほれ[n]穴から出てきた[n]宝をやるよ[p]俺は掘るぜ！[n]衝動のおもむくままに[n]もっと深くよぉ",
-    "translation": "来得正好[n]从洞里挖出来的宝贝[n]先给你了！[p]这个洞老子挖定了！[n]老子要跟着本能的指引[n]一直挖到最深处！"
+    "translation": "你看[n]从洞里挖出来的宝贝[n]先给你了！[p]老子挖定了！[n]跟着本能的指引[n]越挖越深咯"
   },
   {
     "file": "hor3_str.c",
@@ -28242,84 +28242,84 @@
     "label": "message00",
     "id": "0",
     "text": "応答せよ[n]応答せよ",
-    "translation": "请求回应[n]请求回应"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message01",
     "id": "1",
     "text": "こちら[z16]シュタインヘイガー",
-    "translation": "这里是[z16]施泰因黑格"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message02",
     "id": "2",
     "text": "よく聞け、[m]",
-    "translation": "仔细听好了，[m]"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message03",
     "id": "3",
     "text": "このロケットは…[n]",
-    "translation": "这枚火箭…[n]"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message04",
     "id": "4",
     "text": "衛星軌道まで誘導するように…",
-    "translation": "本就是设定为…"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message05",
     "id": "5",
     "text": "プログラムされておる…",
-    "translation": "引导至卫星轨道的…"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message06",
     "id": "6",
     "text": "よけいなところをいじって[n]壊すんじゃないぞ",
-    "translation": "别去瞎摆弄多余的地方[n]把它弄坏了！"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message07",
     "id": "7",
     "text": "よいか、おまえは実験サル",
-    "translation": "听好了，你不过是只实验的猴子"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message08",
     "id": "8",
     "text": "吾輩がロケットに[n]乗るための実験台なのだ",
-    "translation": "是吾辈为搭乘火箭[n]准备的实验品罢了"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message09",
     "id": "9",
     "text": "サルはサルらしく",
-    "translation": "猴子就该有猴子的样子"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message10",
     "id": "10",
     "text": "おとなしく",
-    "translation": "老实点"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message11",
     "id": "11",
     "text": "席に座っておれ",
-    "translation": "乖乖坐在座位上！"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
@@ -28333,91 +28333,91 @@
     "label": "message13",
     "id": "13",
     "text": "なんだ…？",
-    "translation": "怎么回事…？"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message14",
     "id": "14",
     "text": "通信システムに[n]異…常…が…",
-    "translation": "通信系统[n]出…现…异…常…"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message15",
     "id": "15",
     "text": "…応答せよ[n]…応答せよ",
-    "translation": "…请求回应[n]…请求回应"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message16",
     "id": "16",
     "text": "こちら[z16]シュタインヘイガー",
-    "translation": "这里是[z16]施泰因黑格"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message17",
     "id": "17",
     "text": "よく聞け、[m]",
-    "translation": "仔细听好了，[m]"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message18",
     "id": "18",
     "text": "…先ほどのタル人間の爆発で…",
-    "translation": "…刚才由于桶人的爆炸…"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message19",
     "id": "19",
     "text": "メイン通信システムが[n]破壊されてしまったようだ",
-    "translation": "主通信系统似乎已经[n]被彻底破坏了"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message20",
     "id": "20",
     "text": "…赤タルに装備されている[n]予備の通信アンテナでは…",
-    "translation": "…靠红色桶人身上装备的[n]备用通信天线…"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message21",
     "id": "21",
     "text": "…これ以上、おまえと通信する[n]事はできん…",
-    "translation": "…已经无法再…[n]与你进行通信了…"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message22",
     "id": "22",
     "text": "…そろそろ通信可能範囲を…",
-    "translation": "…很快就要超出…"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message23",
     "id": "23",
     "text": "越える…だろう…",
-    "translation": "通信可及范围了…"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message24",
     "id": "24",
     "text": "…これより先の宇宙空間[n]タル人間の機動限界を[n]越えておるゆえ",
-    "translation": "…前方的宇宙空间[n]已经超出了桶人的[n]行动极限"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message25",
     "id": "25",
     "text": "どれほど危険な事があるのか[n]吾輩にもわからん",
-    "translation": "会遭遇何种危险[n]吾辈也无从知晓"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
@@ -28431,133 +28431,133 @@
     "label": "message27",
     "id": "27",
     "text": "警戒せよ、[m]！",
-    "translation": "保持警戒，[m]！"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message28",
     "id": "28",
     "text": "…超音波レーダーに[n]……が",
-    "translation": "…超声波雷达上[n]检测到……有"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message29",
     "id": "29",
     "text": "…障害…物…[n]…警戒せよ[n]…警戒…せよ…",
-    "translation": "…障…碍…物…[n]…警戒[n]…警…戒…！"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message30",
     "id": "30",
     "text": "ひさしぶりじゃな[n][m]…",
-    "translation": "好久不见了啊[n][m]…"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message31",
     "id": "31",
     "text": "おまえの旅もそろそろ[n]終わりじゃ",
-    "translation": "你的旅程也差不多[n]该结束了"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message32",
     "id": "32",
     "text": "一つの旅が終わる時…[n]それは新たな旅の[n]はじまりなんじゃよ",
-    "translation": "一段旅程的结束…[n]便是另一段新旅程[n]的开端"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message33",
     "id": "33",
     "text": "…人生は一夜の夢のごとく",
-    "translation": "…人生如梦似幻"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message34",
     "id": "34",
     "text": "目覚めては眠り…[n]生まれては死ぬ…",
-    "translation": "醒了又睡…[n]生了又死…"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message35",
     "id": "35",
     "text": "そうして色々な物が[n]現れては消え…[n]消えては現れる…",
-    "translation": "世间万物[n]皆是来了又去…[n]去了又来…"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message36",
     "id": "36",
     "text": "それは、わしもおまえも[n]同じ事じゃよ[n][m]…",
-    "translation": "这一点，即使我和你[n]也无法避免[n][m]…"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message37",
     "id": "37",
     "text": "宇宙のあちらこちらで",
-    "translation": "我们在宇宙的各个角落"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message38",
     "id": "38",
     "text": "…死んでは生まれとるよ",
-    "translation": "…不断地生死轮回着"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message39",
     "id": "39",
     "text": "コロリコロリと[n]…命が転がっとるよ",
-    "translation": "生命就这般[n]…沿着道路轮转着向前"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message40",
     "id": "40",
     "text": "はてさて、おまえが[n]夢からさめて…",
-    "translation": "不过，当你从[n]这场梦中醒来…"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message41",
     "id": "41",
     "text": "別の次元へ旅立つのは[n]いつだろうな？",
-    "translation": "要等多久，才会踏上[n]前往另一个次元的旅程呢？"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message42",
     "id": "42",
     "text": "[m]に[n]扉を開ける事はできるかな？",
-    "translation": "你能否为[m][n]打开那扇门呢？"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message43",
     "id": "43",
     "text": "…もうそろそろ[n]終着駅につく頃じゃよ",
-    "translation": "…差不多也该[n]抵达终点站了"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message44",
     "id": "44",
     "text": "またどこかの道ばたで[n]逢う時もあるじゃろう…",
-    "translation": "或许某天在某处的路旁[n]我们还会重逢吧…"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message45",
     "id": "45",
     "text": "さらばじゃ、[m]",
-    "translation": "再见了，[m]"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
@@ -29012,7 +29012,7 @@
     "label": "message52",
     "id": "52",
     "text": "解読成功[p]これはムーンワールドで[n]奇盤と呼ばれている[n]古代の石板です[p]ここにはカクンテ人の[n]慣習言語について記されて[n]いるようです[p]ホメ　　　儀式　ボマーナ　朝　[n]ドマンサ　夜　　テロ　　　食う[n]バーマ　　きのこ",
-    "translation": "解密成功[p]这是月世界中[n]被称为奇盘的[n]古代石板[p]上面似乎记载着[n]卡昆特人的[n]习俗语言[p]霍梅　　　仪式　博马纳　　早晨[n]哆曼萨　　夜晚　特罗　　　进食[n]巴玛　　　蘑菇　　　　　　　　"
+    "translation": "解密成功[p]这是月世界中[n]被称为奇盘的[n]古代石板[p]上面似乎记载着[n]卡昆特人的[n]习俗语言[p]霍梅　　　仪式　博马纳　　早晨[n]哆曼萨　　夜晚　特罗　　　进食[n]巴玛　　　蘑菇　　　　　　　"
   },
   {
     "file": "syuh_str.c",
@@ -38427,14 +38427,14 @@
     "label": "message23",
     "id": "23",
     "text": "[n]（ありがとうございまーす）",
-    "translation": "[n]（你好）"
+    "translation": "[n]（谢谢你）"
   },
   {
     "file": "un2_str.c",
     "label": "message24",
     "id": "24",
     "text": "[n]（５２５ネカになりまーす）",
-    "translation": "[n]（总共只要５２５才贝哦）"
+    "translation": "[n]（总共５２５才贝）"
   },
   {
     "file": "un2_str.c",
@@ -40422,7 +40422,7 @@
     "label": "item_name",
     "id": "32",
     "text": "食パン",
-    "translation": "面包"
+    "translation": "吐司"
   },
   {
     "file": "itemdata.c",
