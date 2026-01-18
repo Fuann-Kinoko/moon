@@ -88,7 +88,7 @@
     "label": "message12",
     "id": "12",
     "text": "ウイスパーのラブ",
-    "translation": "幽灵的爱"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -165,7 +165,7 @@
     "label": "message23",
     "id": "23",
     "text": "タルんでいたマデ☆スマに気合いを入れてあげました",
-    "translation": "给之前没精打采的[n]玛德☆苏玛注入了干劲"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -14557,742 +14557,742 @@
     "label": "message00",
     "id": "0",
     "text": "[n]つきましたで[p]ゆっくりバカンスを[n]楽しんでください[p]しばらくしたら[n]むかえにきますで[n]ほな",
-    "translation": "[n]到啦到啦[p]好好享受假期呀[p]过阵子咱再来接你[n]再见啦"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message01",
     "id": "1",
     "text": "サアソレ　デハ[n]ハジ　メマショ",
-    "translation": "那么　现在[n]开始吧"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message02",
     "id": "2",
     "text": "オツ　カレサマ[n]ダイセ　イコウ　ダナ",
-    "translation": "干得　漂亮[n]真是　大成功　啊"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message03",
     "id": "3",
     "text": "[n]オマエノ　バンジャ",
-    "translation": "[n]还没轮到"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message04",
     "id": "4",
     "text": "[n]ナイダ　ロウ",
-    "translation": "[n]你呢"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message05",
     "id": "5",
     "text": "[n]ダッテサ",
-    "translation": "[n]它们是这么说的"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message06",
     "id": "6",
     "text": "[n]タイミング　ガ",
-    "translation": "[n]注意时机"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message07",
     "id": "7",
     "text": "[n]ハヤスギル",
-    "translation": "[n]你按太快啦"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message08",
     "id": "8",
     "text": "[n]ダッテサ",
-    "translation": "[n]它们是这么说的"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message09",
     "id": "9",
     "text": "[n]ボヤボヤ　スンナ",
-    "translation": "[n]别慢吞吞的"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message10",
     "id": "10",
     "text": "[n]オマエノ　バンダ",
-    "translation": "[n]你错过了"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message11",
     "id": "11",
     "text": "[n]ダッテサ",
-    "translation": "[n]它们是这么说的"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message12",
     "id": "12",
     "text": "テープを聞きたい",
-    "translation": "想听录音"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message13",
     "id": "13",
     "text": "チャレンジ！",
-    "translation": "开始挑战！"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message14",
     "id": "14",
     "text": "[n][n]アレマ　メズラシイ",
-    "translation": "[n][n]哦　真是少见"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message15",
     "id": "15",
     "text": "[n][n]コノシマ　ニ　ヒトガ",
-    "translation": "[n][n]居然　有人"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message16",
     "id": "16",
     "text": "[n][n]クル　ナンテ",
-    "translation": "[n][n]来岛上"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message17",
     "id": "17",
     "text": "[n][n]オレノ　ナマエ",
-    "translation": "[n][n]我　名字"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message18",
     "id": "18",
     "text": "[n][n]マデ☆スマ",
-    "translation": "[n][n]玛德☆苏玛"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message19",
     "id": "19",
     "text": "[n][n]ココ",
-    "translation": "[n][n]这里"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message20",
     "id": "20",
     "text": "[n][n]バリバリトウ",
-    "translation": "[n][n]巴厘巴厘岛"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message21",
     "id": "21",
     "text": "[n][n]ジカンガ　タツコト",
-    "translation": "[n][n]时间　什么的"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message22",
     "id": "22",
     "text": "[n][n]ワスレテ　シマウ",
-    "translation": "[n][n]忘掉"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message23",
     "id": "23",
     "text": "[n][n]トコナツ　ノ　シマ",
-    "translation": "[n][n]常夏的岛"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message24",
     "id": "24",
     "text": "[n][n]ダカラ　トケイ　ナンテ",
-    "translation": "[n][n]所以　时钟"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message25",
     "id": "25",
     "text": "[n][n]ヤボナ　モノハ",
-    "translation": "[n][n]太土了"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message26",
     "id": "26",
     "text": "[n][n]シマイナ　ヨ",
-    "translation": "[n][n]不需要"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message27",
     "id": "27",
     "text": "[n][n]オレ",
-    "translation": "[n][n]我"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message28",
     "id": "28",
     "text": "[n][n]「ギャムラン」ノ　シュギョウ",
-    "translation": "[n][n]「甘美兰」　修行"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message29",
     "id": "29",
     "text": "[n][n]スル　タメ",
-    "translation": "[n][n]为了这个"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message30",
     "id": "30",
     "text": "[n][n]コノシマ　キタ",
-    "translation": "[n][n]来了　岛上"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message31",
     "id": "31",
     "text": "[n][n]ギャムラン　ハ",
-    "translation": "[n][n]甘美兰"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message32",
     "id": "32",
     "text": "[n][n]タノシイ　ガッキ",
-    "translation": "[n][n]乐器　有趣"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message33",
     "id": "33",
     "text": "[n][n]コノシマ　ニ　スム",
-    "translation": "[n][n]住在岛上"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message34",
     "id": "34",
     "text": "[n][n]デンパサル　トイウ",
-    "translation": "[n][n]电波猴"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message35",
     "id": "35",
     "text": "[n][n]サル",
-    "translation": "[n][n]这些　猴子"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message36",
     "id": "36",
     "text": "[n][n]トテモ　ウマイ",
-    "translation": "[n][n]很会弹"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message37",
     "id": "37",
     "text": "[n][n]デンパサル　ノ　メンバー",
-    "translation": "[n][n]电波猴　成员"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message38",
     "id": "38",
     "text": "[n][n]ヒトリ　タリナイ",
-    "translation": "[n][n]还少一人"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message39",
     "id": "39",
     "text": "[n][n]マンナカノ　オト　タリナイ",
-    "translation": "[n][n]中间　声部　不够"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message40",
     "id": "40",
     "text": "[n][n]オレ　メンバー　ナリタイ",
-    "translation": "[n][n]我　想成为　成员"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message41",
     "id": "41",
     "text": "[n][n]デモ",
-    "translation": "[n][n]可是"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message42",
     "id": "42",
     "text": "[n][n]ムリ",
-    "translation": "[n][n]不行"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message43",
     "id": "43",
     "text": "[n][n]ムズカシイ",
-    "translation": "[n][n]太难了"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message44",
     "id": "44",
     "text": "[n][n]オマエ",
-    "translation": "[n][n]你"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message45",
     "id": "45",
     "text": "[n][n]タメシ　ニ　ヤッテミロ",
-    "translation": "[n][n]要不要　试试"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message46",
     "id": "46",
     "text": "[n][n]ヘタクソ　プレイ　ミテ",
-    "translation": "[n][n]你　弹得烂"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message47",
     "id": "47",
     "text": "[n][n]オレ　ジシン　ツケタイ　",
-    "translation": "[n][n]我　有自信"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message48",
     "id": "48",
     "text": "[n][n]ココ　キテ　スワレ",
-    "translation": "[n][n]来这里　坐下"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message49",
     "id": "49",
     "text": "[n][n]オテホンガ　キキタケレバ",
-    "translation": "[n][n]想听示范　的话"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message50",
     "id": "50",
     "text": "[n][n]テープガ　アル　カラ",
-    "translation": "[n][n]这里　磁带"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message51",
     "id": "51",
     "text": "[n][n]イッテクレ",
-    "translation": "[n][n]如何"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message52",
     "id": "52",
     "text": "[n][n]キョウ　ハジメテ",
-    "translation": "[n][n]对于　第一次"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message53",
     "id": "53",
     "text": "[n][n]ヤッタ　ワリニハ",
-    "translation": "[n][n]不得不说"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message54",
     "id": "54",
     "text": "[n][n]ナカナカ　ヤルナ",
-    "translation": "[n][n]还挺好"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message55",
     "id": "55",
     "text": "[n][n]デモ　ツギノ　キョクハ",
-    "translation": "[n][n]不过　下一首"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message56",
     "id": "56",
     "text": "[n][n]デキルハズ　ナイ",
-    "translation": "[n][n]肯定　不行了"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message57",
     "id": "57",
     "text": "[n][n]オレニモ　デキナイ",
-    "translation": "[n][n]我　也弹不来"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message58",
     "id": "58",
     "text": "[n][n]スゴイヨ",
-    "translation": "[n][n]真厉害呀"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message59",
     "id": "59",
     "text": "[n][n]マイッチャウナ",
-    "translation": "[n][n]遭了　你　这么好"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message60",
     "id": "60",
     "text": "[n][n]オレノ　タチバ　ナイヨ",
-    "translation": "[n][n]我　怎么办"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message61",
     "id": "61",
     "text": "[n][n]ツギノ　キョクモ",
-    "translation": "[n][n]下一首"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message62",
     "id": "62",
     "text": "[n][n]マサカ　デキチャッタリ　シテ‥",
-    "translation": "[n][n]你　不会也　好吧‥"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message63",
     "id": "63",
     "text": "[n][n]コレダ‥　モンナ‥",
-    "translation": "[n][n]如我‥　所料‥"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message64",
     "id": "64",
     "text": "[n][n]ツギノモ　デキルンデショ‥",
-    "translation": "[n][n]再下一首　也能吧‥"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message65",
     "id": "65",
     "text": "[n][n]スゴイネ‥",
-    "translation": "[n][n]太精彩了‥"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message66",
     "id": "66",
     "text": "[n][n]モウ‥",
-    "translation": "[n][n]已经‥"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message67",
     "id": "67",
     "text": "[n][n]イイヨ‥",
-    "translation": "[n][n]够了‥"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message68",
     "id": "68",
     "text": "[n][n]ヤメテクレ‥",
-    "translation": "[n][n]别再　弹了‥"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message69",
     "id": "69",
     "text": "[n][n]イマノ‥",
-    "translation": "[n][n]刚刚这首‥"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message70",
     "id": "70",
     "text": "[n][n]キョクハ‥",
-    "translation": "[n][n]这首‥"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message71",
     "id": "71",
     "text": "[n][n]イチバン‥",
-    "translation": "[n][n]已经是‥"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message72",
     "id": "72",
     "text": "[n][n]ムズ‥　カシイ‥",
-    "translation": "[n][n]最难‥　的‥"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message73",
     "id": "73",
     "text": "[n][n]ヤツ‥",
-    "translation": "[n][n]一首了‥"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message74",
     "id": "74",
     "text": "[n][n]オマエ‥　ノ‥",
-    "translation": "[n][n]你的‥"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message75",
     "id": "75",
     "text": "[n][n]ギャム‥　ラン‥",
-    "translation": "[n][n]甘‥　美兰‥"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message76",
     "id": "76",
     "text": "[n][n]サル‥　ナミ‥",
-    "translation": "[n][n]和猴子‥　一样‥"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message77",
     "id": "77",
     "text": "[n][n]オマエ　ウマイ",
-    "translation": "[n][n]你　厉害"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message78",
     "id": "78",
     "text": "[n][n]オレ　ヘタ",
-    "translation": "[n][n]我　好烂"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message79",
     "id": "79",
     "text": "[n][n]オレ　クヤシイ",
-    "translation": "[n][n]我　不甘心"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message80",
     "id": "80",
     "text": "[n][n]オレ　シュギョウ　タリナイ",
-    "translation": "[n][n]我　修行　不足"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message81",
     "id": "81",
     "text": "[n][n]キソカラ　ヤリナオス",
-    "translation": "[n][n]得从头　再来"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message82",
     "id": "82",
     "text": "[n][n]ドウセ　サイノウ　ナイケド",
-    "translation": "[n][n]反正　我　没天赋"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message83",
     "id": "83",
     "text": "[n][n]オレナリニ　ガンバル",
-    "translation": "[n][n]我要　尽力　试试"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message84",
     "id": "84",
     "text": "[n][n]ココキテ　スワレ　ダッテ",
-    "translation": "[n][n]来这里　坐下"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message85",
     "id": "85",
     "text": "[n][n]スワッタラ　ドウデスカ",
-    "translation": "[n][n]坐下后　如何"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message86",
     "id": "86",
     "text": "[n][n]ギャムラン　ノ　ダイセンセイ‥",
-    "translation": "[n][n]甘美兰　大老师‥"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message87",
     "id": "87",
     "text": "[n][n]オマエガ　ココニ　クルコトハ",
-    "translation": "[n][n]你会　来这里"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message88",
     "id": "88",
     "text": "[n][n]シッテタ",
-    "translation": "[n][n]我们　早就知道了"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message89",
     "id": "89",
     "text": "[n][n]ヒロッタ　イシニ",
-    "translation": "[n][n]在　捡到的　石头上"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message90",
     "id": "90",
     "text": "[n][n]カイテアッタ",
-    "translation": "[n][n]写着呢"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message91",
     "id": "91",
     "text": "[n][n]ソノイシ　カタクテ　クエナイ",
-    "translation": "[n][n]石头　硬　吃不了"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message92",
     "id": "92",
     "text": "[n][n]デスッテ",
-    "translation": "[n][n]它们是这么说的"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message93",
     "id": "93",
     "text": "[n][n]ヨカッタデスネ　ダイセンセイ‥",
-    "translation": "[n][n]太好了呀　大老师‥"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message94",
     "id": "94",
     "text": "[n][n]ユウメイデスネ　ダイセンセイ‥",
-    "translation": "[n][n]您　真有名呀　大老师‥"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message95",
     "id": "95",
     "text": "[n][n]オレタチ　イラナイ",
-    "translation": "[n][n]我们　不要"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message96",
     "id": "96",
     "text": "[n][n]オマエ　モッテイケ",
-    "translation": "[n][n]你　拿去"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message97",
     "id": "97",
     "text": "[n][n]ソレデハ　コレヨリ",
-    "translation": "[n][n]那么　现在开始"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message98",
     "id": "98",
     "text": "[n][n]ギャムラン　ノ",
-    "translation": "[n][n]庆祝　神圣"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message99",
     "id": "99",
     "text": "[n][n]ナイスプレイ　タタエル",
-    "translation": "[n][n]甘美兰"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message100",
     "id": "100",
     "text": "[n][n]ギシキ　オコナウ",
-    "translation": "[n][n]的　演奏　仪式"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message101",
     "id": "101",
     "text": "[n][n]‥チキショウ",
-    "translation": "[n][n]‥可恶"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message102",
     "id": "102",
     "text": "[n][n]‥デンパリキュール　カ‥",
-    "translation": "[n][n]‥居然是　电波利口酒‥"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message103",
     "id": "103",
     "text": "[n][n]ヨウゴザンシタ　ダイセンセイ‥",
-    "translation": "[n][n]这么厉害啊　大老师‥"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message104",
     "id": "104",
     "text": "[n]おむかえにきましたで",
-    "translation": "[n]咱来接你啦"
+    "translation": ""
   },
   {
     "file": "fune_str.c",
     "label": "message105",
     "id": "105",
     "text": "どうしはりました！？[n]気分でも悪いんですか！？[n]しっかりしなはれ‥",
-    "translation": "怎么啦这是！？[n]是不舒服吗！？[n]振作点呀‥"
+    "translation": ""
   },
   {
     "file": "fus_str.c",
@@ -15439,168 +15439,168 @@
     "label": "message00",
     "id": "0",
     "text": "今夜は真夜中大学に[n]新入生の[m]が[n]来たぞな",
-    "translation": "今晚深夜大学里[n]来了位新同学[m]"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message01",
     "id": "1",
     "text": "みんな、仲良くしてやるぞなもし",
-    "translation": "大家好好相处吧"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message02",
     "id": "2",
     "text": "あんさんは新入りやからね[n]後ろの席やで[p]ちょっと[n]きゅうくつやけど[n]がまんしぃや",
-    "translation": "您不是新生嘛[n]就坐后排的位置吧[p]虽然是有点挤[n]忍忍就好咯"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message03",
     "id": "3",
     "text": "きり～つ",
-    "translation": "起～立"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message04",
     "id": "4",
     "text": "れ～い",
-    "translation": "敬～礼"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message05",
     "id": "5",
     "text": "ちゃくせ～き",
-    "translation": "坐～下"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message06",
     "id": "6",
     "text": "それでは授業を始めるぞなもし",
-    "translation": "那么我们开始上课"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message07",
     "id": "7",
     "text": "今日は「月」について[n]みんなで勉強するぞなもし",
-    "translation": "今天我们一同学习[n]关于「月亮」的知识"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message08",
     "id": "8",
     "text": "新入生の[m]には[n]難しいかもしれんが[p]分かる所だけ[n]聞いてればいいぞな[p]諸君もご存知のとおり[n]昔、月の住人と地上の人々は[n]仲良く暮らしていたぞなもし[p]…しかしながら[n]最近、奇妙な現象が[n]起こっているぞなもし[p]月の光が失われて以来[n]地上の人々は月の住人達の事を[n]忘れてしまったぞなもし",
-    "translation": "对新生的[m]而言[n]或许有些难度[p]不过你只需注意[n]能理解的部分就行[p]正如大家所知[n]从前，月亮的居民[n]与地上的人们曾和睦共处[p]…但近来[n]发生了一些[n]奇妙的现象[p]自月光消失之后[n]地上的人们便将月亮的居民[n]彻底遗忘了"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message09",
     "id": "9",
     "text": "なんで忘れたんやろ？[n]あんなに仲良く[n]やってはったのにね…",
-    "translation": "为啥会忘记呀？[n]以前明明[n]那么要好的…"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message10",
     "id": "10",
     "text": "それが人間ぞなもし",
-    "translation": "这便是人类的本性"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message11",
     "id": "11",
     "text": "…人間って忘れっぽいんやね",
-    "translation": "…人类可真是健忘呀"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message12",
     "id": "12",
     "text": "今では誰も憶えちゃいない[p]忘れられた世界の住人達…[p]今ごろ、どうしているのやら…",
-    "translation": "现在没人还记得咯[p]被遗忘的世界的居民们…[p]这会儿，不知过得咋样啦…"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message13",
     "id": "13",
     "text": "…さらに奇妙な事に[p]町の人間達は[n]勇者などというものを[n]作りだして[p]地上に取り残された[n]月の住人達を[n]皆殺しにしているぞなもし",
-    "translation": "…更奇怪的是[p]镇上的人类[n]创造出了所谓的「勇者」[p]将滞留于地上的月亮居民[n]全都赶尽杀绝了"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message14",
     "id": "14",
     "text": "ヤバイで先生…[p]このまま、ほっておくと[n]わしら鳥族にも危険が[n]およぶかもしれへんで",
-    "translation": "这可糟啦老师…[p]再这么放任不管的话[n]咱们鸟类一族[n]说不定也会有危险啊"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message15",
     "id": "15",
     "text": "…この世界に起こった異変を[n]根本から究明する必要が[n]あるぞなもし",
-    "translation": "…所以必须从根本上[n]查明这个世界发生的异变"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message16",
     "id": "16",
     "text": "月の光が消えたという事は[n]月にある「光の扉」に[n]何か起こっているぞなもし[p]それだけははっきり[n]言えるぞなもし",
-    "translation": "月光消失这件事[n]说明月亮上的「光之扉」[n]必定发生了异常[p]这一点是可以[n]明确断言的"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message17",
     "id": "17",
     "text": "せやけど、どうしたら[n]ええんです先生？[p]どうやって原因を[n]究明すればええの？",
-    "translation": "话虽如此，要怎么做[n]才好呀老师？[p]该咋查明[n]原因才对呀？"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message18",
     "id": "18",
     "text": "月にいって調べるのが[n]一番ぞなもし",
-    "translation": "前往月亮进行调查[n]是最稳妥的选择"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message19",
     "id": "19",
     "text": "そやね、それがええね",
-    "translation": "是呀，这样确实最好"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message20",
     "id": "20",
     "text": "…しかし[n]昔は隣りの家ほどに[n]近かった月世界…[p]…今では宇宙を[n]越えなければならないほど[n]遠くの遠くにあるぞなもし…",
-    "translation": "…但从前[n]近如邻家的[n]月亮世界…[p]…如今却远到[n]必须穿越宇宙[n]才能抵达了…"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message21",
     "id": "21",
     "text": "あかん、あきません[n]そら遠すぎますわ",
-    "translation": "不行不行[n]也太远了吧"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message22",
     "id": "22",
     "text": "鳥には飛べねぇ距離だな",
-    "translation": "这距离鸟儿也飞不到呀"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message23",
     "id": "23",
     "text": "…大丈夫、[n]人間にも月の記憶がかすかに[n]残っている者達がいるぞなもし",
-    "translation": "…没事的[n]人类当中也有[n]依稀残留着月亮记忆的人"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
@@ -15621,14 +15621,14 @@
     "label": "message26",
     "id": "26",
     "text": "彼らがロケットを完成させれば[n]きっと月に行けるぞなもし",
-    "translation": "只要他们成功研制出火箭[n]就一定能抵达月亮了"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message27",
     "id": "27",
     "text": "月か～ええねぇ～[n]わしも行ってみたいね～[p]ヨシダ観光も[n]次は宇宙やねぇ[n]宇宙に進出せなねぇ",
-    "translation": "月亮呀～真不错呀～[n]咱也想去瞅瞅呀～[p]吉田观光[n]要不下次[n]进军宇宙吧"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
@@ -15642,224 +15642,224 @@
     "label": "message29",
     "id": "29",
     "text": "…もう、そろそろ[n]夜が明けるぞなもし[p]今日の授業はここまでぞなもし",
-    "translation": "…时间不早了[n]天也快亮了[p]今天的课程就到此结束"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message30",
     "id": "30",
     "text": "今日は「夢」について[n]勉強するぞなもし[p]面白い夢を見た人は[n]発表するぞなもし",
-    "translation": "今天我们学习[n]关于「梦」的知识[p]做了有趣的梦的人[n]可以进行分享"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message31",
     "id": "31",
     "text": "は～い、は～い[n]",
-    "translation": "老师，老～师[n]"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message32",
     "id": "32",
     "text": "はい、ヨシダくん",
-    "translation": "吉田同学"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message33",
     "id": "33",
     "text": "わし最近、面白い夢みたで[p]女神様の夢…",
-    "translation": "咱最近做了个好玩的梦[p]是关于女神大人的梦…"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message34",
     "id": "34",
     "text": "ほほう…",
-    "translation": "哦？是吗…"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message35",
     "id": "35",
     "text": "…小さな部屋に[n]テレビが一台あったんよ[p]スイッチいれたら……[p]…テレビの中に[n]わしがおるの…[p]ひょえ～って思ったら[n]まわりが突然[n]温泉になってね…[p]驚いたんやけど、[n]気持ちよさそうやから[p]しばらく[n]お湯につかる事にしたんよ",
-    "translation": "…就一个小小的房间里[n]放着一台电视[p]咱一打开开关……[p]…电视里[n]居然有咱…[p]正吓了一跳的时候[n]周围突然[n]变成温泉啦…[p]咱虽然吓了一跳[n]但这温泉看起来不错[p]咱就打算[n]在水里泡一会儿"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message36",
     "id": "36",
     "text": "…女神様ってのは[n]いつ出るんだぁ？",
-    "translation": "…女神大人[n]什么时候才在你的梦中出场呀？"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message37",
     "id": "37",
     "text": "まあまあ[n]そう、あせらんと[n]聞きなはれ、ガセはん[p]…そんで、あったかい温泉に[n]つかってピケ～っとしてたらね[p]湯気の向うから[n]女の人が歩いてくるんよ[p]「背中流しましょか？」[n]って聞いたら[p]「[m]を助けて[n]あげなさい」って言うんよ…[p]何や分からんかったけど[n]わしが「はい」って[n]うなずいたらね…[p]いきなり世界が[n]ヒマワリだらけになってね[p]…ハートがたくさん[n]飛んで来たんよ[p]不思議な夢やったなぁ",
-    "translation": "别急别急[n]听咱慢慢说，别瞎着急[p]…然后，咱在暖暖的温泉里[n]泡得正舒服的时候[p]从雾气对面[n]走来一个小姐姐[p]先问咱「要帮你搓背吗？」[n]接着又说[p]「你一定要帮帮[m]呀」…[p]咱虽然没搞明白啥意思[n]但还是点头说「好呀」[n]然后…[p]突然之间[n]整个世界都变成[n]向日葵的海洋啦[p]…还有好多好多爱心[n]飘过来[p]真是个神奇的梦呀"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message38",
     "id": "38",
     "text": "それも夢…[p]これも夢…[p]あちらの世界が夢ならば[p]こちらの世界もまた夢か…",
-    "translation": "那也是梦…[p]这也是梦…[p]如果那边的世界是梦的话[p]那这边的世界难道也是梦吗…"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message39",
     "id": "39",
     "text": "…そうやって[n]夢を憶えていられるのは[n]我々鳥族の能力ぞなもし[p]これからも、[n]鳥に磨きをかけるぞなもし",
-    "translation": "…像这样，能够如此[n]清晰记得梦境[n]是我们鸟类的能力[p]今后记得[n]继续磨练这份能力哦"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message40",
     "id": "40",
     "text": "へ～[p]鳥は夢を忘れねぇんだな…",
-    "translation": "诶～[p]鸟类居然不会忘记梦呀…"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message41",
     "id": "41",
     "text": "…夢を忘れなければ[n]月の住人達の救いを求める声が[n]聞こえるぞなもし",
-    "translation": "…只要不忘记梦境[n]就能听到[n]月亮居民们求救的声音"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message42",
     "id": "42",
     "text": "…せやけど、人間には無理やろね[n]なんせ人間は[n]「忘れん坊」やからね…",
-    "translation": "…可是，人类估计不行吧[n]毕竟人类[n]都是「健忘」的呀…"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message43",
     "id": "43",
     "text": "…[m]は[n]夢を憶えてはる？",
-    "translation": "…[m][n]你还记得自己的梦吗？"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message44",
     "id": "44",
     "text": "昨日見た夢なんか[n]ちっとも憶えてねぇや",
-    "translation": "昨天做的梦啥的[n]一点儿都记不住啦"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message45",
     "id": "45",
     "text": "…[m]の夢か",
-    "translation": "…[m]的梦"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message46",
     "id": "46",
     "text": "…もう、そろそろ[n]夜が明けるぞなもし[p]今日の授業はここまでぞなもし",
-    "translation": "…时间不早了[n]天也快亮了[p]今天的课程就到此结束"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message47",
     "id": "47",
     "text": "先生～[p]質問！[n]質問！",
-    "translation": "老师～[p]我有问题！[n]有问题！"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message48",
     "id": "48",
     "text": "はい、ヨシダさん",
-    "translation": "吉田同学"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message49",
     "id": "49",
     "text": "なんで人間は「忘れん坊」に[n]なったんやろね？",
-    "translation": "为啥人类会变得[n]「健忘」呀？"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message50",
     "id": "50",
     "text": "ほほう、なかなか[n]良い質問ぞなもし",
-    "translation": "哦？这是个[n]很有价值的问题"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message51",
     "id": "51",
     "text": "…それでは今日の授業、[n]みんなで「人間」について[n]勉強するぞなもし",
-    "translation": "…那么今天的课程[n]我们就一同[n]探讨「人类」吧"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message52",
     "id": "52",
     "text": "みんなもご存知の通り[n]人間というのはまことに[n]不思議な生き物ぞなもし[p]月の光が消えて以来…[n]人間は「忘れん坊」に[n]なってしまったぞなもし",
-    "translation": "正如大家所知[n]人类是一种[n]非常奇妙的生物[p]自月光消失之后…[n]人类便变得[n]「健忘」起来了"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message53",
     "id": "53",
     "text": "月の住人の事を忘れ…[n]夢の中の出来事を忘れ…",
-    "translation": "忘记了月亮的居民…[n]忘记了梦中的经历…"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message54",
     "id": "54",
     "text": "…そして今では[n]月の光が消えたあの日…",
-    "translation": "…如今连[n]月光消失的那一天…"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message55",
     "id": "55",
     "text": "…あれほど混乱していた事さえ[n]忘れてしまっているぞなもし……",
-    "translation": "…连当时那般混乱的场面[n]也都忘得一干二净……"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message56",
     "id": "56",
     "text": "あの時は[n]えらい慌ててはったもんね[n]町の人ら…[p]パニックやったからね",
-    "translation": "那时候呀[n]镇上的人们[n]可慌张啦…[p]都乱成一团咯"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message57",
     "id": "57",
     "text": "「月の光をドラゴンが食べた～」[p]「次は町を食べにくるぞ～」[p]「世界が滅ぶぞ～」ってな",
-    "translation": "都在喊「月光被龙吃掉啦～」[p]「接下来就要吃镇子啦～」[p]「世界要毁灭啦～」啥的"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message58",
     "id": "58",
     "text": "…せやけどみんな[n]すっかり忘れてしもて…[p]月が消えた事なんか[n]どうでもええみたいやね",
-    "translation": "…可现在大家[n]都忘光了…[p]连月亮消失这件事[n]都觉得无所谓了"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message59",
     "id": "59",
     "text": "…それが人間ぞなもし",
-    "translation": "…这便是人类"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message60",
     "id": "60",
     "text": "人間てほんまにアホやねぇ",
-    "translation": "人类可真是傻乎乎的"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
@@ -15894,217 +15894,217 @@
     "label": "message65",
     "id": "65",
     "text": "人は皆、忘れん坊…[p]悲しい事も楽しい事も[p]なにもかも忘れて…[p]いったいどこへ流れゆく…",
-    "translation": "人类，都是健忘的…[p]悲伤的事也好快乐的事也好[p]全都忘得一干二净…[p]到底要飘向何方呢…"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message66",
     "id": "66",
     "text": "…ムーンワールドがこれから[n]いったいどうなるのか…[p]…それは誰にも[n]わからんぞなもし[p]…もう、そろそろ[n]夜が明けるぞなもし[p]今日の授業はここまでぞなもし",
-    "translation": "…月世界今后[n]究竟会如何…[p]…这一点无人[n]能够预知[p]…时间不早了[n]天也快亮了[p]今天的课程就到此结束"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message67",
     "id": "67",
     "text": "今日はみなさんに[n]悲しいお話があるぞなもし[p]…先生は今日で[n]定年になったぞなもし[p]定年退職ぞなもし",
-    "translation": "有一件遗憾的事要告知大家[p]…老师我[n]今天起就退休了[p]正式退休"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message68",
     "id": "68",
     "text": "そういうわけで[n]今日が最後の授業ぞなもし",
-    "translation": "因此[n]今天是我最后的一课了"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message69",
     "id": "69",
     "text": "最後に先生は[n]君たちに教えたい事が[n]あるぞなもし",
-    "translation": "最后[n]我有一件重要的事[n]想教给大家"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message70",
     "id": "70",
     "text": "何やろね…？",
-    "translation": "会是啥事儿呀…？"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message71",
     "id": "71",
     "text": "それは…[p]ラブ",
-    "translation": "那就是…[p]爱"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message72",
     "id": "72",
     "text": "ラブ！？",
-    "translation": "爱！？"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message73",
     "id": "73",
     "text": "ラブ！？",
-    "translation": "爱！？"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message74",
     "id": "74",
     "text": "ラブ！？",
-    "translation": "爱！？"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message75",
     "id": "75",
     "text": "……そう[n]最後の授業は[n]ラブについてぞなもし…",
-    "translation": "……没错[n]最后一课[n]我们探讨的主题便是爱…"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message76",
     "id": "76",
     "text": "…それでは[n]みなさんに質問するぞなもし",
-    "translation": "…那么现在[n]我要向大家提出一个问题"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message77",
     "id": "77",
     "text": "ラブとはなんぞや？",
-    "translation": "爱究竟是什么？"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message78",
     "id": "78",
     "text": "無茶苦茶[n]難しい質問や！[p]今日は先生、厳しすぎるで！",
-    "translation": "这问题[n]也太难啦！[p]老师今天[n]也太严格了吧！"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message79",
     "id": "79",
     "text": "夢の中…[p]月の女神がささやく…[p]…愛に満ちれば[p]扉が開くと…",
-    "translation": "在梦中…[p]月亮女神轻声低语…[p]…心中充满爱[p]门便会开启…"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message80",
     "id": "80",
     "text": "故郷の石板に書いてあったで[n]この世界はラブに[n]満ちてるんやって[p]ほんで[n][m]がラブを[n]集めるんやって",
-    "translation": "故乡的石板上写着[n]这个世界充满了爱[p]而，[m][n]要去收集这些爱"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message81",
     "id": "81",
     "text": "…そう、この世界には[n]数えきれんほどのラブが[n]隠されているぞなもし",
-    "translation": "…没错，这个世界上[n]隐藏着无数的爱"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message82",
     "id": "82",
     "text": "せやけど[n]ラブが何かって聞かれても[n]そんなん、わからんで先生…",
-    "translation": "可是[n]就算被问爱是什么[n]咱也搞不懂呀老师…"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message83",
     "id": "83",
     "text": "ヨシダさんは[n]正直でよろしいぞなもし[p]わからないという事を[n]わからないと言える[p]…それは進歩の兆しぞなもし[p]しかし…[p]この中で[n]答えに近づいている者も[n]いるぞなもし",
-    "translation": "吉田同学的[n]这份坦诚非常可贵[p]能够坦然承认[n]自己不懂的地方[p]…这是进步的征兆[p]但…[p]在场的各位中[n]已经有人[n]比较接近答案了"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message84",
     "id": "84",
     "text": "誰や、それ？",
-    "translation": "是谁呀？"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message85",
     "id": "85",
     "text": "それは…[p][m]ぞなもし",
-    "translation": "那便是…[p][m]"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message86",
     "id": "86",
     "text": "[m][n]",
-    "translation": "[m][n]"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message87",
     "id": "87",
     "text": "やるじゃねぇか",
-    "translation": "真不赖呀"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message88",
     "id": "88",
     "text": "すごいやん[n][m]～",
-    "translation": "这么厉害啊[n][m]～"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message89",
     "id": "89",
     "text": "「ラブとは何か？」[p]今日は少し難しい[n]質問をしてみたぞな…[p]けれど今、諸君らが[n]答えられなくても[n]かまわんぞなもし[p]いつかどこかの夜空で[n]逢う時までの宿題ぞなもし…[p]百人いれば百人のラブ…[p]いつか諸君らは[n]自分自身の答えを[n]見つけ出すぞなもし",
-    "translation": "「爱是什么？」[p]老师今天故意[n]问了个有点难的问题…[p]不过现在大家[n]就算答不上来[n]也没关系[p]就当是留给大家的作业[n]直到某天在某个夜空下[n]重逢时，我们再解答吧…[p]一百个人就有一百种爱…[p]总有一天大家[n]都会找到[n]属于自己的答案"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message90",
     "id": "90",
     "text": "…それでは諸君[n]今日からしばらく[n]真夜中大学は休講するぞなもし",
-    "translation": "…那么各位[n]从今日起[n]深夜大学将暂停授课一段时间"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message91",
     "id": "91",
     "text": "さらばぞな[n]真夜中大学の生徒諸君[p]これからも勉強にはげむぞなもし",
-    "translation": "再见了[n]深夜大学的同学们[p]今后也请继续努力学习吧"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message92",
     "id": "92",
     "text": "さようなら",
-    "translation": "再见"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message93",
     "id": "93",
     "text": "あばよ",
-    "translation": "拜拜"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message94",
     "id": "94",
     "text": "さいなら～[n]先生～",
-    "translation": "再见啦～[n]老师～"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message95",
     "id": "95",
     "text": "よ～し[p]わしも商売の世界にかえって[n]いちからやりなおしや！[p]はたらくで～",
-    "translation": "好嘞[p]咱也回到生意场上[n]重新开始打拼啦！[p]加油干咯～"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
@@ -16279,7 +16279,7 @@
     "label": "message120",
     "id": "120",
     "text": "親愛なるニッカ様へ[p]宇宙に神秘[n]儀式に修行[p]神は怒っておりまする　　　　　[n]神は嘆いておりまする　　　　　[p]あなたに神のお導き…　　　　　[n]午後の礼拝へぜひどうぞ　　　　[n]　　　　　　　　　　聖者アダー",
-    "translation": "致敬爱的尼卡[p]宇宙藏神秘[n]仪式伴修行[p]神明正在发怒　　　　　[n]神明正在悲叹　　　　　[p]愿神为你指引…　　　　　[n]诚邀你参加午后礼拜　　　　[n]　　　　　　　　　　圣者阿达"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
@@ -20556,28 +20556,28 @@
     "label": "message18",
     "id": "18",
     "text": "誰だ！",
-    "translation": "是谁！"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message19",
     "id": "19",
     "text": "おまえも勇者の仲間か？",
-    "translation": "你也是那个勇者的同伙？"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message20",
     "id": "20",
     "text": "はい",
-    "translation": "是的"
+    "translation": "是"
   },
   {
     "file": "hore_str.c",
     "label": "message21",
     "id": "21",
     "text": "ちがいます",
-    "translation": "你搞错了"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
@@ -20591,21 +20591,21 @@
     "label": "message23",
     "id": "23",
     "text": "じゃあ、なんの用だ？",
-    "translation": "那，你来这里干什么？"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message24",
     "id": "24",
     "text": "シュテイン博士を探しに",
-    "translation": "我是来找黑格博士的"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message25",
     "id": "25",
     "text": "なんでもない",
-    "translation": "没什么"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
@@ -20626,7 +20626,7 @@
     "label": "message28",
     "id": "28",
     "text": "わからないよ",
-    "translation": "我不知道"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
@@ -20661,14 +20661,14 @@
     "label": "message33",
     "id": "33",
     "text": "知ってる",
-    "translation": "我知道的"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message34",
     "id": "34",
     "text": "知らない",
-    "translation": "不认识"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
@@ -28179,7 +28179,7 @@
     "label": "message29",
     "id": "29",
     "text": "ほんま[n]お星様って不思議やねぇ～",
-    "translation": "真的[n]星星这东西可真神奇呀～"
+    "translation": "真的呀[n]星星这东西可真神奇呀～"
   },
   {
     "file": "mo00_str.c",
