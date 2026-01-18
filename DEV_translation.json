@@ -1453,994 +1453,994 @@
     "label": "message00",
     "id": "0",
     "text": "ハあい[n]キみ、はじめマしてねー",
-    "translation": "嗨，你这家伙[n]我们是初次见面呢ー"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message01",
     "id": "1",
     "text": "ワたくし、[n]アダーと呼ばれておるの[n]ナまえがアダー！",
-    "translation": "鄙人[n]本名阿达[n]叫我阿达就好！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message02",
     "id": "2",
     "text": "ムむむむ！[n]フんぬーーっ！",
-    "translation": "唔唔唔唔！[n]哼嗯ーー！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message03",
     "id": "3",
     "text": "キみ、見たかんじ[n]ビょうきにかかってるね！[n]ウん、ビょうきーーっ！",
-    "translation": "你，看起来[n]好像得了病呢！[n]嗯，是病ーー！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message04",
     "id": "4",
     "text": "カらだが！[n]スケスケ！",
-    "translation": "身体！[n]又透又虚！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message05",
     "id": "5",
     "text": "[n]‥‥うフフ‥",
-    "translation": "[n]‥‥唔呵呵‥"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message06",
     "id": "6",
     "text": "こナいだも[n]スケスケのオねエちゃんが[n]こコに来た",
-    "translation": "前阵子也有个[n]又透又虚的小姐姐[n]来过这里"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message07",
     "id": "7",
     "text": "ビょうきだと言ったら[n]かんカンに怒って[n]出て行ってしまっタ‥",
-    "translation": "鄙人说她是病了[n]她却大发雷霆[n]跑了出去‥"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message08",
     "id": "8",
     "text": "キっとこの先の[n]あくマのおうちに[n]行ったのでショウ",
-    "translation": "估摸着，是去了[n]前方那个恶魔之家吧"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message09",
     "id": "9",
     "text": "あソこは怖い！[n]今ごろきっとガイコツー！",
-    "translation": "那里可是非常恐怖的！[n]恐怕她现在也早已化成骷髅了ー！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message10",
     "id": "10",
     "text": "ヒー！[n]ガイコツー！",
-    "translation": "咿ー！[n]骷髅ー！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message11",
     "id": "11",
     "text": "どんな子でした？",
-    "translation": "她是个怎样的女孩子？"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message12",
     "id": "12",
     "text": "今はどこに？",
-    "translation": "她现在在哪里？"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message13",
     "id": "13",
     "text": "しかし喜べ！[n]キみのビょうきは心配ない！[n]なぜナら‥",
-    "translation": "但是庆幸吧！[n]你的病不需要担心！[n]因为‥"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message14",
     "id": "14",
     "text": "実は今、ここに[n]「神のつかイ」が[n]いラっしゃるのダ！",
-    "translation": "其实这里[n]有「神之使者」[n]驾临了哒！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message15",
     "id": "15",
     "text": "神のつかイのちかラなら[n]スケスケ→ミエミエなど[n]きっとかーんタン",
-    "translation": "依靠神之使者的力量[n]让你从透明→显形之类[n]也是小菜一碟"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message16",
     "id": "16",
     "text": "[n]目を閉じるのでごザいます",
-    "translation": "[n]请闭上双眼"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message17",
     "id": "17",
     "text": "[n]目を閉じるのでゴざいます",
-    "translation": "[n]请闭上眼睛"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message18",
     "id": "18",
     "text": "[n]目を閉じるのデございます",
-    "translation": "[n]请闭上眼珠"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message19",
     "id": "19",
     "text": "[n]するってえと　見えてきます",
-    "translation": "[n]这么一来　你才能洞悉"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message20",
     "id": "20",
     "text": "[n]するってぇと　見えてきます",
-    "translation": "[n]这～么一来　你就能洞悉"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message21",
     "id": "21",
     "text": "[n]するってーと　見えてきます",
-    "translation": "[n]这ー么一来　就能洞悉"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message22",
     "id": "22",
     "text": "[n]心のまなこで見たそれは",
-    "translation": "[n]用心灵之眼观察，你会看到"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message23",
     "id": "23",
     "text": "[n]心のまなこで見るそれは",
-    "translation": "[n]用心灵之眼观察，你看到"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message24",
     "id": "24",
     "text": "[n]心のまなこで見ろそれは",
-    "translation": "[n]用心灵之眼观察吧，你会看到"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message25",
     "id": "25",
     "text": "[n]すんばらしいほど美しい‥",
-    "translation": "[n]美到令人惊叹‥"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message26",
     "id": "26",
     "text": "[n]みすぼらしいほど美しい‥",
-    "translation": "[n]美到透着穷酸‥"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message27",
     "id": "27",
     "text": "[n]こにくらしいほど美しい‥",
-    "translation": "[n]美到惹人嫉恨‥"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message28",
     "id": "28",
     "text": "[n]あーああーああーあー　美しい！",
-    "translation": "[n]啊ー啊啊ー啊啊ー啊ー　好美！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message29",
     "id": "29",
     "text": "[n]あーあーああーああー　美しい！",
-    "translation": "[n]啊ー啊ー啊啊ー啊啊ー　好美！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message30",
     "id": "30",
     "text": "[n]あーああーあーああー　美しい！",
-    "translation": "[n]啊ー啊啊ー啊ー啊啊ー　好美！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message31",
     "id": "31",
     "text": "[n]この　ひろおい宇宙のかなた",
-    "translation": "[n]在这　广阔宇宙的彼方"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message32",
     "id": "32",
     "text": "[n]この　ひろぉぃ宇宙のかなた",
-    "translation": "[n]在这　广～阔宇宙的彼方"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message33",
     "id": "33",
     "text": "[n]この　ひろぉい宇宙のかなた",
-    "translation": "[n]在这　广阔～宇宙的彼方"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message34",
     "id": "34",
     "text": "[n]６８２５９４３光年のはて",
-    "translation": "[n]６８２５９４３光年的尽头"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message35",
     "id": "35",
     "text": "[n]６８２９４５３光年のはて",
-    "translation": "[n]６８２９４５３光年的尽头"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message36",
     "id": "36",
     "text": "[n]６８２４５９３光年のはて",
-    "translation": "[n]６８２４５９３光年的尽头"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message37",
     "id": "37",
     "text": "[n]ぴぴぴぴぴぴぴぴっ！",
-    "translation": "[n]哔哔哔哔哔哔哔哔！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message38",
     "id": "38",
     "text": "[n]ぴぴぴぴぴぴぴぴぴっ！",
-    "translation": "[n]哔哔哔哔哔哔哔哔哔！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message39",
     "id": "39",
     "text": "[n]ぴぴぴぴぴぴぴっ！",
-    "translation": "[n]哔哔哔哔哔哔哔！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message40",
     "id": "40",
     "text": "[n]会ってみたいな神さまに",
-    "translation": "[n]好想见一见呀，神明大人"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message41",
     "id": "41",
     "text": "[n]会ってみたいよ神さまに",
-    "translation": "[n]好想见一见啊，神明大人"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message42",
     "id": "42",
     "text": "[n]会ってみたいね神さまに",
-    "translation": "[n]好想见一见呢，神明大人"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message43",
     "id": "43",
     "text": "おー！[n]はズれー！",
-    "translation": "噢ー！[n]猜错了ー！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message44",
     "id": "44",
     "text": "おミごと！[n]【神さまポエム】[n]くリアーだー！！",
-    "translation": "真精彩！[n]【神明之诗】[n]你终于通关了ー！！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message45",
     "id": "45",
     "text": "ヨロイの神もキっと[n]喜んでおられマす",
-    "translation": "铠甲之神大人[n]也一定会为你喝彩的"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message46",
     "id": "46",
     "text": "最初の修行[n]【神さまポエム】[n]はじメるかんね！",
-    "translation": "最初的修行[n]【神明之诗】[n]要开始啦！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message47",
     "id": "47",
     "text": "わたクしが[n]神さまにささげるポエムを[n]よみます",
-    "translation": "鄙人要[n]朗读献给神明的[n]诗歌"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message48",
     "id": "48",
     "text": "あなタは[n]それと同じポエムを[n]３つの中から選ぶのでス",
-    "translation": "你[n]要从３个之中选出[n]和鄙人念的一模一样的那首"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message49",
     "id": "49",
     "text": "次なる修行[n]【神さまボイス】[n]行クかんね！",
-    "translation": "接下来的修行[n]【神明之声】[n]要开始了喔！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message50",
     "id": "50",
     "text": "ちょイとうしろに[n]さがってくレや",
-    "translation": "稍微[n]往后退一点"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message51",
     "id": "51",
     "text": "まぼろシ隊の３人組[n]そーれ出現！[n]イッ！！",
-    "translation": "幻影队３人组[n]嘿ー哟，现身吧！[n]咿！！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message52",
     "id": "52",
     "text": "これよりわたクしが[n]神さまの声を[n]出しまース！",
-    "translation": "接下来鄙人[n]要发出神明的[n]声音ー！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message53",
     "id": "53",
     "text": "そのあとまぼろシ隊が[n]ひとりずつ[n]マネしまース",
-    "translation": "然后幻影队[n]会一个接一个[n]进行模仿ー"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message54",
     "id": "54",
     "text": "どのまぼろシちゃんが[n]きちんとマネできたか[n]あてればアタリ！",
-    "translation": "哪个小幻影[n]模仿的最好[n]只要你选中就行！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message55",
     "id": "55",
     "text": "あてればアタリ！[n]チュー！！[n]スたート！",
-    "translation": "选中就行！[n]啾！！[n]开始！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message56",
     "id": "56",
     "text": "[n]？？？？？？",
-    "translation": "[n]？？？？？？"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message57",
     "id": "57",
     "text": "[n]イらっしゃい　マしー！",
-    "translation": "[n]欢ー迎　光临ー！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message58",
     "id": "58",
     "text": "神のつかイの[n]アリがたーい話、聞きたい？",
-    "translation": "想听听神之使者的[n]金玉ー良言吗？"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message59",
     "id": "59",
     "text": "聞かせて！",
-    "translation": "请告诉我吧！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message60",
     "id": "60",
     "text": "興味ありません",
-    "translation": "没兴趣"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message61",
     "id": "61",
     "text": "よろしイ[n]そレは昨日のできごと‥",
-    "translation": "很好[n]那是昨天发生的事了‥"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message62",
     "id": "62",
     "text": "ヨロイをまとった[n]こーごーしいお方が[n]とつぜんあらワれて",
-    "translation": "有位身披铠甲[n]神圣庄严的大人[n]突然现身于此"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message63",
     "id": "63",
     "text": "光る鉄の棒をフりかざすと[n]見たコとのない生き物が[n]ゆらゆらと空を飛んできた",
-    "translation": "他拿着发光的铁棒轻轻一挥[n]有个我从未见过的奇异生物[n]就晃晃悠悠地飞上了天"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message64",
     "id": "64",
     "text": "きっトあのヨロイの方は[n]神さまにちがイない！",
-    "translation": "那位铠甲大人[n]毫无疑问就是神明大人啊！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message65",
     "id": "65",
     "text": "そしてあの生き物を[n]つかわしてくださったノダ！",
-    "translation": "所以他才派遣了那个生物[n]降临于此啊！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message66",
     "id": "66",
     "text": "しかしキみもビょうきとはいえ[n]神のツカいに会うには[n]世俗にまみれスぎ！",
-    "translation": "不过你啊，虽说是生病了[n]但就这副模样想见神之使者[n]还是太俗气啦！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message67",
     "id": "67",
     "text": "わたクしの「修行」を行なって[n]清ラかな心になれば[n]会わせることもでキるが‥",
-    "translation": "只要跟着鄙人的「修行」[n]修出一颗澄澈之心[n]也不是不能让你见一见‥"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message68",
     "id": "68",
     "text": "[n]修行する？",
-    "translation": "[n]要修行吗？"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message69",
     "id": "69",
     "text": "なんト！？[n]神に興味がなイとは[n]かなシいことだす‥",
-    "translation": "什嘛！？[n]对神没兴趣[n]真是悲哀的事哒‥"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message70",
     "id": "70",
     "text": "修行します",
-    "translation": "我要修行"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message71",
     "id": "71",
     "text": "修行はキライ",
-    "translation": "我讨厌修行"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message72",
     "id": "72",
     "text": "うヒー！[n]キみはなかなか[n]みどコろがありますナー！",
-    "translation": "呜嘻ー！[n]我看你[n]相当的有前途呐ー！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message73",
     "id": "73",
     "text": "[n]それジゃ　はじメるかんね！",
-    "translation": "[n]那么　要开始啦！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message74",
     "id": "74",
     "text": "うふフふ‥[n]修行がキライなキみでも[n]清ラかになる方法ありまっス",
-    "translation": "唔呵呵‥[n]就算你讨厌修行[n]其实也有个让你变得澄澈的法子"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message75",
     "id": "75",
     "text": "オ布施を払えば[n]修行しタのと同じ効果が[n]得られルみたい‥",
-    "translation": "只要支付布施[n]就能得到[n]和修行一样的效果‥"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message76",
     "id": "76",
     "text": "ビょうきでかわいそウ[n]サービス価格で[n]５００００ネカ！",
-    "translation": "看你生病了怪可怜的[n]给你优惠价吧[n]只要５００００才贝！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message77",
     "id": "77",
     "text": "[n]はい、オ布施ちょうだい",
-    "translation": "[n]来，把布施交出来"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message78",
     "id": "78",
     "text": "払います",
-    "translation": "我付"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message79",
     "id": "79",
     "text": "払えません",
-    "translation": "付不起"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message80",
     "id": "80",
     "text": "[n]チッ！",
-    "translation": "[n]切！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message81",
     "id": "81",
     "text": "それデは修行するしか[n]ありまセんな",
-    "translation": "那你，就只能[n]乖乖进行修行了呢"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message82",
     "id": "82",
     "text": "おオ、これは[n]神の話に興味のない少年",
-    "translation": "噢噢，这不是[n]对神的话题没兴趣的少年么"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message83",
     "id": "83",
     "text": "[n]なにしに来タの？",
-    "translation": "[n]你来干什么的？"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message84",
     "id": "84",
     "text": "神の使いの話を聞きたい",
-    "translation": "想听关于神之使者的话题"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message85",
     "id": "85",
     "text": "べつにー",
-    "translation": "没什么ー"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message86",
     "id": "86",
     "text": "やっとその気になっタのですか[n]シかしキみは、[n]神をぼーとくしてしマった",
-    "translation": "终于开窍了么[n]虽然你[n]已经亵渎了神明"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message87",
     "id": "87",
     "text": "でもキっと[n]わたクしの修行を行えば[n]神も許してくだサるに",
-    "translation": "但只要[n]跟着鄙人好好修行[n]神明大人肯定也会原谅你的"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message88",
     "id": "88",
     "text": "わたクしとキみの接点は[n]もうどこにモ存在しない[n]アバヨっと",
-    "translation": "鄙人和你的因缘[n]看来也已经走到尽头了[n]再见了您嘞"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message89",
     "id": "89",
     "text": "またこんど",
-    "translation": "下次再会吧"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message90",
     "id": "90",
     "text": "あらそウですか[n]アバヨっと",
-    "translation": "哎呀这样啊[n]再见了您嘞"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message91",
     "id": "91",
     "text": "[n]足りナいじゃないのさ",
-    "translation": "[n]这不是不够嘛"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message92",
     "id": "92",
     "text": "さーて、このマま[n]続けて次の修行に[n]チャレンジる？",
-    "translation": "那么ー，就这样[n]继续挑战[n]下一个修行吗？"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message93",
     "id": "93",
     "text": "んっごい！！[n]【神さまボイス】も[n]くリアーだー！！",
-    "translation": "精彩！！[n]【神明之声】[n]你也成功通关啦ー！！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message94",
     "id": "94",
     "text": "[n]くリアーだー！！",
-    "translation": "[n]通关啦ー！！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message95",
     "id": "95",
     "text": "んっごい！　んゴい！[n]【神さまフェイス】[n]くリアー！！",
-    "translation": "好厉害！　嗷厉害！[n]【神明之颜】[n]通关！！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message96",
     "id": "96",
     "text": "よくぞがんバった！！[n]おオ、みちがえるヨうに[n]清ラかになった！",
-    "translation": "亏你这么努力！！[n]哦哦，你变得清澈了[n]清澈得我都认不出来了！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message97",
     "id": "97",
     "text": "ありがとうございます",
-    "translation": "谢谢"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message98",
     "id": "98",
     "text": "ありがトうございマす",
-    "translation": "非ー常感谢"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message99",
     "id": "99",
     "text": "うーん、あイさつにはまだ[n]俗っぽさが残ってイるが[n]まあよろシい",
-    "translation": "嗯ー，你这寒暄里[n]还透着股俗气[n]但也罢了"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message100",
     "id": "100",
     "text": "おお！[n]あイさつも清ラかね！！[n]すんばラしい！[p]ごほうビに[n]こんナのあげちゃお",
-    "translation": "噢噢！[n]你的寒暄也是清澈无比啊！！[n]太棒了！[p]作为奖励[n]把这个给你吧"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message101",
     "id": "101",
     "text": "（なにかしらのボーナス）",
-    "translation": "（不知什么的奖励）"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message102",
     "id": "102",
     "text": "それではいよイよ[n]神のツカいとの[n]ごたーいメーん",
-    "translation": "那么终ー于[n]你可以和神的使者[n]见ー面ー啦"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message103",
     "id": "103",
     "text": "さあ！心をこメて[n]「スケスケ→ミエミエ」と[n]祈ルのでーす！",
-    "translation": "来吧！用心祈祷[n]祈祷「透明→显形」[n]吧ー！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message104",
     "id": "104",
     "text": "祈る",
-    "translation": "祈祷"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message105",
     "id": "105",
     "text": "さわる",
-    "translation": "触摸"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message106",
     "id": "106",
     "text": "祈りが足りマせんの！！[n]モっと強く！！[n]つ‥よく‥",
-    "translation": "祈祷还不够啊！！[n]要更强一点！！[n]更‥强‥"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message107",
     "id": "107",
     "text": "（キャッチ処理）",
-    "translation": "（捕获灵魂）"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message108",
     "id": "108",
     "text": "[n]あっ‥　？‥　あ‥　ア‥",
-    "translation": "[n]啊‥　？‥　啊‥　啊‥"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message109",
     "id": "109",
     "text": "神のツカいが[n]お帰りにナられ‥[n]‥‥タ‥",
-    "translation": "神之使者[n]回去了‥[n]‥‥了‥"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message110",
     "id": "110",
     "text": "最終修行[n]【神さまフェイス】[n]ヤるかんね！",
-    "translation": "最终修行[n]【神明之颜】[n]要开始啦！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message111",
     "id": "111",
     "text": "まず、わたクしが[n]うシろをむいて[n]変装しマっす",
-    "translation": "首先，鄙人[n]会背过身去[n]进行变装"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message112",
     "id": "112",
     "text": "そシて一瞬だけ[n]前を向きまス",
-    "translation": "然后只有一瞬间[n]会转过来"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message113",
     "id": "113",
     "text": "それがどんな顔だっタか[n]まぼろシ隊の中から[n]選んでほシいの‥　ほシいの‥",
-    "translation": "祂到底长什么样[n]希望你从幻影队里[n]找出来‥　找出来‥"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message114",
     "id": "114",
     "text": "スベテノ思考ガ[n]クリアーデアル",
-    "translation": "头　脑　中　一　切　思　绪[n]都　无　比　清　晰"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message115",
     "id": "115",
     "text": "ドコカ静カナ所へ‥[n]ヒトリニナリタイ‥",
-    "translation": "现　在　只　想　找　个‥[n]安　静　的　地　方　独　自　一　人‥"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message116",
     "id": "116",
     "text": "チョット宇宙ニ[n]行ッテマイリマス",
-    "translation": "我　稍　微　去　一　趟[n]宇　宙"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message117",
     "id": "117",
     "text": "ココガ宇宙カ‥[n]ナニモカモ　ミナ懐カシイ‥",
-    "translation": "这　里　就　是　宇　宙　吗‥[n]一　切　都　如　此　怀　念‥"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message118",
     "id": "118",
     "text": "ちいサな間違いも[n]許しマせんよー",
-    "translation": "再小的差错[n]我也不会原谅喔ー"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message119",
     "id": "119",
     "text": "やりマすか！[n]やりマしょう！",
-    "translation": "要来吗！[n]来吧！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message120",
     "id": "120",
     "text": "[n]耳だけが頼りでス",
-    "translation": "[n]只能依靠耳朵分辨"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message121",
     "id": "121",
     "text": "まばたきしテたら[n]見逃しちゃウわよー",
-    "translation": "眨眼的话[n]就会看漏ー"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message122",
     "id": "122",
     "text": "見エル　見エル[n]見エマクリヨ[p]コノ先ノ「オバケノ家」二[n]閉ジコメラレテル[n]大キナ頭ノヒト[p]牢屋ノナカデ[n]助ケ待ッテイル",
-    "translation": "看　得　见　看　得　见[n]看　得　一　清　二　楚[p]前　面　的　「鬼　屋」里[n]被　关　着　的[n]大　头　人[p]正　在　牢　房　里[n]等　待　救　援"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message123",
     "id": "123",
     "text": "アアスゴイ！[n]イロンナモノガ　見エマスデス[n]見エスギチャッテ　コマリマス！",
-    "translation": "啊　啊　好　厉　害！[n]我　看　到　好　多　东　西　啦[n]看　得　太　多　眼　睛　快　瞎　了！"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message124",
     "id": "124",
     "text": "オオ　ココカラハ[n]「ラブ」ガヨク　見エマスナー[p]アイツニモ　ラブガ‥[n]アソコニモ　ラブガ‥",
-    "translation": "噢　噢　从　这　里[n]能　清　楚　看　见　「爱」[p]那　家　伙　身　上　也　有　爱‥[n]那　里　也　有　爱‥"
+    "translation": ""
   },
   {
     "file": "adan_str.c",
     "label": "message125",
     "id": "125",
     "text": "ヨッシ[n]新シイ　商売ヲ[n]ハジメチャオ！",
-    "translation": "好　嘞[n]开　个　新　的[n]生　意　吧！"
+    "translation": ""
   },
   {
     "file": "adas_str.c",
     "label": "message00",
     "id": "0",
     "text": "ああアあ‥[n]行ってしマわれるのでスね？",
-    "translation": "啊啊啊‥[n]您终究还是要走的吗？"
+    "translation": ""
   },
   {
     "file": "adas_str.c",
     "label": "message01",
     "id": "1",
     "text": "わたクしはもっと[n]神のことを知りタいのです[n]帰らナいでほしイなっと",
-    "translation": "鄙人还想再多[n]了解一些神明的事啊[n]真希望您不要走啊"
+    "translation": ""
   },
   {
     "file": "adas_str.c",
     "label": "message02",
     "id": "2",
     "text": "ううウ‥‥",
-    "translation": "呜呜呜‥‥"
+    "translation": ""
   },
   {
     "file": "adas_str.c",
     "label": "message03",
     "id": "3",
     "text": "‥この涙を見テも[n]あナたは行くのですね‥",
-    "translation": "‥就算看到鄙人落泪[n]您也执意要走吗‥"
+    "translation": ""
   },
   {
     "file": "adas_str.c",
     "label": "message04",
     "id": "4",
     "text": "せめてもうイちど[n]あのヨロイの神に[n]お会いシたかった",
-    "translation": "至少，鄙人还想[n]再见一次[n]那位铠甲神明大人啊"
+    "translation": ""
   },
   {
     "file": "adas_str.c",
     "label": "message05",
     "id": "5",
     "text": "帰っタら伝えてくだされや[n]アダーはいつマでも[n]神を忘れマせんとね",
-    "translation": "您若是回去了，请替鄙人转告一声[n]阿达此生此世[n]永远不会忘记神明大人"
+    "translation": ""
   },
   {
     "file": "adas_str.c",
     "label": "message06",
     "id": "6",
     "text": "‥きっトこれから先[n]今日のことを思イ出すと[n]とてもつらいデしょう",
-    "translation": "‥从今往后[n]今日离别之事[n]都会是鄙人最为痛心的回忆"
+    "translation": ""
   },
   {
     "file": "adas_str.c",
     "label": "message07",
     "id": "7",
     "text": "だカら今日からは、[n]このアダーが神を名乗りマす[n]いいダろう？",
-    "translation": "所以，从今天起[n]就由鄙人阿达，来自称神明吧[n]您觉得如何？"
+    "translation": ""
   },
   {
     "file": "adas_str.c",
     "label": "message08",
     "id": "8",
     "text": "じゃあ帰ってヨし！",
-    "translation": "那您就请回吧！"
+    "translation": ""
   },
   {
     "file": "adas_str.c",
     "label": "message09",
     "id": "9",
     "text": "（おむかえ処理）",
-    "translation": "（迎接处理）"
+    "translation": ""
   },
   {
     "file": "adas_str.c",
     "label": "message10",
     "id": "10",
     "text": "うヒいー！[n]わたクしはついに[n]神をも超えたのデす！！",
-    "translation": "呜哇ー！[n]鄙人终于[n]超越神明啦！！"
+    "translation": ""
   },
   {
     "file": "adas_str.c",
     "label": "message11",
     "id": "11",
     "text": "すみまセーん[n]神が通りマす[n]どいてくだサい",
-    "translation": "借过借过ー[n]神明大人要路过咯[n]麻烦各位让让"
+    "translation": ""
   },
   {
     "file": "adas_str.c",
     "label": "message12",
     "id": "12",
     "text": "ありガとうございマす",
-    "translation": "感激不尽！"
+    "translation": ""
   },
   {
     "file": "adas_str.c",
     "label": "message13",
     "id": "13",
     "text": "～つれづれ新聞　号外！～",
-    "translation": "～闲趣新闻　号外！～"
+    "translation": ""
   },
   {
     "file": "adas_str.c",
     "label": "message14",
     "id": "14",
     "text": "たずね人[n]勇者[y][p][L]竜の城へ向かっていると[n][L]思われていた勇者は消息不明。[p][L]勇者を探せ[n][L]勇者を探せ[n][L]勇者を探せ",
-    "translation": "寻人启事[n]勇者[y][p][L]本应前往龙之城的勇者，[n][L]如今下落不明。[p][L]请寻找勇者[n][L]请寻找勇者[n][L]请寻找勇者"
+    "translation": ""
   },
   {
     "file": "adas_str.c",
     "label": "message15",
     "id": "15",
     "text": "勇者[y][n]ついにラストダンジョンを発見す[p][L]なんとラスダンの入り口は[n][L]狂人博士シュタインヘイガーの[n][L]実験プラントだった！[p][L]勇者は現在最後のバトルに向けて[n][L]ＨＰを回復しているもよう",
-    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口[n][L]竟是疯狂博士施泰因黑格的[n][L]实验工厂！[p][L]据悉，勇者目前正为准备[n][L]最终决战而恢复着ＨＰ"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
@@ -3448,7 +3448,7 @@
     "label": "message41",
     "id": "41",
     "text": "勇者[y][n]ついにラストダンジョンを発見す[p][L]なんとラスダンの入り口は[n][L]狂人博士シュタインヘイガーの[n][L]実験プラントだった！？[p][L]勇者は現在最後のバトルに向けて[n][L]ＨＰを回復しているもよう",
-    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口[n][L]竟是疯狂博士施泰因黑格的[n][L]实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战而恢复着ＨＰ"
+    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口，[n][L]竟是疯狂博士施泰因黑格[n][L]的实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战恢复着ＨＰ"
   },
   {
     "file": "ana_str.c",
@@ -7970,7 +7970,7 @@
     "label": "message135",
     "id": "135",
     "text": "勇者[y][n]ついにラストダンジョンを発見す[p][L]なんとラスダンの入り口は[n][L]狂人博士シュタインヘイガーの[n][L]実験プラントだった！？[p][L]勇者は現在最後のバトルに向けて[n][L]ＨＰを回復しているもよう",
-    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口[n][L]竟是疯狂博士施泰因黑格的[n][L]实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战而恢复着ＨＰ"
+    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口，[n][L]竟是疯狂博士施泰因黑格[n][L]的实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战恢复着ＨＰ"
   },
   {
     "file": "fnsi_str.c",
@@ -10196,7 +10196,7 @@
     "label": "message62",
     "id": "62",
     "text": "勇者[y][n]ついにラストダンジョンを発見す[p][L]なんとラスダンの入り口は[n][L]狂人博士シュタインヘイガーの[n][L]実験プラントだった！？[p][L]勇者は現在最後のバトルに向けて[n][L]ＨＰを回復しているもよう",
-    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口[n][L]竟是疯狂博士施泰因黑格的[n][L]实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战而恢复着ＨＰ"
+    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口，[n][L]竟是疯狂博士施泰因黑格[n][L]的实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战恢复着ＨＰ"
   },
   {
     "file": "cyus_str.c",
@@ -13668,7 +13668,7 @@
     "label": "message58",
     "id": "58",
     "text": "　　　[z0][n]フローレンス[z1]ワンダ",
-    "translation": "　　[z0][n]佛罗伦斯[z1]旺达"
+    "translation": "　　　[z0][n]佛罗伦斯[z1]旺达"
   },
   {
     "file": "s01_str_field.c",
@@ -14067,7 +14067,7 @@
     "label": "message30",
     "id": "30",
     "text": "勇者[y][n]ついにラストダンジョンを発見す[p][L]なんとラスダンの入り口は[n][L]狂人博士シュタインヘイガーの[n][L]実験プラントだった！？[p][L]勇者は現在最後のバトルに向けて[n][L]ＨＰを回復しているもよう",
-    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口[n][L]竟是疯狂博士施泰因黑格的[n][L]实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战而恢复着ＨＰ"
+    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口，[n][L]竟是疯狂博士施泰因黑格[n][L]的实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战恢复着ＨＰ"
   },
   {
     "file": "s02_str_field.c",
@@ -14473,7 +14473,7 @@
     "label": "message51",
     "id": "51",
     "text": "勇者[y][n]ついにラストダンジョンを発見す[p][L]なんとラスダンの入り口は[n][L]狂人博士シュタインヘイガーの[n][L]実験プラントだった！？[p][L]勇者は現在最後のバトルに向けて[n][L]ＨＰを回復しているもよう",
-    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口[n][L]竟是疯狂博士施泰因黑格的[n][L]实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战而恢复着ＨＰ"
+    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口，[n][L]竟是疯狂博士施泰因黑格[n][L]的实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战恢复着ＨＰ"
   },
   {
     "file": "fld2_str.c",
@@ -16426,7 +16426,7 @@
     "label": "message141",
     "id": "141",
     "text": "勇者[y][n]ついにラストダンジョンを発見す[p][L]なんとラスダンの入り口は[n][L]狂人博士シュタインヘイガーの[n][L]実験プラントだった！？[p][L]勇者は現在最後のバトルに向けて[n][L]ＨＰを回復しているもよう",
-    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口[n][L]竟是疯狂博士施泰因黑格的[n][L]实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战而恢复着ＨＰ"
+    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口，[n][L]竟是疯狂博士施泰因黑格[n][L]的实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战恢复着ＨＰ"
   },
   {
     "file": "toum_gako_str.c",
@@ -17980,7 +17980,7 @@
     "label": "message00",
     "id": "0",
     "text": "パンのお使い頼んだよ",
-    "translation": "买面包的钱你收好了吗"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
@@ -18001,7 +18001,7 @@
     "label": "message03",
     "id": "3",
     "text": "パンのお使い頼んだよ[p]それと[y][n]勇者には[n]くれぐれも気をつけてね",
-    "translation": "买面包的钱你收好了吗[p]还有，[y][n]遇到勇者大人[n]也要注意点啊"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
@@ -24049,7 +24049,7 @@
     "label": "message29",
     "id": "29",
     "text": "勇者[y][n]ついにラストダンジョンを発見す[p][L]なんとラスダンの入り口は[n][L]狂人博士シュタインヘイガーの[n][L]実験プラントだった！？[p][L]勇者は現在最後のバトルに向けて[n][L]ＨＰを回復しているもよう",
-    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口[n][L]竟是疯狂博士施泰因黑格的[n][L]实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战而恢复着ＨＰ"
+    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口，[n][L]竟是疯狂博士施泰因黑格[n][L]的实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战恢复着ＨＰ"
   },
   {
     "file": "kaze_str.c",
@@ -24644,7 +24644,7 @@
     "label": "message84",
     "id": "84",
     "text": "勇者[y][n]ついにラストダンジョンを発見す[p][L]なんとラスダンの入り口は[n][L]狂人博士シュタインヘイガーの[n][L]実験プラントだった！？[p][L]勇者は現在最後のバトルに向けて[n][L]ＨＰを回復しているもよう",
-    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口[n][L]竟是疯狂博士施泰因黑格的[n][L]实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战而恢复着ＨＰ"
+    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口，[n][L]竟是疯狂博士施泰因黑格[n][L]的实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战恢复着ＨＰ"
   },
   {
     "file": "kaze_str.c",
@@ -27297,7 +27297,7 @@
     "label": "message63",
     "id": "63",
     "text": "勇者[y][n]ついにラストダンジョンを発見す[p][L]なんとラスダンの入り口は[n][L]狂人博士シュタインヘイガーの[n][L]実験プラントだった！？[p][L]勇者は現在最後のバトルに向けて[n][L]ＨＰを回復しているもよう",
-    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口[n][L]竟是疯狂博士施泰因黑格的[n][L]实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战而恢复着ＨＰ"
+    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口，[n][L]竟是疯狂博士施泰因黑格[n][L]的实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战恢复着ＨＰ"
   },
   {
     "file": "mds_str.c",
@@ -35151,7 +35151,7 @@
     "label": "message45",
     "id": "45",
     "text": "勇者[y][n]ついにラストダンジョンを発見す[p][L]なんとラスダンの入り口は[n][L]狂人博士シュタインヘイガーの[n][L]実験プラントだった！？[p][L]勇者は現在最後のバトルに向けて[n][L]ＨＰを回復しているもよう",
-    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口[n][L]竟是疯狂博士施泰因黑格的[n][L]实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战而恢复着ＨＰ"
+    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口，[n][L]竟是疯狂博士施泰因黑格[n][L]的实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战恢复着ＨＰ"
   },
   {
     "file": "toum_str.c",
