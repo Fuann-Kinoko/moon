@@ -3336,98 +3336,98 @@
     "label": "message25",
     "id": "25",
     "text": "ハッスルおじさんの店",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message26",
     "id": "26",
     "text": "あわわわわわわわわわわわわわわわわわわわわわわわわわ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message27",
     "id": "27",
     "text": "あわわ…",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message28",
     "id": "28",
     "text": "…ナッキ君が[n]死んでしまいました。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message29",
     "id": "29",
     "text": "ズンチャカ！[n]ズンチャカ！[n]眠りたい！",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message30",
     "id": "30",
     "text": "ハッスル！[n]ハッスル！[n]眠れない！",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message31",
     "id": "31",
     "text": "ハッスルッ！ハッスル！[n]ハッス！ハッス！[n]ホイホイッ！",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message32",
     "id": "32",
     "text": "今しがた[n]ハッピーハッスルの儀式が[n]終わったところです。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message33",
     "id": "33",
     "text": "…とりあえず[n]儀式は成功しました。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message34",
     "id": "34",
     "text": "けれども、まだナッキ君は[n]怖がって帰ってきません。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message35",
     "id": "35",
     "text": "もし、ひょっこり[n]顔を見せる事があったら[n]すかさずキャッチしてください。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message36",
     "id": "36",
     "text": "ハッスル！[n]ハッスル！",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message37",
     "id": "37",
     "text": "…体がとまりません。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message38",
     "id": "38",
     "text": "あわわわわわわわわわわわわわわわわわわわわわわわわわ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
@@ -3532,7 +3532,7 @@
     "label": "message06",
     "id": "6",
     "text": "ＡＰＤの重複転送",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s04_str.c",
@@ -3546,7 +3546,7 @@
     "label": "message08",
     "id": "8",
     "text": "ＡＰＤ開放エラー",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s04_str.c",
@@ -3700,7 +3700,7 @@
     "label": "message30",
     "id": "30",
     "text": "ところで、[n]城下町の様子はどうじゃ？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s04_str_casd.c",
@@ -3770,7 +3770,7 @@
     "label": "message00",
     "id": "0",
     "text": "にょほほほほ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_casd_str.c",
@@ -4792,7 +4792,7 @@
     "label": "message129",
     "id": "129",
     "text": "ワンダの指輪を受け取った！",
-    "translation": "废案"
+    "translation": "收下了旺达的戒指！"
   },
   {
     "file": "bar_str.c",
@@ -6185,7 +6185,7 @@
     "label": "message59",
     "id": "59",
     "text": "男山っていいます",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "pan_str.c",
@@ -10224,14 +10224,14 @@
     "label": "message00",
     "id": "0",
     "text": "謎のキノコを[n]手に入れた。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message01",
     "id": "1",
     "text": "（そして、アイテムボタンで食べる。）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
@@ -10455,7 +10455,7 @@
     "label": "message33",
     "id": "33",
     "text": "（骨の魚が一匹だけユラユラとよってくる）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
@@ -10476,7 +10476,7 @@
     "label": "message36",
     "id": "36",
     "text": "（骨魚集めてるならもっと来る）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
@@ -10511,14 +10511,14 @@
     "label": "message41",
     "id": "41",
     "text": "（喜ぶ）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message42",
     "id": "42",
     "text": "（慌てる）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
@@ -10546,7 +10546,7 @@
     "label": "message46",
     "id": "46",
     "text": "（画面フェードアウト）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
@@ -10924,56 +10924,56 @@
     "label": "message100",
     "id": "100",
     "text": "さぁ着きました[n]ここはキノコの森で～す。[p]キノコ博士のフローレンスさん…[p]変わり者だけど[n]とってもいい人ですよ[p]ワタシはここで待っているから[n]話しを聞いてみましょう！",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message101",
     "id": "101",
     "text": "他の場所に移動しますか？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message102",
     "id": "102",
     "text": "うん。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message103",
     "id": "103",
     "text": "もう少し待って…",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message104",
     "id": "104",
     "text": "はじめに戻りたい",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message105",
     "id": "105",
     "text": "わかったわ。[n]それじゃ移動しましょう。[n]はい！",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message106",
     "id": "106",
     "text": "わかったわ。[n]移動したくなったら[n]私に話しかけてね",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message107",
     "id": "107",
     "text": "わかったわ。[n]それじゃ戻りましょう！",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
@@ -11197,42 +11197,42 @@
     "label": "message00",
     "id": "0",
     "text": "あっ[m]さん。[n]すいません[n]みっともないとこ見せちゃって",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
     "label": "message01",
     "id": "1",
     "text": "毎晩、精がでますね",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
     "label": "message02",
     "id": "2",
     "text": "す、すいません…[p]起こしてしまいましたか？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
     "label": "message03",
     "id": "3",
     "text": "いいえ。それより、[n]あなたの歌を聴いて[n]勇気が湧いてきました[p]みなに聴かせてあげたいわ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
     "label": "message04",
     "id": "4",
     "text": "とんでもないです。[n]私なんかまだまだ…",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
     "label": "message05",
     "id": "5",
     "text": "それでは練習して[n]いつの日か必ず。[n]約束ですよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
@@ -11246,63 +11246,63 @@
     "label": "message07",
     "id": "7",
     "text": "という訳です",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
     "label": "message08",
     "id": "8",
     "text": "それで？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
     "label": "message09",
     "id": "9",
     "text": "ふーん",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
     "label": "message10",
     "id": "10",
     "text": "あれ以来[n]１日も欠かさず練習に励みました",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
     "label": "message11",
     "id": "11",
     "text": "そして今では[n]ある程度[n]納得いくまでになりました",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
     "label": "message12",
     "id": "12",
     "text": "早くみんなに[n]聞いて欲しいんですが",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
     "label": "message13",
     "id": "13",
     "text": "今となっては…[p]どのみちそんな勇気もないですしね…",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
     "label": "message14",
     "id": "14",
     "text": "あの、ちゃんと聞いてます？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
     "label": "message15",
     "id": "15",
     "text": "これは女王の王冠！[p]そうだ。歌わないと！[p][m]さん[n]土曜の夜[n]もう一度ここに来て下さい。[p]なんだか勇気が湧いてきました",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
@@ -11316,70 +11316,70 @@
     "label": "message17",
     "id": "17",
     "text": "これから歌の練習なんです。[p]ママ～[n]ルルルルルル～♪",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
     "label": "message18",
     "id": "18",
     "text": "歌の練習が終りました。[n]早く寝ないと[n]またイビリにいびられちゃう[p]あ～あ[n]ルルルルル～♪",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
     "label": "message19",
     "id": "19",
     "text": "でもね、ボクは歌の練習をしないといけないんです",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
     "label": "message20",
     "id": "20",
     "text": "なぜなら、約束があるから・・・",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
     "label": "message21",
     "id": "21",
     "text": "どんな約束か知りたいですか？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
     "label": "message22",
     "id": "22",
     "text": "知りたい",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
     "label": "message23",
     "id": "23",
     "text": "知りたくない",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
     "label": "message24",
     "id": "24",
     "text": "それじゃおしえましょう",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
     "label": "message25",
     "id": "25",
     "text": "そんなこと言わずに聞いて下さいよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_dance.c",
     "label": "message26",
     "id": "26",
     "text": "実は・・・",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
@@ -11708,21 +11708,21 @@
     "label": "message46",
     "id": "46",
     "text": "３",
-    "translation": "３"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message47",
     "id": "47",
     "text": "２",
-    "translation": "２"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message48",
     "id": "48",
     "text": "１",
-    "translation": "１"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
@@ -11869,406 +11869,406 @@
     "label": "message00",
     "id": "0",
     "text": "メッセージ０",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "drav_str.c",
     "label": "message01",
     "id": "1",
     "text": "メッセージ１",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "drav_str.c",
     "label": "message02",
     "id": "2",
     "text": "メッセージ２",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "drav_str.c",
     "label": "message03",
     "id": "3",
     "text": "メッセージ３",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "drav_str.c",
     "label": "message04",
     "id": "4",
     "text": "メッセージ４",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "drav_str.c",
     "label": "message05",
     "id": "5",
     "text": "メッセージ５",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "drav_str.c",
     "label": "message06",
     "id": "6",
     "text": "終わりの歌が聞こえる頃に[n]始まりの歌が聞こえてくるんだ[p]ほら、[n]また同じ歌が聞こえてきたよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "drod_str.c",
     "label": "message00",
     "id": "0",
     "text": "お兄ちゃん誰？[n]ここ、どこ？[p]おうちに帰りたいよお‥",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "drod_str.c",
     "label": "message01",
     "id": "1",
     "text": "おうちに帰りたいよお‥[n]え～ん、え～ん",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "drod_str.c",
     "label": "message02",
     "id": "2",
     "text": "わしも、女王も[n]どこのどいつも揺れ動く流木[p]どこに流れるか[n]じっと待っとるんじゃよ[p]どうする事もできん[n]もどかしさを抱えてな…",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "drod_str.c",
     "label": "message03",
     "id": "3",
     "text": "死人、病人、地獄の亡者‥[p]体を病んだ者‥[n]心を病んだ者‥[p]ここは彼らが[n]夢の中でおとずれる[n]夢幻の岸辺[p]これから少年の前に[n]百八の傷ついた者達が[n]訪れます[p]けれど、物語は[n]それで終わりではありません[p]百八の悪夢を[n]その身に受けた少年は‥‥",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "drod_str.c",
     "label": "message04",
     "id": "4",
     "text": "…ああ、もう夢の秘術が[n]とけてしまう時間が[n]やってきました[p]あなたは[n]「勇者と竜の物語」の結末を[n]最後まで見届け‥[p]再び、鏡の回廊が開く日を[n]待ってください[p]それでは、また、[n]月の世界でお会いしましょう",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "retu_str.c",
     "label": "message00",
     "id": "0",
     "text": "血が止まらんのだ‥[p]どうにかしてくれ‥",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "retu_str.c",
     "label": "message01",
     "id": "1",
     "text": "国なんて守りたくねえ[p]生き残りてえ[n]家に帰りてえ[n]母ちゃんに会いてえ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "retu_str.c",
     "label": "message02",
     "id": "2",
     "text": "あっしは、病気なんでさあ[p]食うても食うても[n]食いたりないんでさあ[p]草、食うて、犬　食うて[n]しまいにゃ、人も食ったんでさあ[p]ああ、腹へった～",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "retu_str.c",
     "label": "message03",
     "id": "3",
     "text": "オレ、[n]生きてるのか？[n]死んでるのか？[p]それとも、夢を見てるのか？[p]ここはどこなんだ？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "retu_str.c",
     "label": "message04",
     "id": "4",
     "text": "寒いの‥[p]夫はボートに乗れたのかしら？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "retu_str.c",
     "label": "message05",
     "id": "5",
     "text": "寒いんだ‥‥[p]妻はボートに乗れただろうか‥",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "retu_str.c",
     "label": "message06",
     "id": "6",
     "text": "今でもお船は好きよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "retu_str.c",
     "label": "message07",
     "id": "7",
     "text": "‥‥いったいぜんたい[n]ここはどこなのでしょうか？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "retu_str.c",
     "label": "message08",
     "id": "8",
     "text": "‥‥‥‥",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "retu_str.c",
     "label": "message09",
     "id": "9",
     "text": "キキ‥キ‥",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "retu_str.c",
     "label": "message10",
     "id": "10",
     "text": "竜神様に[n]傷お治してもらうでちゅ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "retu_str.c",
     "label": "message11",
     "id": "11",
     "text": "‥‥うう",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "retu_str.c",
     "label": "message12",
     "id": "12",
     "text": "ワタシは[n]お掃除ロボのロビーです[p]腕の壊れたロビーは[n]粗大ゴミに出されます[p]前のロビーもその前のロビーも[n]そうやって捨てられたと[n]聞いています",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "retu_str.c",
     "label": "message13",
     "id": "13",
     "text": "熱いよお‥",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "retu_str.c",
     "label": "message14",
     "id": "14",
     "text": "イタイよお‥",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "retu_str.c",
     "label": "message15",
     "id": "15",
     "text": "苦しい‥",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "retu_str.c",
     "label": "message16",
     "id": "16",
     "text": "嫌な事があると[n]毎日この夢をみる。[p]けど、朝になると[n]何にも覚えていないんだ‥[p]",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "road_str.c",
     "label": "message00",
     "id": "0",
     "text": "え～ん、え～ん[n]迷子になっちゃたよ～",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "road_str.c",
     "label": "message01",
     "id": "1",
     "text": "え～ん、え～ん",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "road_str.c",
     "label": "message02",
     "id": "2",
     "text": "ここは[n]さみしい幻の小道[n]竜のしっぽ[p]この先に[n]竜神様がおられます[p]ワタシは壊れた腕を[n]治してもらいました[p]アリガタイ[n]アリガタイ[n]ピポポポポ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message00",
     "id": "0",
     "text": "君が来るのは知っていたよ[p]君は今「竜のしっぽ」と言われる[n]幻しの回廊を[n]歩いてきたんだろ？[p]君には色々話したい事が[n]あるのだけれど、[n]‥もう、時間がない[p]いいかい、よく聞いて、[p]もう一度[n]時の力が逆行する日に[n]君はこの世界から出られるよ[p]そしてもし[n]世界の外の外に[n]出る事があるなら[p]見えない運命の力の正体を[n]君の手で‥[p]‥ああ、[n]もう終わりの時間が来たみたいだ[p]…ほら[n]勇者の足音が聞こえてきた",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message01",
     "id": "1",
     "text": "さあ、もう覚悟はできている[n]殺しなさい",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message02",
     "id": "2",
     "text": "タッ君や‥おかえり‥[n]‥‥ムニャムニャ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message03",
     "id": "3",
     "text": "え～ん、え～ん",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message04",
     "id": "4",
     "text": "おかえり、たっくん[n]やっと帰ってきたんだねえ…[p]いったい、今まで[n]どこに行ってたんだい？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message05",
     "id": "5",
     "text": "僕、夢を見てたんだ[n]毎日、毎日[n]怪物が襲ってくるんだよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message06",
     "id": "6",
     "text": "重いよ、暗いよ、恐いよ[n]えーん、えーん",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message07",
     "id": "7",
     "text": "　　おばあちゃ～ん！　　[n]",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message08",
     "id": "8",
     "text": "残念ですが[n]それは夢ではありません[n]小さな英雄さん‥",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message09",
     "id": "9",
     "text": "‥あなたは、今まで[n]数えきれないモンスター達[n]を殺してきたのですよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message10",
     "id": "10",
     "text": "えーん、えーん[n]タオがいじめるよお",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message11",
     "id": "11",
     "text": "ばあちゃんがついてるから[n]大丈夫だよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message12",
     "id": "12",
     "text": "自分の殻に[n]逃げ込もうとしても無駄です",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message13",
     "id": "13",
     "text": "私はあなたに[n]心の準備をしてもらう為に[n]やってきました[p]これからあなたは[n]百八の傷ついた者達を癒し[n]そして嵐の日‥[p]‥‥殺されます[p]けれど、あなたは[n]逃げる事はできません[p]あなたは、つぐなわなければ[n]ならないのです[p]覚悟なさい[n]そして死をうけいれなさい[p]ほら、すでに一匹目が[n]あなたに癒しを受けようと[n]そこまで、やってきてますよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message14",
     "id": "14",
     "text": "病気を治してくださいな‥[n]キキキ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message15",
     "id": "15",
     "text": "え～ん、え～ん",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message16",
     "id": "16",
     "text": "病をなおしてくださいな",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message17",
     "id": "17",
     "text": "僕、そんな事できないもん",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message18",
     "id": "18",
     "text": "いつものように[n]袋から薬草、[n]出して下さいな‥",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message19",
     "id": "19",
     "text": "その袋の中の薬草を[n]分けてくださいな‥",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message20",
     "id": "20",
     "text": "ありがとう、キキキ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message21",
     "id": "21",
     "text": "命の木ノ実をくださいな‥",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message22",
     "id": "22",
     "text": "命の薬をくださいな‥",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message23",
     "id": "23",
     "text": "心を癒してくださいな‥",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message24",
     "id": "24",
     "text": "‥？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
     "label": "message25",
     "id": "25",
     "text": "‥‥？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "room_str.c",
@@ -12282,7 +12282,7 @@
     "label": "message27",
     "id": "27",
     "text": "これが「勇者と竜の物語」の[n]結末なんだ[p]もうすぐ、[n]僕が僕を殺しに来る‥[p]いつまでたっても[n]終わらないよ‥[p]でも、君が僕の心の世界に[n]とどまる事はない[p]今日は鏡の回廊が開く[n]あの雨の日だ‥[p]この瞬間だけ、あちらの世界に[n]戻る事ができるよ[p]さあ、君は君の扉を開けに[n]行かなくっちゃね[p]さあ、行きなさい‥",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
@@ -12415,112 +12415,112 @@
     "label": "message18",
     "id": "18",
     "text": "あっラブデさん。[n]すいません[n]みっともないとこ見せちゃって",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message19",
     "id": "19",
     "text": "[n][n]毎晩、精がでますね",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message20",
     "id": "20",
     "text": "[n][n]す、すいません…[p][n][n]起こしてしまいましたか？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message21",
     "id": "21",
     "text": "[n][n]いいえ。それより、[p][n][n]あなたの歌を聴いて[p][n][n]勇気が湧いてきました[p][n][n]みなに聴かせてあげたいわ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message22",
     "id": "22",
     "text": "[n][n]とんでもないです。[p][n][n]私なんかまだまだ…",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message23",
     "id": "23",
     "text": "[n][n]それでは練習して[p][n][n]いつの日か必ず。[p][n][n]約束ですよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message24",
     "id": "24",
     "text": "[n][n]はい",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message25",
     "id": "25",
     "text": "という訳です",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message26",
     "id": "26",
     "text": "それで？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message27",
     "id": "27",
     "text": "ふーん",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message28",
     "id": "28",
     "text": "あれ以来[n]１日も欠かさず練習に励みました",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message29",
     "id": "29",
     "text": "そして今では[n]ある程度[n]納得いくまでになりました",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message30",
     "id": "30",
     "text": "早くみんなに[n]聞いて欲しいんですが",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message31",
     "id": "31",
     "text": "今となっては…[p]どのみちそんな勇気もないですしね…",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message32",
     "id": "32",
     "text": "あの、ちゃんと聞いてます？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message33",
     "id": "33",
     "text": "これは女王の王冠！[p]そうだ。歌わないと！[p]ラブデさん[n]土曜の夜[n]もう一度ここに来て下さい。[p]なんだか勇気が湧いてきました",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
@@ -12534,70 +12534,70 @@
     "label": "message35",
     "id": "35",
     "text": "これから歌の練習なんです。[p]ママ～[n]ルルルルルル～♪",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message36",
     "id": "36",
     "text": "歌の練習が終りました。[n]早く寝ないと[n]またイビリにいびられちゃう[p]あ～あ[n]ルルルルル～♪",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message37",
     "id": "37",
     "text": "でもね、ボクは歌の練習をしないといけないんです",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message38",
     "id": "38",
     "text": "なぜなら、約束があるから・・・",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message39",
     "id": "39",
     "text": "どんな約束か知りたいですか？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message40",
     "id": "40",
     "text": "知りたい",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message41",
     "id": "41",
     "text": "知りたくない",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message42",
     "id": "42",
     "text": "それじゃおしえましょう",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message43",
     "id": "43",
     "text": "そんなこと言わずに聞いて下さいよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message44",
     "id": "44",
     "text": "実は・・・",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
@@ -12702,21 +12702,21 @@
     "label": "message00",
     "id": "0",
     "text": "は～い",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "toum_end_str.c",
     "label": "message01",
     "id": "1",
     "text": "おやすみママ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "toum_end_str.c",
     "label": "message02",
     "id": "2",
     "text": "あれ？[n]なんだろう？？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "toum_end_str.c",
@@ -12737,14 +12737,14 @@
     "label": "message05",
     "id": "5",
     "text": "私の可愛い[y][n]やっと帰ってきたんだねぇ……[n]ああ…今日は[n]良い事があるって[n]思ってたんだ…",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "toum_end_str.c",
     "label": "message06",
     "id": "6",
     "text": "メッセージメッセージメッセージメッセージ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "ending_str.c",
@@ -14095,7 +14095,7 @@
     "label": "message00",
     "id": "0",
     "text": "ラブデ…ラブデ…[n]まちかねましたよ…[p]私はおまえに全てを伝える為に[n]存在する者です…[p]おまえがなぜ[n]突然に気を失ったのか[n]分かりますか？[p]それは[n]おまえの中のラブが[n]十分に満ちていないからです[p]この世界はおまえにとって[n]海の底のようなもの…[p]ラブが失われる時[n]…おまえは夢の水面に[n]浮き上がらねばなりません…[p]世界に散らばる[n]ラブをお集めなさい…[p]そうすれば、より長い時間、[n]世界を探索する事ができる[n]でしょう[p]この世界の時の流れに[n]身をゆだねるのですよ…[p]そして…私は待っています…[n]おまえが扉をあけてくれる事を…",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s02_str.c",
@@ -14249,7 +14249,7 @@
     "label": "message19",
     "id": "19",
     "text": "（モンスター名前）[n]救出するでチュ[n]チュピピピピピ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
@@ -14452,7 +14452,7 @@
     "label": "message48",
     "id": "48",
     "text": "ＮＥＫＡ＋１００",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
@@ -14536,14 +14536,14 @@
     "label": "moji_dakuten_table",
     "id": "7",
     "text": "かきくけこさしすせそたちつてとはひふへほ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "fnc_name_fname.c",
     "label": "moji_handakuten_table",
     "id": "8",
     "text": "はひふへほ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "fnc_name_fname.c",
@@ -15866,28 +15866,28 @@
     "label": "message61",
     "id": "61",
     "text": "（ふくろう）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message62",
     "id": "62",
     "text": "（よしだ）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message63",
     "id": "63",
     "text": "（ふくろう）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message64",
     "id": "64",
     "text": "（よしだ）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
@@ -16118,14 +16118,14 @@
     "label": "message97",
     "id": "97",
     "text": "まだ建築途中だけどよぉ[n]もう少しでいい家になるぜ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message98",
     "id": "98",
     "text": "それとな[n]奥の洞穴なら[n]キノコ洞窟につながってるよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
@@ -16608,7 +16608,7 @@
     "label": "message09",
     "id": "9",
     "text": "すー",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
@@ -16881,21 +16881,21 @@
     "label": "message48",
     "id": "48",
     "text": "３",
-    "translation": "３"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message49",
     "id": "49",
     "text": "２",
-    "translation": "２"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message50",
     "id": "50",
     "text": "１",
-    "translation": "１"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
@@ -17182,7 +17182,7 @@
     "label": "message09",
     "id": "9",
     "text": "すー",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
@@ -17455,21 +17455,21 @@
     "label": "message48",
     "id": "48",
     "text": "３",
-    "translation": "３"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message49",
     "id": "49",
     "text": "２",
-    "translation": "２"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message50",
     "id": "50",
     "text": "１",
-    "translation": "１"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
@@ -18015,7 +18015,7 @@
     "label": "message05",
     "id": "5",
     "text": "[n]テスト[n]",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
@@ -18064,14 +18064,14 @@
     "label": "message12",
     "id": "12",
     "text": "お使いが済んだら[n][y]が大好きな[n]お話しを聞かせてあげるからね",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message13",
     "id": "13",
     "text": "月が消えてしまったろう？[n]おばあちゃんには見えないが[n]夜空を見るのが寂しいね…",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
@@ -18295,91 +18295,91 @@
     "label": "message45",
     "id": "45",
     "text": "城下町ってどこにあるの？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message46",
     "id": "46",
     "text": "ここは？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message47",
     "id": "47",
     "text": "[y]て？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message48",
     "id": "48",
     "text": "家に帰りたいんだ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message49",
     "id": "49",
     "text": "なんでもないよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message50",
     "id": "50",
     "text": "ちがうよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message51",
     "id": "51",
     "text": "どのフラグを立てる？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message52",
     "id": "52",
     "text": "はい終了！",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message53",
     "id": "53",
     "text": "パンを渡したフラグ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message54",
     "id": "54",
     "text": "服を入手したフラグ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message55",
     "id": "55",
     "text": "パンを入手！（クロワ＆食パン）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message56",
     "id": "56",
     "text": "うん[n]そうなんだ…",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message57",
     "id": "57",
     "text": "べつにないよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
@@ -18393,49 +18393,49 @@
     "label": "message59",
     "id": "59",
     "text": "何を言ってるんだ[n][y]の家は[n]ここじゃないか",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message60",
     "id": "60",
     "text": "ねぇ[y][n]何か困ったことでも[n]あるのかい？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message61",
     "id": "61",
     "text": "まだ寝ぼけてるのかい？[p]そんなこと言わずに[n]おばあちゃんに[n]聞かせておくれ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message62",
     "id": "62",
     "text": "わかったよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message63",
     "id": "63",
     "text": "王様？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message64",
     "id": "64",
     "text": "そうかい…[n]それは困ったね[p]おばあちゃんが[n]力になれないなら[p]王様に[n]相談してみるがいいよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message65",
     "id": "65",
     "text": "そうだよ[n]困ったときに[n]力を貸してくれるのが王様さ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
@@ -18449,49 +18449,49 @@
     "label": "message67",
     "id": "67",
     "text": "[y][n]どうだった？[p]ちゃんと王様に[n]相談できたのかい？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message68",
     "id": "68",
     "text": "うん[n]シュテイン博士に聞けって",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message69",
     "id": "69",
     "text": "ダメだったよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message70",
     "id": "70",
     "text": "またシュテイン博士かい…[p]王様と大臣はいつもそうなんだ[n]困ったことは博士任せ…[n]ほんとに困ったもんだよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message71",
     "id": "71",
     "text": "でも博士に相談すれば大丈夫[n][y]の悩みも[n]すぐに解決さ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message72",
     "id": "72",
     "text": "それは困ったねぇ[n]もう１度頼んでみるといいよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message73",
     "id": "73",
     "text": "[y]…[p]シュテイン博士なら[n]レインボー・ロックスを越えた[n]ずっと先の発明家の館にいるよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
@@ -18680,21 +18680,21 @@
     "label": "message12",
     "id": "12",
     "text": "何を言ってるんだ[n][y]の家は[n]ここじゃないか",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
     "label": "message13",
     "id": "13",
     "text": "まだ寝ぼけてるのかい？[p]そんなこと言わずに[n]おばあちゃんに[n]聞かせておくれ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
     "label": "message14",
     "id": "14",
     "text": "ねぇ[y][n]何か困ったことでも[n]あるのかい？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
@@ -18708,14 +18708,14 @@
     "label": "message16",
     "id": "16",
     "text": "べつにないよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
     "label": "message17",
     "id": "17",
     "text": "そうかい…[n]それは困ったね[p]おばあちゃんが[n]力になれないなら[p]王様に[n]相談してみるがいいよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
@@ -19030,28 +19030,28 @@
     "label": "message62",
     "id": "62",
     "text": "ちがうよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
     "label": "message63",
     "id": "63",
     "text": "わかったよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
     "label": "message64",
     "id": "64",
     "text": "わかったよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
     "label": "message65",
     "id": "65",
     "text": "王様？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
@@ -19121,7 +19121,7 @@
     "label": "message75",
     "id": "75",
     "text": "そうだよ[n]困ったときに[n]力を貸してくれるのが王様さ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
@@ -19135,49 +19135,49 @@
     "label": "message77",
     "id": "77",
     "text": "[y][n]どうだった？[p]ちゃんと王様に[n]相談できたのかい？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
     "label": "message78",
     "id": "78",
     "text": "うん[n]シュテイン博士に聞けって",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
     "label": "message79",
     "id": "79",
     "text": "ダメだったよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
     "label": "message80",
     "id": "80",
     "text": "またシュテイン博士かい…[p]王様と大臣はいつもそうなんだ[n]困ったことは博士任せ…[n]ほんとに困ったもんだよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
     "label": "message81",
     "id": "81",
     "text": "でも博士に相談すれば大丈夫[n][y]の悩みも[n]すぐに解決さ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
     "label": "message82",
     "id": "82",
     "text": "それは困ったねぇ[n]もう１度頼んでみるといいよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
     "label": "message83",
     "id": "83",
     "text": "[y]…[p]シュテイン博士なら[n]レインボー・ロックスを越えた[n]ずっと先の発明家の館にいるよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
@@ -19450,14 +19450,14 @@
     "label": "message19",
     "id": "19",
     "text": "ＡＰＤ転送エラー",
-    "translation": "废案"
+    "translation": "ＡＰＤ传输错误"
   },
   {
     "file": "hei_str.c",
     "label": "message20",
     "id": "20",
     "text": "ＡＰＤ開放エラー",
-    "translation": "废案"
+    "translation": "ＡＰＤ打开失败"
   },
   {
     "file": "hei_str.c",
@@ -19513,49 +19513,49 @@
     "label": "message00",
     "id": "0",
     "text": "まったく…　遅いわよもう！",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
     "label": "message01",
     "id": "1",
     "text": "えっ！？　あっ…　うん",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
     "label": "message02",
     "id": "2",
     "text": "あれ！？　あれれれれ…　あなたも透明じゃない！！　どうしたの？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
     "label": "message03",
     "id": "3",
     "text": "それはこっちが聞きたいよ。そっちこそどうしたの？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
     "label": "message04",
     "id": "4",
     "text": "どうもこうもないわ。詳しくは後で話すから、まずはここから出してよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
     "label": "message05",
     "id": "5",
     "text": "うん。　…で、どうすればいいの？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
     "label": "message06",
     "id": "6",
     "text": "それじゃ説明するわ。よく聞いてね。いい？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
@@ -19569,7 +19569,7 @@
     "label": "message08",
     "id": "8",
     "text": "この鉄格子の鍵はウィスパーが持っているの。ウィスパーは知ってる？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
@@ -19583,35 +19583,35 @@
     "label": "message10",
     "id": "10",
     "text": "ウィスパーっていうのは、ここに住んでいるお化け。白いの。わかった？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
     "label": "message11",
     "id": "11",
     "text": "分からないよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
     "label": "message12",
     "id": "12",
     "text": "もーイライラするわね。それじゃ紹介するわ。ウィスパー！　ウィスパー！",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
     "label": "message13",
     "id": "13",
     "text": "うわわわゎ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
     "label": "message14",
     "id": "14",
     "text": "彼がここに住んでいるお化けのウィスパー。分かった？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
@@ -19625,98 +19625,98 @@
     "label": "message16",
     "id": "16",
     "text": "よかった。それじゃウィスパーは消えてちょうだい",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
     "label": "message17",
     "id": "17",
     "text": "ウィスパーはいいお化けで、私のいうことは何でも聞いてくれるんだ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
     "label": "message18",
     "id": "18",
     "text": "それならここから出して貰えば？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
     "label": "message19",
     "id": "19",
     "text": "それがね、ここからは絶対に出してくれないの",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
     "label": "message20",
     "id": "20",
     "text": "どうして？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
     "label": "message21",
     "id": "21",
     "text": "それはこっちが聞きたいわよ。後でウィスパーに聞いてみてよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
     "label": "message22",
     "id": "22",
     "text": "う…　うん",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
     "label": "message23",
     "id": "23",
     "text": "これで説明は終わり。よろしくね",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
     "label": "message24",
     "id": "24",
     "text": "よろしくって…　ボクはいったいどうすればいいの？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
     "label": "message25",
     "id": "25",
     "text": "もーイライラする。ウィスパーから鍵を取り返して、私をここから出して！　いい？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
     "label": "message26",
     "id": "26",
     "text": "うん。わかった",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
     "label": "message27",
     "id": "27",
     "text": "ところで私は観月ありさ。あなた名前は？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
     "label": "message28",
     "id": "28",
     "text": "ラブデだよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
     "label": "message29",
     "id": "29",
     "text": "ラブデくんね。悪いけど頼んだわよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor3_str.c",
@@ -20332,14 +20332,14 @@
     "label": "message00",
     "id": "0",
     "text": "こらタオ！[n]そんなに吠えたら[n]タッくんが起きてしまうよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor5_str.c",
     "label": "message00",
     "id": "0",
     "text": "ビックリ！！",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hor6_str.c",
@@ -20430,14 +20430,14 @@
     "label": "message00",
     "id": "0",
     "text": "変な絵だなー",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message01",
     "id": "1",
     "text": "壊れた時計だ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
@@ -20451,105 +20451,105 @@
     "label": "message03",
     "id": "3",
     "text": "黒いのみっけ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message04",
     "id": "4",
     "text": "音符の子供　ＧＥＴ！した",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message05",
     "id": "5",
     "text": "１つ",
-    "translation": "１个"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message06",
     "id": "6",
     "text": "２つ",
-    "translation": "２个"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message07",
     "id": "7",
     "text": "３つ",
-    "translation": "３个"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message08",
     "id": "8",
     "text": "４つ",
-    "translation": "４个"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message09",
     "id": "9",
     "text": "５つ",
-    "translation": "５个"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message10",
     "id": "10",
     "text": "６つ",
-    "translation": "６个"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message11",
     "id": "11",
     "text": "７つ",
-    "translation": "７个"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message12",
     "id": "12",
     "text": "８つ",
-    "translation": "８个"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message13",
     "id": "13",
     "text": "９つ",
-    "translation": "９个"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message14",
     "id": "14",
     "text": "10",
-    "translation": "10"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message15",
     "id": "15",
     "text": "11",
-    "translation": "11"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message16",
     "id": "16",
     "text": "12",
-    "translation": "12"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message17",
     "id": "17",
     "text": "13",
-    "translation": "13"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
@@ -20619,7 +20619,7 @@
     "label": "message27",
     "id": "27",
     "text": "ちがうよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
@@ -20836,7 +20836,7 @@
     "label": "message58",
     "id": "58",
     "text": "どうして？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
@@ -21655,7 +21655,7 @@
     "label": "message13",
     "id": "13",
     "text": "ＡＰＤ重複転送",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kai_str.c",
@@ -21809,7 +21809,7 @@
     "label": "message35",
     "id": "35",
     "text": "ＡＰＤ開放エラー",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kai_str.c",
@@ -22817,14 +22817,14 @@
     "label": "message36",
     "id": "36",
     "text": "そうですか。[n]昔はこの国にも女王様がいました。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message37",
     "id": "37",
     "text": "でも今はいません…[p]寂しいかぎりです。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
@@ -22845,14 +22845,14 @@
     "label": "message40",
     "id": "40",
     "text": "仕事が終わってから、女王様に捧げる歌を練習してるんです。おかげで眠くて…",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message41",
     "id": "41",
     "text": "これから歌の練習なんです。[p]ママ～[n]ルルルルルル～♪",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
@@ -23510,21 +23510,21 @@
     "label": "message44",
     "id": "44",
     "text": "これから歌の練習なんです。[p]ママ～[n]ルルルルルル～♪",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "turo_str_kai.c",
     "label": "message45",
     "id": "45",
     "text": "歌の練習が終りました。[n]早く寝ないと[n]またイビリにいびられちゃう[p]あ～あ[n]ルルルルル～♪",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "turo_str_kai.c",
     "label": "message46",
     "id": "46",
     "text": "ママ～[n]ルルルルルル～♪",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "turo_str_kai.c",
@@ -23846,42 +23846,42 @@
     "label": "message00",
     "id": "0",
     "text": "わしはここにおるぞ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message01",
     "id": "1",
     "text": "たのしいはずの[n]ばすたいむがだいなしじゃ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message02",
     "id": "2",
     "text": "セッケンをきらしとった",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message03",
     "id": "3",
     "text": "いきなりですまんが[n]セッケンを買ってきてくれんか",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message04",
     "id": "4",
     "text": "きゅりおのジジィの所で[n]これを見せれば[n]わかるはずじゃ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message05",
     "id": "5",
     "text": "いつものセッケンが[n]あるといいんじゃが‥",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "js_str.c",
@@ -24056,7 +24056,7 @@
     "label": "message00",
     "id": "0",
     "text": "判定",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
@@ -24756,14 +24756,14 @@
     "label": "message00",
     "id": "0",
     "text": "謎のキノコを[n]手に入れた。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message01",
     "id": "1",
     "text": "（そして、アイテムボタンで食べる。）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
@@ -24987,7 +24987,7 @@
     "label": "message33",
     "id": "33",
     "text": "（骨の魚が一匹だけユラユラとよってくる）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
@@ -25008,7 +25008,7 @@
     "label": "message36",
     "id": "36",
     "text": "（骨魚集めてるならもっと来る）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
@@ -25043,14 +25043,14 @@
     "label": "message41",
     "id": "41",
     "text": "（喜ぶ）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message42",
     "id": "42",
     "text": "（慌てる）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
@@ -25078,7 +25078,7 @@
     "label": "message46",
     "id": "46",
     "text": "（画面フェードアウト）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
@@ -25477,7 +25477,7 @@
     "label": "message00",
     "id": "0",
     "text": "こらタオ！[n]そんなに吠えたら[n]タッくんが起きてしまうよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin3_str.c",
@@ -25491,7 +25491,7 @@
     "label": "message00",
     "id": "0",
     "text": "こらタオ！[n]そんなに吠えたら[n]タッくんが起きてしまうよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin4_str.c",
@@ -25547,14 +25547,14 @@
     "label": "message00",
     "id": "0",
     "text": "謎のキノコを[n]手に入れた。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message01",
     "id": "1",
     "text": "（そして、アイテムボタンで食べる。）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
@@ -25778,7 +25778,7 @@
     "label": "message33",
     "id": "33",
     "text": "（骨の魚が一匹だけユラユラとよってくる）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
@@ -25799,7 +25799,7 @@
     "label": "message36",
     "id": "36",
     "text": "（骨魚集めてるならもっと来る）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
@@ -25834,14 +25834,14 @@
     "label": "message41",
     "id": "41",
     "text": "（喜ぶ）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message42",
     "id": "42",
     "text": "（慌てる）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
@@ -25869,7 +25869,7 @@
     "label": "message46",
     "id": "46",
     "text": "（画面フェードアウト）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
@@ -27080,14 +27080,14 @@
     "label": "message32",
     "id": "32",
     "text": "♪ソング３１",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
     "label": "message33",
     "id": "33",
     "text": "♪曲タイトル１１",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
@@ -27416,14 +27416,14 @@
     "label": "moji_dakuten_table",
     "id": "7",
     "text": "かきくけこさしすせそたちつてとはひふへほ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "fnc_name.c",
     "label": "moji_handakuten_table",
     "id": "8",
     "text": "はひふへほ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "fnc_name.c",
@@ -27437,7 +27437,7 @@
     "label": "sample_name_table",
     "id": "10",
     "text": "こいけっち",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "noji_str.c",
@@ -28564,42 +28564,42 @@
     "label": "message46",
     "id": "46",
     "text": "フローレンス５",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message47",
     "id": "47",
     "text": "フローレンス６",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message48",
     "id": "48",
     "text": "フローレンス７",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message49",
     "id": "49",
     "text": "フローレンス８",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message50",
     "id": "50",
     "text": "フローレンス９",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
     "label": "message51",
     "id": "51",
     "text": "フローレンス１０",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "suna_str.c",
@@ -28928,21 +28928,21 @@
     "label": "message40",
     "id": "40",
     "text": "１０００ネカ払う",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message41",
     "id": "41",
     "text": "もち金を全部あげる",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message42",
     "id": "42",
     "text": "やっぱやめる",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
@@ -29481,14 +29481,14 @@
     "label": "message30",
     "id": "30",
     "text": "[n]（スカ花火）ＧＥＴ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message31",
     "id": "31",
     "text": "[n]（エンジン花火）ＧＥＴ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
@@ -29754,7 +29754,7 @@
     "label": "message16",
     "id": "16",
     "text": "らぶ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "tama_str.c",
@@ -31910,91 +31910,91 @@
     "label": "message00",
     "id": "0",
     "text": "♪バッグひとつで飛び出した[n]あの頃はまだ青かった[n]青空のように青かった",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
     "label": "message01",
     "id": "1",
     "text": "♪ワンピースひとつ[n]買ってやれないお前に[n]",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
     "label": "message02",
     "id": "2",
     "text": "♪１番３節",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
     "label": "message03",
     "id": "3",
     "text": "♪１番４節",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
     "label": "message04",
     "id": "4",
     "text": "♪サビ１ー１",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
     "label": "message05",
     "id": "5",
     "text": "♪サビ１ー２",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
     "label": "message06",
     "id": "6",
     "text": "♪２番１節",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
     "label": "message07",
     "id": "7",
     "text": "♪２番２節",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
     "label": "message08",
     "id": "8",
     "text": "♪２番３節",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
     "label": "message09",
     "id": "9",
     "text": "♪２番４節",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
     "label": "message10",
     "id": "10",
     "text": "♪サビ１ー１",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
     "label": "message11",
     "id": "11",
     "text": "♪サビ１ー２",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
     "label": "message12",
     "id": "12",
     "text": "♪サビ最後",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
@@ -33814,133 +33814,133 @@
     "label": "message00",
     "id": "0",
     "text": "ＭＯＯＮワールドへようこそ。[n]みんなに話しかけてね。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message01",
     "id": "1",
     "text": "よっ兄さん！[n]この家、いらないかい？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message02",
     "id": "2",
     "text": "ＲＥＡＬの[n]オープニングからはじめる？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message03",
     "id": "3",
     "text": "ＲＥＡＬの[n]お城からはじめる？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message04",
     "id": "4",
     "text": "ＲＥＡＬの[n]城下町からはじめる？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message05",
     "id": "5",
     "text": "ＲＥＡＬの[n]レインボー・ロックス[n]からはじめる？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message06",
     "id": "6",
     "text": "ＲＥＡＬの[n]おばあちゃんの家からはじめる？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message07",
     "id": "7",
     "text": "ＲＥＡＬの[n]トロピカル・フィールド[n]からはじめる？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message08",
     "id": "8",
     "text": "ＲＥＡＬの[n]透明君の家からはじめる？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message09",
     "id": "9",
     "text": "ＲＥＡＬの[n]アダーの家からはじめる？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message10",
     "id": "10",
     "text": "ＲＥＡＬの[n]キノコ洞窟からはじめる？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message11",
     "id": "11",
     "text": "ＲＥＡＬの[n]ホーンテッドハウスから[n]はじめる？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message12",
     "id": "12",
     "text": "ＲＥＡＬの[n]シュテイン・ヘイガー研究所から[n]はじめる？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message13",
     "id": "13",
     "text": "ＲＥＡＬの[n]注文の多い小料理屋から[n]はじめる？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message14",
     "id": "14",
     "text": "ＲＥＡＬの[n]アメリカン・ハウスから[n]はじめる？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message15",
     "id": "15",
     "text": "ＲＥＡＬの[n]風車村からはじめる？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message16",
     "id": "16",
     "text": "ＲＥＡＬの[n]風の谷からはじめる？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message17",
     "id": "17",
     "text": "ＲＥＡＬの[n]ホーンテッドハウスから[n]はじめる？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message18",
     "id": "18",
     "text": "うん。そうする",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
@@ -33954,273 +33954,273 @@
     "label": "message20",
     "id": "20",
     "text": "フェイクのオープニングから",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message21",
     "id": "21",
     "text": "フェイクの～から",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message22",
     "id": "22",
     "text": "フェイクの～から",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message23",
     "id": "23",
     "text": "フェイクの～から",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message24",
     "id": "24",
     "text": "ＴＯＫＹＯからはじめる？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message25",
     "id": "25",
     "text": "やあ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message26",
     "id": "26",
     "text": "やあ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message27",
     "id": "27",
     "text": "やあ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message28",
     "id": "28",
     "text": "ＤＡＹ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message29",
     "id": "29",
     "text": "ＮＩＧＨＴ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message30",
     "id": "30",
     "text": "0",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message31",
     "id": "31",
     "text": "20",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message32",
     "id": "32",
     "text": "40",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message33",
     "id": "33",
     "text": "60",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message34",
     "id": "34",
     "text": "80",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message35",
     "id": "35",
     "text": "100",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message36",
     "id": "36",
     "text": "120",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message37",
     "id": "37",
     "text": "140",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message38",
     "id": "38",
     "text": "160",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message39",
     "id": "39",
     "text": "180",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message40",
     "id": "40",
     "text": "200",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message41",
     "id": "41",
     "text": "220",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message42",
     "id": "42",
     "text": "240",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message43",
     "id": "43",
     "text": "260",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message44",
     "id": "44",
     "text": "280",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message45",
     "id": "45",
     "text": "300",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message46",
     "id": "46",
     "text": "ＮＥＸＴ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message47",
     "id": "47",
     "text": "ＮＥＸＴ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message48",
     "id": "48",
     "text": "ＬＥＶＥＬ１",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message49",
     "id": "49",
     "text": "ＬＥＶＥＬ２",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message50",
     "id": "50",
     "text": "ＬＥＶＥＬ３",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message51",
     "id": "51",
     "text": "ＬＥＶＥＬ４",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message52",
     "id": "52",
     "text": "ＬＥＶＥＬ５",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message53",
     "id": "53",
     "text": "ＬＥＶＥＬ６",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message54",
     "id": "54",
     "text": "ＬＥＶＥＬ７",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message55",
     "id": "55",
     "text": "ＬＥＶＥＬ８",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message56",
     "id": "56",
     "text": "ＬＥＶＥＬ９",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message57",
     "id": "57",
     "text": "ＬＥＶＥＬ１０",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
     "label": "message58",
     "id": "58",
     "text": "やりますか？・・・ＸＡのテスト",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "test_str.c",
@@ -34668,21 +34668,21 @@
     "label": "message00",
     "id": "0",
     "text": "は～い",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "toum_tok_str.c",
     "label": "message01",
     "id": "1",
     "text": "おやすみママ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "toum_tok_str.c",
     "label": "message02",
     "id": "2",
     "text": "あれ？[n]なんだろう？？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "toum_tok_str.c",
@@ -34703,28 +34703,28 @@
     "label": "message05",
     "id": "5",
     "text": "私の可愛い[y][n]やっと帰ってきたんだねぇ……[n]ああ…今日は[n]良い事があるって[n]思ってたんだ…",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "toum_tok_str.c",
     "label": "message06",
     "id": "6",
     "text": "メッセージメッセージメッセージメッセージ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "tky_str.c",
     "label": "message00",
     "id": "0",
     "text": "メッセージ１",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "tky_str.c",
     "label": "message01",
     "id": "1",
     "text": "メッセージ２",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "tky_str.c",
@@ -34738,28 +34738,28 @@
     "label": "message03",
     "id": "3",
     "text": "メッセージ３",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "tky_str.c",
     "label": "message04",
     "id": "4",
     "text": "メッセージ４",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "tky_str.c",
     "label": "message05",
     "id": "5",
     "text": "メッセージ５",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "tky_str.c",
     "label": "message06",
     "id": "6",
     "text": "メッセージ６",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "tky_str.c",
@@ -34780,7 +34780,7 @@
     "label": "message09",
     "id": "9",
     "text": "メッセージ１０",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "tmin_str.c",
@@ -34843,14 +34843,14 @@
     "label": "message01",
     "id": "1",
     "text": "まだ建築途中だけどよぉ[n]もう少しでいい家になるぜ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message02",
     "id": "2",
     "text": "それとな[n]奥の洞穴なら[n]キノコ洞窟につながってるよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
@@ -35683,7 +35683,7 @@
     "label": "message59",
     "id": "59",
     "text": "テストメッセージ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
@@ -35704,7 +35704,7 @@
     "label": "message62",
     "id": "62",
     "text": "扉をあけて[m]",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
@@ -35739,7 +35739,7 @@
     "label": "message67",
     "id": "67",
     "text": "画面が割れるエフェクト",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "rock_str.c",
@@ -36047,7 +36047,7 @@
     "label": "message12",
     "id": "12",
     "text": "ＡＰＤ重複転送",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kai_turo_str.c",
@@ -36201,7 +36201,7 @@
     "label": "message34",
     "id": "34",
     "text": "ＡＰＤ開放エラー",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "kai_turo_str.c",
@@ -36376,112 +36376,112 @@
     "label": "message18",
     "id": "18",
     "text": "あっラブデさん。[n]すいません[n]みっともないとこ見せちゃって",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message19",
     "id": "19",
     "text": "[n][n]毎晩、精がでますね",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message20",
     "id": "20",
     "text": "[n][n]す、すいません…[p][n][n]起こしてしまいましたか？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message21",
     "id": "21",
     "text": "[n][n]いいえ。それより、[p][n][n]あなたの歌を聴いて[p][n][n]勇気が湧いてきました[p][n][n]みなに聴かせてあげたいわ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message22",
     "id": "22",
     "text": "[n][n]とんでもないです。[p][n][n]私なんかまだまだ…",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message23",
     "id": "23",
     "text": "[n][n]それでは練習して[p][n][n]いつの日か必ず。[p][n][n]約束ですよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message24",
     "id": "24",
     "text": "[n][n]はい",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message25",
     "id": "25",
     "text": "という訳です",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message26",
     "id": "26",
     "text": "それで？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message27",
     "id": "27",
     "text": "ふーん",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message28",
     "id": "28",
     "text": "あれ以来[n]１日も欠かさず練習に励みました",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message29",
     "id": "29",
     "text": "そして今では[n]ある程度[n]納得いくまでになりました",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message30",
     "id": "30",
     "text": "早くみんなに[n]聞いて欲しいんですが",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message31",
     "id": "31",
     "text": "今となっては…[p]どのみちそんな勇気もないですしね…",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message32",
     "id": "32",
     "text": "あの、ちゃんと聞いてます？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message33",
     "id": "33",
     "text": "これは女王の王冠！[p]そうだ。歌わないと！[p]ラブデさん[n]土曜の夜[n]もう一度ここに来て下さい。[p]なんだか勇気が湧いてきました",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
@@ -36495,7 +36495,7 @@
     "label": "message35",
     "id": "35",
     "text": "これから歌の練習なんです。[p]ママ～[n]ルルルルルル～♪",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
@@ -36509,56 +36509,56 @@
     "label": "message37",
     "id": "37",
     "text": "でもね、ボクは歌の練習をしないといけないんです",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message38",
     "id": "38",
     "text": "なぜなら、約束があるから・・・",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message39",
     "id": "39",
     "text": "どんな約束か知りたいですか？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message40",
     "id": "40",
     "text": "知りたい",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message41",
     "id": "41",
     "text": "知りたくない",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message42",
     "id": "42",
     "text": "それじゃおしえましょう",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message43",
     "id": "43",
     "text": "そんなこと言わずに聞いて下さいよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message44",
     "id": "44",
     "text": "実は・・・",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str.c",
@@ -36831,7 +36831,7 @@
     "label": "message00",
     "id": "0",
     "text": "夜になったら来てみてね",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
@@ -36845,7 +36845,7 @@
     "label": "message02",
     "id": "2",
     "text": "王様日曜日の夜",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
@@ -36873,7 +36873,7 @@
     "label": "message06",
     "id": "6",
     "text": "ジーノ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
@@ -37104,14 +37104,14 @@
     "label": "message39",
     "id": "39",
     "text": "そうですか。[n]昔はこの国にも女王様がいました。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message40",
     "id": "40",
     "text": "でも今はいません…[p]寂しいかぎりです。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
@@ -37132,14 +37132,14 @@
     "label": "message43",
     "id": "43",
     "text": "仕事が終わってから、女王様に捧げる歌を練習してるんです。おかげで眠くて…",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message44",
     "id": "44",
     "text": "これから歌の練習なんです。[p]ママ～[n]ルルルルルル～♪",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
@@ -37776,21 +37776,21 @@
     "label": "message44",
     "id": "44",
     "text": "これから歌の練習なんです。[p]ママ～[n]ルルルルルル～♪",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "turo_str.c",
     "label": "message45",
     "id": "45",
     "text": "歌の練習が終りました。[n]早く寝ないと[n]またイビリにいびられちゃう[p]あ～あ[n]ルルルルル～♪",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "turo_str.c",
     "label": "message46",
     "id": "46",
     "text": "ママ～[n]ルルルルルル～♪",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "turo_str.c",
@@ -39372,49 +39372,49 @@
     "label": "message07",
     "id": "7",
     "text": "未使用",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "g_msg.c",
     "label": "message08",
     "id": "8",
     "text": "未使用",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "g_msg.c",
     "label": "message09",
     "id": "9",
     "text": "未使用",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "g_msg.c",
     "label": "message10",
     "id": "10",
     "text": "未使用",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "g_msg.c",
     "label": "message11",
     "id": "11",
     "text": "未使用",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "g_msg.c",
     "label": "hiragana_table",
     "id": "12",
     "text": "あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもらりるれろやゆよわんゃゅょっをがぎぐげござじずぜぞだぢづでどぞばびぶべぼぱぴぷぺぽ[z0]＠",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "g_msg.c",
     "label": "katakana_table",
     "id": "13",
     "text": "アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモラリルレロヤユヨワンャュョッヲガギグゲゴザジズゼゾダヂヅデドゾバビブベボパピプペポ[z22]☆",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "g_msg.c",
@@ -39673,7 +39673,7 @@
     "label": "md_name_table",
     "id": "50",
     "text": "２００１",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "g_msg.c",
