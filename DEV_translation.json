@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "file": "love_str.c",
     "label": "message00",
@@ -354,364 +354,364 @@
     "label": "message50",
     "id": "50",
     "text": "スライ",
-    "translation": "史莱"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message51",
     "id": "51",
     "text": "キラドー",
-    "translation": "绮拉蝠"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message52",
     "id": "52",
     "text": "セミ丸",
-    "translation": "蝉丸"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message53",
     "id": "53",
     "text": "ハナチャン",
-    "translation": "花奈酱"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message54",
     "id": "54",
     "text": "影鳥",
-    "translation": "影鸟"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message55",
     "id": "55",
     "text": "トミー",
-    "translation": "汤米"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message56",
     "id": "56",
     "text": "ナッキ君",
-    "translation": "纳奇君"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message57",
     "id": "57",
     "text": "トットテルリ",
-    "translation": "托托特鲁"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message58",
     "id": "58",
     "text": "にょろり",
-    "translation": "扭扭利"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message59",
     "id": "59",
     "text": "一つ目ぞう",
-    "translation": "独眼象"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message60",
     "id": "60",
     "text": "クイダオーレ",
-    "translation": "食岛堂"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message61",
     "id": "61",
     "text": "シト・ビシャス",
-    "translation": "使徒・维瑟斯"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message62",
     "id": "62",
     "text": "ハープ花",
-    "translation": "竖琴花"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message63",
     "id": "63",
     "text": "バードン",
-    "translation": "笨笨鸟"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message64",
     "id": "64",
     "text": "イースーチー",
-    "translation": "椅思奇"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message65",
     "id": "65",
     "text": "ネカガエル",
-    "translation": "才贝蛙"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message66",
     "id": "66",
     "text": "どんちゃん",
-    "translation": "咚咚仔"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message67",
     "id": "67",
     "text": "ガジロー",
-    "translation": "牙次郎"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message68",
     "id": "68",
     "text": "パンプー",
-    "translation": "潘普"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message69",
     "id": "69",
     "text": "ニジデス",
-    "translation": "霓虹员"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message70",
     "id": "70",
     "text": "ロック",
-    "translation": "洛克"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message71",
     "id": "71",
     "text": "千匹ミミズ",
-    "translation": "千蚯"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message72",
     "id": "72",
     "text": "コマちゃん",
-    "translation": "小玛酱"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message73",
     "id": "73",
     "text": "スラ子",
-    "translation": "史莱子"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message74",
     "id": "74",
     "text": "ヘビー",
-    "translation": "赫比"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message75",
     "id": "75",
     "text": "電気-ナマズ",
-    "translation": "电鳗鲶"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message76",
     "id": "76",
     "text": "ゆきんこさん",
-    "translation": "雪童子"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message77",
     "id": "77",
     "text": "モグラマグラ",
-    "translation": "暗行鼹"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message78",
     "id": "78",
     "text": "たいファイター",
-    "translation": "鲷战机"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message79",
     "id": "79",
     "text": "ドロール君",
-    "translation": "蜗牛君"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message80",
     "id": "80",
     "text": "ボンゾ",
-    "translation": "邦佐"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message81",
     "id": "81",
     "text": "エルモ",
-    "translation": "艾莫"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message82",
     "id": "82",
     "text": "岩太郎",
-    "translation": "岩太郎"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message83",
     "id": "83",
     "text": "オヴォン",
-    "translation": "大盆"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message84",
     "id": "84",
     "text": "コヴォン",
-    "translation": "小盆"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message85",
     "id": "85",
     "text": "エリック",
-    "translation": "艾瑞克"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message86",
     "id": "86",
     "text": "ベック",
-    "translation": "贝克"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message87",
     "id": "87",
     "text": "ジミ",
-    "translation": "吉米"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message88",
     "id": "88",
     "text": "キース",
-    "translation": "基斯"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message89",
     "id": "89",
     "text": "フリップ",
-    "translation": "菲利普"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message90",
     "id": "90",
     "text": "ギガー",
-    "translation": "吉加"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message91",
     "id": "91",
     "text": "ドリーム星人",
-    "translation": "美梦星人"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message92",
     "id": "92",
     "text": "バリュー君",
-    "translation": "超值君"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message93",
     "id": "93",
     "text": "犬神マイマイ",
-    "translation": "犬神蜗"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message94",
     "id": "94",
     "text": "はっぱ様",
-    "translation": "叶大人"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message95",
     "id": "95",
     "text": "サドマイル",
-    "translation": "沙德米尔"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message96",
     "id": "96",
     "text": "ジェントルさん",
-    "translation": "绅士先生"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message97",
     "id": "97",
     "text": "一丁とうふ",
-    "translation": "一丁豆腐"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message98",
     "id": "98",
     "text": "みのさん",
-    "translation": "米诺"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message99",
     "id": "99",
     "text": "マッカーさん",
-    "translation": "马克阿瑟"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message100",
     "id": "100",
     "text": "貝クジラ",
-    "translation": "贝鲸"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message101",
     "id": "101",
     "text": "ヘイボーイ",
-    "translation": "嘿小子"
+    "translation": ""
   },
   {
     "file": "monster.c",
@@ -5961,7 +5961,7 @@
     "label": "message27",
     "id": "27",
     "text": "俺ぁ、食い物以外にゃ興味ナシ[p]…花屋の小娘だろ？[p]ワンダの所の屋根裏に[n]住んでるってな[p]毎朝店に出勤してるんだと[n]太陽の日には商店街の方を[n]散歩してたなあ[p]けど[n]じぇんじぇん興味ない[n]じぇんじぇんない",
-    "translation": "老子对吃以外的事儿没兴趣[p]…是花店那小丫头的吧？[p]听说她住在旺达[n]那儿的阁楼里[p]每天早上去店里干活儿[n]太阳之日还会[n]去商店街溜达来着[p]不过嘛[n]老子对她一丁点儿兴趣没有[n]一丁点儿都没有"
+    "translation": "老子对吃以外的事儿没兴趣[p]…是花店那小丫头的吧？[p]听说她住在万达[n]那儿的阁楼里[p]每天早上去店里干活儿[n]太阳之日还会[n]去商店街溜达来着[p]不过嘛[n]老子对她一丁点儿兴趣没有[n]一丁点儿都没有"
   },
   {
     "file": "pan_str.c",
@@ -6255,7 +6255,7 @@
     "label": "message69",
     "id": "69",
     "text": "ありがとう",
-    "translation": "多谢惠顾"
+    "translation": "谢谢"
   },
   {
     "file": "pan_str.c",
@@ -7158,7 +7158,7 @@
     "label": "message19",
     "id": "19",
     "text": "俺ぁ、食い物以外にゃ興味ナシ[p]…花屋の小娘だろ？[p]ワンダの所の屋根裏に[n]住んでるってな[p]毎朝店に出勤してるんだと[n]太陽の日には商店街の方を[n]散歩してたなあ[p]けど[n]じぇんじぇん興味ない[n]じぇんじぇんない",
-    "translation": "老子对吃以外的事儿没兴趣[p]…是花店那小丫头的吧？[p]听说她住在旺达[n]那儿的阁楼里[p]每天早上去店里干活儿[n]太阳之日还会[n]去商店街溜达来着[p]不过嘛[n]老子对她一丁点儿兴趣没有[n]一丁点儿都没有"
+    "translation": "老子对吃以外的事儿没兴趣[p]…是花店那小丫头的吧？[p]听说她住在万达[n]那儿的阁楼里[p]每天早上去店里干活儿[n]太阳之日还会[n]去商店街溜达来着[p]不过嘛[n]老子对她一丁点儿兴趣没有[n]一丁点儿都没有"
   },
   {
     "file": "fnsi_str.c",
@@ -8635,7 +8635,7 @@
     "label": "message13",
     "id": "13",
     "text": "開いてますよ。どうぞ",
-    "translation": "门是开着的。请进"
+    "translation": "门是开着的。请进。"
   },
   {
     "file": "shop_str.c",
@@ -8698,7 +8698,7 @@
     "label": "message22",
     "id": "22",
     "text": "俺ぁ、食い物以外にゃ興味ナシ[p]…花屋の小娘だろ？[p]ワンダの所の屋根裏に[n]住んでるってな[p]毎朝店に出勤してるんだと[n]太陽の日には商店街の方を[n]散歩してたなあ[p]けど[n]じぇんじぇん興味ない[n]じぇんじぇんない",
-    "translation": "老子对吃以外的事儿没兴趣[p]…是花店那小丫头的吧？[p]听说她住在旺达[n]那儿的阁楼里[p]每天早上去店里干活儿[n]太阳之日还会[n]去商店街溜达来着[p]不过嘛[n]老子对她一丁点儿兴趣没有[n]一丁点儿都没有"
+    "translation": "老子对吃以外的事儿没兴趣[p]…是花店那小丫头的吧？[p]听说她住在万达[n]那儿的阁楼里[p]每天早上去店里干活儿[n]太阳之日还会[n]去商店街溜达来着[p]不过嘛[n]老子对她一丁点儿兴趣没有[n]一丁点儿都没有"
   },
   {
     "file": "shop_str.c",
@@ -21795,7 +21795,7 @@
     "label": "message33",
     "id": "33",
     "text": "僕のおもちゃ大事にしてね",
-    "translation": "要好好珍惜我的玩具哦"
+    "translation": ""
   },
   {
     "file": "kai_str.c",
@@ -23433,7 +23433,7 @@
     "label": "message33",
     "id": "33",
     "text": "僕のおもちゃ大事にしてね",
-    "translation": "要好好珍惜我的玩具哦"
+    "translation": ""
   },
   {
     "file": "turo_str_kai.c",
@@ -27577,7 +27577,7 @@
     "label": "message19",
     "id": "19",
     "text": "僕のおもちゃ大事にしてね",
-    "translation": "要好好珍惜我的玩具哦"
+    "translation": ""
   },
   {
     "file": "noji_str.c",
@@ -32946,868 +32946,868 @@
     "label": "message00",
     "id": "0",
     "text": "一回１０ネカ",
-    "translation": "一次１０才贝"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message01",
     "id": "1",
     "text": "いれる",
-    "translation": "投入"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message02",
     "id": "2",
     "text": "やめる",
-    "translation": "算了"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message03",
     "id": "3",
     "text": "んっ、これか？[p]これは私の唯一の趣味でな[p]…まあ、色々あって[n]毎週、続けているのだ",
-    "translation": "嗯，你是说这个？[p]这是我唯一的爱好[p]…嘛，因为各种原因[n]总之我每周都会坚持做"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message04",
     "id": "4",
     "text": "（あきメッセージ）",
-    "translation": "（空信息）"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message05",
     "id": "5",
     "text": "（あきメッセージ）",
-    "translation": "（空信息）"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message06",
     "id": "6",
     "text": "（あきメッセージ）",
-    "translation": "（空信息）"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message07",
     "id": "7",
     "text": "…実を言うと、[n]私には別れた女房との間に[n]子供がいるのだが…[p]あれは息子のイビオが[n]七歳の誕生日を迎えた日…[p]私は息子と約束したんだ…",
-    "translation": "…其实，[n]我和前妻之间有个孩子…[p]那一天，是[n]儿子伊比奥七岁的生日…[p]我和儿子约好了…"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message08",
     "id": "8",
     "text": "…エアプレーンを[n]作ってやるって",
-    "translation": "…要做一架飞机给他"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message09",
     "id": "9",
     "text": "すぐに落ちてしまわない[n]１時間くらいずっと飛んでる[n]スゴイやつを作ってやるって",
-    "translation": "要做一架不会一下就掉下来[n]能飞上１个小时的[n]厉害家伙给他"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message10",
     "id": "10",
     "text": "しかし、完成する前に[n]女房と別れてしまったのだ[p]息子との約束は[n]果たせずじまい‥‥[p]そういうわけで[n]…それ以来ずっと[n]エアプレーンを作っているのだ‥‥[p]‥‥いつか息子に[n]会う日のためにな",
-    "translation": "但是，没等做完[n]我就和老婆离婚了[p]和儿子的约定[n]也就没能兑现‥‥[p]因为这个缘故[n]…从那以来[n]我便一直在制作飞机‥‥[p]‥‥为了将来有一天[n]能再见到儿子"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message11",
     "id": "11",
     "text": "ノージ[n]来てくれたのか",
-    "translation": "诺奇[n]你来了啊"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message12",
     "id": "12",
     "text": "貸してみて",
-    "translation": "借我看看"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message13",
     "id": "13",
     "text": "！？",
-    "translation": "！？"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message14",
     "id": "14",
     "text": "エアプレーンの設計はいいみたい[n]あとは飛ばす時の角度と[n]初速度だね",
-    "translation": "飞机的设计看起来不错[n]剩下的就是调整飞行时的角度[n]和初速度了"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message15",
     "id": "15",
     "text": "角度４４．２５[z9][n]初速０．８[z10]で[n]飛ばしてみるといいよ",
-    "translation": "试着以角度４４．２５[z9][n]初速０．８[z10][n]飞飞看吧"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message16",
     "id": "16",
     "text": "分かったのだ",
-    "translation": "明白了"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message17",
     "id": "17",
     "text": "うぉ～！[n]やったのだ！[p]ちゃんと飛んだのだ！！[n]すごい飛んでるのだ！！！",
-    "translation": "哇～！[n]成功了！[p]真的飞起来了！！[n]飞得好远啊！！！"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message18",
     "id": "18",
     "text": "ボクは何もしていないけど[n]喜んでくれてうれしいよ[p]それじゃ…",
-    "translation": "虽然我什么都没做[n]但看你这么开心我也很高兴啊[p]那么…"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message19",
     "id": "19",
     "text": "ずいぶん遅れたが[n]これで息子との約束を[n]果たせたのだ",
-    "translation": "虽然迟了很久[n]但这下我和儿子的约定[n]终于兑现了"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message20",
     "id": "20",
     "text": "ん？、何か聞こえたような・・・",
-    "translation": "嗯？刚刚好像听到了什么・・・"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message21",
     "id": "21",
     "text": "ネカが足りません",
-    "translation": "才贝不足"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message22",
     "id": "22",
     "text": "イライライライラ[p]あろうことか…[n]命よりも大切な国の司法書を[n]盗まれてしまったのです！！",
-    "translation": "气死我了气死我了[p]岂有此理…[n]比我性命还重要的国家司法书[n]竟然被偷走了！！"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message23",
     "id": "23",
     "text": "ほら見て下さい！！",
-    "translation": "你看啊！！"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message24",
     "id": "24",
     "text": "……この世界のどこかに[n]司法書を盗んだ[n]犯人がいるのです",
-    "translation": "…藏着偷走司法书的犯人[n]肯定就藏在[n]这个世界的某个角落"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message25",
     "id": "25",
     "text": "イライライライラ[p]…犯人を見つけたら[n]厳重な処罰を[n]言い渡すつもりです[p]イライライライラ",
-    "translation": "气死我了气死我了[p]…要是找到犯人[n]一定要判处他[n]最严厉的刑罚[p]气死我了气死我了"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message26",
     "id": "26",
     "text": "（あき）",
-    "translation": "（空）"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message27",
     "id": "27",
     "text": "（あき）",
-    "translation": "（空）"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message28",
     "id": "28",
     "text": "（あき）",
-    "translation": "（空）"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message29",
     "id": "29",
     "text": "これは[y]さん",
-    "translation": "[y]先生"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message30",
     "id": "30",
     "text": "ほら見てごらんなさい",
-    "translation": "你看"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message31",
     "id": "31",
     "text": "夜空に瞬く星たちも",
-    "translation": "就连夜空中闪烁的星星"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message32",
     "id": "32",
     "text": "司法書が私のもとに戻るように",
-    "translation": "为了能让司法书回到我身边"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message33",
     "id": "33",
     "text": "祈っているでしょう",
-    "translation": "也正在祈祷吧"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message34",
     "id": "34",
     "text": "おや！[p]おや！おや！おや！",
-    "translation": "哎呀！[p]哎呀！哎呀！哎呀！"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message35",
     "id": "35",
     "text": "それはまさしく[n]この国の法が網羅された本！！",
-    "translation": "这不正是网罗了国家法律"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message36",
     "id": "36",
     "text": "この国の司法書では[n]ないですかっ！！",
-    "translation": "至高无上的司法书吗！！"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message37",
     "id": "37",
     "text": "なんとお礼をいっていいのやら…",
-    "translation": "真不知道该怎么谢你才好…"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message38",
     "id": "38",
     "text": "ところで、本を盗んだ犯人が[n]見つかったのですか？[p]もちろん犯人には[n]厳重な処罰を[n]言い渡すつもりです[p]え？[p]…廊下に落ちていたのですか？[p]…という事は犯人は",
-    "translation": "话说回来，偷书的犯人[n]你找到了吗？[p]当然，我是打算对犯人[n]判上最为严厉的刑罚不可[p]哎？[p]…是掉在走廊里的？[p]…也就是说犯人"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message39",
     "id": "39",
     "text": "犯人はあなたです",
-    "translation": "犯人是你"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message40",
     "id": "40",
     "text": "犯人はいません",
-    "translation": "没有犯人"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message41",
     "id": "41",
     "text": "むむむむむっ…",
-    "translation": "唔唔唔唔唔…"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message42",
     "id": "42",
     "text": "この国を仕切る大臣を[n]犯人呼ばわりするとは！",
-    "translation": "竟然把掌管这个国家的大臣[n]叫做犯人！"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message43",
     "id": "43",
     "text": "本来なら、ブジョク罪[n]厳重な処罰を[n]するところですが",
-    "translation": "本来应该判你侮辱罪[n]处以严刑[n]不过"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message44",
     "id": "44",
     "text": "しかし！",
-    "translation": "不过！"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message45",
     "id": "45",
     "text": "私の心はこの空よりも[n]広いのです",
-    "translation": "鉴于我的心胸比这片天空还要宽广"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message46",
     "id": "46",
     "text": "司法書を[n]見つけてくれた事ですし…",
-    "translation": "再看在[n]你帮我找到了司法书的份上…"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message47",
     "id": "47",
     "text": "今日のところは[n]目をつぶりましょう",
-    "translation": "今天这事[n]我就睁一只眼闭一只眼吧"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message48",
     "id": "48",
     "text": "以後、注意するように！！[p]それでは今回の[n]司法書紛失事件[p]一件落着！！",
-    "translation": "不过，以后可要注意了！！[p]那么[n]本次的司法书遗失案件[p]圆满结案！！"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message49",
     "id": "49",
     "text": "では",
-    "translation": "容我告辞"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message50",
     "id": "50",
     "text": "……そうそう[n]誰にでも間違いはあります[p]私とて、うっかり廊下に[n]落としてしまう事もあるのです[p]そういう間違いを[n]大きな心で許す…[p]…それもまた、[n]この国の司法書に[n]記されております[p]それでは今回の[n]司法書紛失事件[p]一件落着！！",
-    "translation": "…对对[n]谁都会犯错嘛[p]就连我，偶尔也会不小心[n]把书掉在走廊里的嘛[p]要用宽广的心胸[n]原谅这种错误才行…[p]…这一点[n]在司法书中亦有记载才是[p]那么[n]本次的司法书遗失案件[p]圆满结案！！"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message51",
     "id": "51",
     "text": "し～っ！ 今は緊急事態なんです[n]静かにして下さい",
-    "translation": "嘘～！现在是紧急状态[n]请安静下来"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message52",
     "id": "52",
     "text": "イライライライライライラ[p]司法書がみつかりません",
-    "translation": "急死我了急死我了急死我了[p]找不到司法书啊"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message53",
     "id": "53",
     "text": "イライライライライライラ",
-    "translation": "急死我了急死我了急死我了"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message54",
     "id": "54",
     "text": "応援に来てくれたのか[n]ありがたい…[p]前より飛ぶようになったぞ[n]もう少しなのだ",
-    "translation": "是来给我加油的吗[n]真是感激…[p]现在已经比之前飞得更好了[n]就差一点点了"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message55",
     "id": "55",
     "text": "３回目",
-    "translation": "第３次"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message56",
     "id": "56",
     "text": "しかし[n]なかなかうまく飛ばんのだ[n]応援頼むぞ",
-    "translation": "可是[n]怎么都飞不太好啊[n]真是辛苦你的帮助了"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message57",
     "id": "57",
     "text": "もう少し…　もう少し…[n]引き続き応援を頼むぞ",
-    "translation": "就差一点…　就差一点…[n]拜托了，继续帮下忙吧"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message58",
     "id": "58",
     "text": "今日こそ飛ぶはずなのだ[n]なぜならノージが…",
-    "translation": "今天有诺奇在[n]一定能飞起来的…"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message59",
     "id": "59",
     "text": "ありがとうノージ[n]遅くなったが[n]これで息子との約束が果たせたよ",
-    "translation": "谢谢你，诺奇[n]虽然迟了很久[n]但这下终于兑现和儿子的约定了"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message60",
     "id": "60",
     "text": "ありがとう[p]途中で投げ出さずに済んだのも[n]君が応援してくれたからだぞ",
-    "translation": "谢谢你[p]我没有半途而废[n]也多亏了你的支持啊"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
     "label": "message61",
     "id": "61",
     "text": "なんですか、それは・・・[p]はぁ・・・",
-    "translation": "那是什么啊・・・[p]哈・・・"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message00",
     "id": "0",
     "text": "一回１０ネカ",
-    "translation": "一次１０才贝"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message01",
     "id": "1",
     "text": "いれる",
-    "translation": "投入"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message02",
     "id": "2",
     "text": "やめる",
-    "translation": "算了"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message03",
     "id": "3",
     "text": "んっ、これか？[p]これは私の唯一の趣味でな[p]…まあ、色々あって[n]毎週、続けているのだ",
-    "translation": "嗯，你是说这个？[p]这是我唯一的爱好[p]…嘛，因为各种原因[n]总之我每周都会坚持做"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message04",
     "id": "4",
     "text": "（あきメッセージ）",
-    "translation": "（空信息）"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message05",
     "id": "5",
     "text": "（あきメッセージ）",
-    "translation": "（空信息）"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message06",
     "id": "6",
     "text": "（あきメッセージ）",
-    "translation": "（空信息）"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message07",
     "id": "7",
     "text": "…実を言うと、[n]私には別れた女房との間に[n]子供がいるのだが…[p]あれは息子のイビオが[n]七歳の誕生日を迎えた日…[p]私は息子と約束したんだ…",
-    "translation": "…其实，[n]我和前妻之间有个孩子…[p]那一天，是[n]儿子伊比奥七岁的生日…[p]我和儿子约好了…"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message08",
     "id": "8",
     "text": "…エアプレーンを[n]作ってやるって",
-    "translation": "…要做一架飞机给他"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message09",
     "id": "9",
     "text": "すぐに落ちてしまわない[n]１時間くらいずっと飛んでる[n]スゴイやつを作ってやるって",
-    "translation": "要做一架不会一下就掉下来[n]能飞上１个小时的[n]厉害家伙给他"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message10",
     "id": "10",
     "text": "しかし、完成する前に[n]女房と別れてしまったのだ[p]息子との約束は[n]果たせずじまい‥‥[p]そういうわけで[n]…それ以来ずっと[n]エアプレーンを作っているのだ‥‥[p]‥‥いつか息子に[n]会う日のためにな",
-    "translation": "但是，没等做完[n]我就和老婆离婚了[p]和儿子的约定[n]也就没能兑现‥‥[p]因为这个缘故[n]…从那以来[n]我便一直在制作飞机‥‥[p]‥‥为了将来有一天[n]能再见到儿子"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message11",
     "id": "11",
     "text": "ノージ[n]来てくれたのか",
-    "translation": "诺奇[n]你来了啊"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message12",
     "id": "12",
     "text": "貸してみて",
-    "translation": "借我看看"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message13",
     "id": "13",
     "text": "！？",
-    "translation": "！？"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message14",
     "id": "14",
     "text": "エアプレーンの設計はいいみたい[n]あとは飛ばす時の角度と[n]初速度だね",
-    "translation": "飞机的设计看起来不错[n]剩下的就是调整飞行时的角度[n]和初速度了"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message15",
     "id": "15",
     "text": "角度４４．２５[z9][n]初速０．８[z10]で[n]飛ばしてみるといいよ",
-    "translation": "试着以角度４４．２５[z9][n]初速０．８[z10][n]飞飞看吧"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message16",
     "id": "16",
     "text": "分かったのだ",
-    "translation": "明白了"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message17",
     "id": "17",
     "text": "うぉ～！[n]やったのだ！[p]ちゃんと飛んだのだ！！[n]すごい飛んでるのだ！！！",
-    "translation": "哇～！[n]成功了！[p]真的飞起来了！！[n]飞得好远啊！！！"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message18",
     "id": "18",
     "text": "ボクは何もしていないけど[n]喜んでくれてうれしいよ[p]それじゃ…",
-    "translation": "虽然我什么都没做[n]但看你这么开心我也很高兴啊[p]那么…"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message19",
     "id": "19",
     "text": "ずいぶん遅れたが[n]これで息子との約束を[n]果たせたのだ",
-    "translation": "虽然迟了很久[n]但这下我和儿子的约定[n]终于兑现了"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message20",
     "id": "20",
     "text": "ん？、何か聞こえたような・・・",
-    "translation": "嗯？刚刚好像听到了什么・・・"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message21",
     "id": "21",
     "text": "ネカが足りません",
-    "translation": "才贝不足"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message22",
     "id": "22",
     "text": "イライライライラ[p]あろうことか…[n]命よりも大切な国の司法書を[n]盗まれてしまったのです！！",
-    "translation": "气死我了气死我了[p]岂有此理…[n]比我性命还重要的国家司法书[n]竟然被偷走了！！"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message23",
     "id": "23",
     "text": "ほら見て下さい！！",
-    "translation": "你看啊！！"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message24",
     "id": "24",
     "text": "……この世界のどこかに[n]司法書を盗んだ[n]犯人がいるのです",
-    "translation": "…藏着偷走司法书的犯人[n]肯定就藏在[n]这个世界的某个角落"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message25",
     "id": "25",
     "text": "イライライライラ[p]…犯人を見つけたら[n]厳重な処罰を[n]言い渡すつもりです[p]イライライライラ",
-    "translation": "气死我了气死我了[p]…要是找到犯人[n]一定要判处他[n]最严厉的刑罚[p]气死我了气死我了"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message26",
     "id": "26",
     "text": "（あき）",
-    "translation": "（空）"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message27",
     "id": "27",
     "text": "（あき）",
-    "translation": "（空）"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message28",
     "id": "28",
     "text": "（あき）",
-    "translation": "（空）"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message29",
     "id": "29",
     "text": "これは[y]さん",
-    "translation": "[y]先生"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message30",
     "id": "30",
     "text": "ほら見てごらんなさい",
-    "translation": "你看"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message31",
     "id": "31",
     "text": "夜空に瞬く星たちも",
-    "translation": "就连夜空中闪烁的星星"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message32",
     "id": "32",
     "text": "司法書が私のもとに戻るように",
-    "translation": "为了能让司法书回到我身边"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message33",
     "id": "33",
     "text": "祈っているでしょう",
-    "translation": "也正在祈祷吧"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message34",
     "id": "34",
     "text": "おや！[p]おや！おや！おや！",
-    "translation": "哎呀！[p]哎呀！哎呀！哎呀！"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message35",
     "id": "35",
     "text": "それはまさしく[n]この国の法が網羅された本！！",
-    "translation": "这不正是网罗了国家法律"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message36",
     "id": "36",
     "text": "この国の司法書では[n]ないですかっ！！",
-    "translation": "至高无上的司法书吗！！"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message37",
     "id": "37",
     "text": "なんとお礼をいっていいのやら…",
-    "translation": "真不知道该怎么谢你才好…"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message38",
     "id": "38",
     "text": "ところで、本を盗んだ犯人が[n]見つかったのですか？[p]もちろん犯人には[n]厳重な処罰を[n]言い渡すつもりです[p]え？[p]…廊下に落ちていたのですか？[p]…という事は犯人は",
-    "translation": "话说回来，偷书的犯人[n]你找到了吗？[p]当然，我是打算对犯人[n]判上最为严厉的刑罚不可[p]哎？[p]…是掉在走廊里的？[p]…也就是说犯人"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message39",
     "id": "39",
     "text": "犯人はあなたです",
-    "translation": "犯人是你"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message40",
     "id": "40",
     "text": "犯人はいません",
-    "translation": "没有犯人"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message41",
     "id": "41",
     "text": "むむむむむっ…",
-    "translation": "唔唔唔唔唔…"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message42",
     "id": "42",
     "text": "この国を仕切る大臣を[n]犯人呼ばわりするとは！",
-    "translation": "竟然把掌管这个国家的大臣[n]叫做犯人！"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message43",
     "id": "43",
     "text": "本来なら、ブジョク罪[n]厳重な処罰を[n]するところですが",
-    "translation": "本来应该判你侮辱罪[n]处以严刑[n]不过"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message44",
     "id": "44",
     "text": "しかし！",
-    "translation": "不过！"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message45",
     "id": "45",
     "text": "私の心はこの空よりも[n]広いのです",
-    "translation": "鉴于我的心胸比这片天空还要宽广"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message46",
     "id": "46",
     "text": "司法書を[n]見つけてくれた事ですし…",
-    "translation": "再看在[n]你帮我找到了司法书的份上…"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message47",
     "id": "47",
     "text": "今日のところは[n]目をつぶりましょう",
-    "translation": "今天这事[n]我就睁一只眼闭一只眼吧"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message48",
     "id": "48",
     "text": "以後、注意するように！！[p]それでは今回の[n]司法書紛失事件[p]一件落着！！",
-    "translation": "不过，以后可要注意了！！[p]那么[n]本次的司法书遗失案件[p]圆满结案！！"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message49",
     "id": "49",
     "text": "では",
-    "translation": "容我告辞"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message50",
     "id": "50",
     "text": "……そうそう[n]誰にでも間違いはあります[p]私とて、うっかり廊下に[n]落としてしまう事もあるのです[p]そういう間違いを[n]大きな心で許す…[p]…それもまた、[n]この国の司法書に[n]記されております[p]それでは今回の[n]司法書紛失事件[p]一件落着！！",
-    "translation": "…对对[n]谁都会犯错嘛[p]就连我，偶尔也会不小心[n]把书掉在走廊里的嘛[p]要用宽广的心胸[n]原谅这种错误才行…[p]…这一点[n]在司法书中亦有记载才是[p]那么[n]本次的司法书遗失案件[p]圆满结案！！"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message51",
     "id": "51",
     "text": "し～っ！ 今は緊急事態なんです[n]静かにして下さい",
-    "translation": "嘘～！现在是紧急状态[n]请安静下来"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message52",
     "id": "52",
     "text": "イライライライライライラ[p]司法書がみつかりません",
-    "translation": "急死我了急死我了急死我了[p]找不到司法书啊"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message53",
     "id": "53",
     "text": "イライライライライライラ",
-    "translation": "急死我了急死我了急死我了"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message54",
     "id": "54",
     "text": "応援に来てくれたのか[n]ありがたい…[p]前より飛ぶようになったぞ[n]もう少しなのだ",
-    "translation": "是来给我加油的吗[n]真是感激…[p]现在已经比之前飞得更好了[n]就差一点点了"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message55",
     "id": "55",
     "text": "３回目",
-    "translation": "第３次"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message56",
     "id": "56",
     "text": "しかし[n]なかなかうまく飛ばんのだ[n]応援頼むぞ",
-    "translation": "可是[n]怎么都飞不太好啊[n]真是辛苦你的帮助了"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message57",
     "id": "57",
     "text": "もう少し…　もう少し…[n]引き続き応援を頼むぞ",
-    "translation": "就差一点…　就差一点…[n]拜托了，继续帮下忙吧"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message58",
     "id": "58",
     "text": "今日こそ飛ぶはずなのだ[n]なぜならノージが…",
-    "translation": "今天有诺奇在[n]一定能飞起来的…"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message59",
     "id": "59",
     "text": "ありがとうノージ[n]遅くなったが[n]これで息子との約束が果たせたよ",
-    "translation": "谢谢你，诺奇[n]虽然迟了很久[n]但这下终于兑现和儿子的约定了"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message60",
     "id": "60",
     "text": "ありがとう[p]途中で投げ出さずに済んだのも[n]君が応援してくれたからだぞ",
-    "translation": "谢谢你[p]我没有半途而废[n]也多亏了你的支持啊"
+    "translation": ""
   },
   {
     "file": "tera2_str.c",
     "label": "message61",
     "id": "61",
     "text": "なんですか、それは・・・[p]はぁ・・・",
-    "translation": "那是什么啊・・・[p]哈・・・"
+    "translation": ""
   },
   {
     "file": "test_str.c",
@@ -36187,7 +36187,7 @@
     "label": "message32",
     "id": "32",
     "text": "僕のおもちゃ大事にしてね",
-    "translation": "要好好珍惜我的玩具哦"
+    "translation": ""
   },
   {
     "file": "kai_turo_str.c",
@@ -37069,7 +37069,7 @@
     "label": "message34",
     "id": "34",
     "text": "僕のおもちゃ大事にしてね",
-    "translation": "要好好珍惜我的玩具哦"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
@@ -37699,7 +37699,7 @@
     "label": "message33",
     "id": "33",
     "text": "僕のおもちゃ大事にしてね",
-    "translation": "要好好珍惜我的玩具哦"
+    "translation": ""
   },
   {
     "file": "turo_str.c",
@@ -40380,21 +40380,21 @@
     "label": "item_name",
     "id": "26",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "itemdata.c",
     "label": "item_name",
     "id": "27",
     "text": "釣りざお",
-    "translation": "钓鱼竿"
+    "translation": ""
   },
   {
     "file": "itemdata.c",
     "label": "item_name",
     "id": "28",
     "text": "釣りのえさ",
-    "translation": "鱼饵"
+    "translation": ""
   },
   {
     "file": "itemdata.c",
@@ -40562,7 +40562,7 @@
     "label": "item_name",
     "id": "52",
     "text": "タオの好物",
-    "translation": "多奥喜欢的玩具"
+    "translation": ""
   },
   {
     "file": "itemdata.c",
