@@ -46,7 +46,7 @@
     "label": "message06",
     "id": "6",
     "text": "大臣の司法書を[n]見つけてあげました",
-    "translation": "找到了[n]大臣的司法书"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -11127,7 +11127,7 @@
     "label": "message02",
     "id": "2",
     "text": "こうして日々精進です[p]知識が[n]我が身とこの国を[n]救うわけですね",
-    "translation": "如此这般每日精进不休的知识[p]才是能拯救我[n]与这个国家的[n]关键所在"
+    "translation": "如此这般每日精进不休的知识[p]才是能拯救我与这个国家的[n]关键所在呢"
   },
   {
     "file": "dj_str.c",
@@ -12723,14 +12723,14 @@
     "label": "message03",
     "id": "3",
     "text": "もしや[y]？[n][y]なのかい？",
-    "translation": "莫非是[y]？[n]真是[y]吗？"
+    "translation": ""
   },
   {
     "file": "toum_end_str.c",
     "label": "message04",
     "id": "4",
     "text": "ああ！",
-    "translation": "啊啊！"
+    "translation": ""
   },
   {
     "file": "toum_end_str.c",
@@ -15607,14 +15607,14 @@
     "label": "message24",
     "id": "24",
     "text": "ノンビリキング１３世",
-    "translation": "悠哉国王１３世"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message25",
     "id": "25",
     "text": "…そして[n]ヘイガー博士…",
-    "translation": "…以及[n]黑格博士…"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
@@ -15635,7 +15635,7 @@
     "label": "message28",
     "id": "28",
     "text": "…宇宙",
-    "translation": "…宇宙"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
@@ -16111,7 +16111,7 @@
     "label": "message96",
     "id": "96",
     "text": "よっ兄さん！[n]この家、いらねーか？",
-    "translation": "哟，小哥！[n]这房子，你要不要啊？"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
@@ -16132,14 +16132,14 @@
     "label": "message99",
     "id": "99",
     "text": "これで終わりにしてもいい？",
-    "translation": "能把这个算做结束了吗？"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message100",
     "id": "100",
     "text": "いいよ",
-    "translation": "可以"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
@@ -16153,126 +16153,126 @@
     "label": "message102",
     "id": "102",
     "text": "じゃあね。",
-    "translation": "那再见啦。"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message103",
     "id": "103",
     "text": "がんばってね",
-    "translation": "加油"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message104",
     "id": "104",
     "text": "こんちわ[n]おひさま[n]気持ちいいね",
-    "translation": "你好[n]今天天气不错[n]暖洋洋的"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message105",
     "id": "105",
     "text": "あわわわわ…",
-    "translation": "哇啊啊啊…"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message106",
     "id": "106",
     "text": "ぽ…ぽく[n]道しるべのポッカ[n]趣味は縛られる事だよ[p]そして、君の道しるべに[n]なりたいんだ[n]……うう",
-    "translation": "我…我[n]我是指路牌波卡[n]爱好是被绑起来哦[p]而且，我…我想成为[n]你的专属路标[n]……呜呜"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message107",
     "id": "107",
     "text": "ささ…聞いて聞いて[n]…うう",
-    "translation": "那个…你听我说[n]…呜呜"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message108",
     "id": "108",
     "text": "ささ…タコだよタコ…[n]…うう",
-    "translation": "那个…章鱼哦，是章鱼…[n]…呜呜"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message109",
     "id": "109",
     "text": "北は何？",
-    "translation": "北边有什么？"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message110",
     "id": "110",
     "text": "南は何？",
-    "translation": "南边有什么？"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message111",
     "id": "111",
     "text": "東は何？",
-    "translation": "东边有什么？"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message112",
     "id": "112",
     "text": "北の洞窟を抜けると[n]キ…キノコの森…だよ[n]…う[p]勇者もそっちに……[n]行った…よ……",
-    "translation": "穿过北边的洞穴[n]就…就是蘑菇森林…哦[n]…呜[p]勇者大人也往…[n]那边去了…哦……"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message113",
     "id": "113",
     "text": "南に行くと[n]トロピカルフィールド[n]ね…熱帯地帯だよ[p]ヘイガー博士が…[n]住んでるよ…",
-    "translation": "往南走的话[n]就是热带原野[n]是…是热带地区…哦[p]黑格博士…[n]就住在那里…"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message114",
     "id": "114",
     "text": "風がぴゅ～っと…[n]……風の谷…[n]…うううううう",
-    "translation": "风儿呼～地吹过…[n]……是风之谷…[n]…呜呜呜呜呜呜"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message115",
     "id": "115",
     "text": "ああああああああ[p]　　　あ‥りが‥とう‥　　　",
-    "translation": "啊啊啊啊啊啊啊[p]　　　谢‥谢你‥　　　"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message116",
     "id": "116",
     "text": "郵便受け[p]手紙が一通入ってます",
-    "translation": "打开邮箱[p]里面有一封信"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message117",
     "id": "117",
     "text": "郵便受け[p]手紙は一通も入ってません",
-    "translation": "打开邮箱[p]里面一封信也没有"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message118",
     "id": "118",
     "text": "取り出す",
-    "translation": "拿出来"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message119",
     "id": "119",
     "text": "ほっとく",
-    "translation": "放着不管"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
@@ -16286,21 +16286,21 @@
     "label": "message121",
     "id": "121",
     "text": "[L]‥‥兄さん、[n][L]ラブは見つかったかい？[p][L]俺はよぉ[n][L]見つけたぜぇ[p][L]自分の道をよぉ[p][L]今、俺のいる場所は[n][L]キノコの森のその奥の[n][L]古い館の地下牢だ[p][L]今度遊びに来るといい[p][L]俺は毎朝、掘ってるぜぇ[n][L]掘りまくってるぜぇ[n][L]　　　　　　　　　　ニッカ",
-    "translation": "[L]‥小哥，[n][L]你找到爱了吗？[p][L]我呢[n][L]终于算是找到了[p][L]属于自己的路[p][L]现在，我就在[n][L]蘑菇森林深处[n][L]古老公馆的地牢里[p][L]下次有空来玩啊[p][L]我每天早上，都在这里挖洞[n][L]不停地挖，不停地挖[n][L]　　　　　　　　　　尼卡"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message122",
     "id": "122",
     "text": "‥‥‥‥‥‥‥‥‥‥[n]‥‥‥‥‥‥‥‥‥‥[n]‥‥‥‥‥‥‥‥‥‥",
-    "translation": "‥‥‥‥‥‥‥‥‥‥[n]‥‥‥‥‥‥‥‥‥‥[n]‥‥‥‥‥‥‥‥‥‥"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message123",
     "id": "123",
     "text": "ちょっと待ちなよ‥[n]兄さん‥[p]話し相手に[n]なっちゃくれねぇか？",
-    "translation": "稍等一下‥[n]小哥‥[p]能陪我聊几句吗？"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
@@ -16321,105 +16321,105 @@
     "label": "message126",
     "id": "126",
     "text": "そうかい‥[n]残念だな‥[p]あばよ‥",
-    "translation": "这样啊‥[n]那没办法‥[p]再见‥"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message127",
     "id": "127",
     "text": "こっちにきなよ",
-    "translation": "过来"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message128",
     "id": "128",
     "text": "俺の名前はニッカ‥[n]今年で６５才‥[n]仕事は大工の親方だ[p]‥いや、親方だった[n]と言うべきか[p]なんせ最近[n]仕事してねぇからな‥[p]‥ところで[n]兄さん‥[p]愛ってなんだろな？[p]恋愛　家族愛　人類愛[n]色々あるが、どれもこれも[n]はっきりしねぇよな[p]‥‥‥‥[p]‥もし、おまえの相棒が[n]変態だったらどうする？",
-    "translation": "我叫尼卡‥[n]今年６５岁‥[n]职业是木匠的工头[p]‥不对，应该说[p]曾经是工头才对[n]毕竟最近[n]都没怎么干活了‥[p]‥话说回来[n]小哥‥[p]爱到底是什么东西啊？[p]恋爱　亲情　博爱[n]种类那么多[n]可我一个都搞不懂啊[p]‥‥‥‥[p]‥就假如啊，你的搭档[n]是个变态的话，你该咱整？"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message129",
     "id": "129",
     "text": "逃げ出す",
-    "translation": "逃跑"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message130",
     "id": "130",
     "text": "自分も変態になる",
-    "translation": "自己也变成变态"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message131",
     "id": "131",
     "text": "そうだよな‥[n]やっぱそうだよな‥[p]相談にのってくれて[n]ありがとよ[p]俺はよぉ‥生きるぜ[n]衝動のままに[n]欲望のままに[p]‥俺はよぉ[n]今、むしょうに掘りてぇんだ[n]掘って掘って掘りまくりてぇんだ[p]そういうわけで[n]俺はこの家を捨てて[n]旅に出るぜ‥[p]んじゃな[n]あばよ‥",
-    "translation": "就是说啊‥[n]果然是这样啊‥[p]谢谢你[n]愿意听我这么唠叨[p]我‥决定要好好活下去了[n]跟着冲动走[n]跟着欲望走[p]‥我现在[n]超想挖洞的[n]就想挖，挖，挖个不停[p]所以[n]我要丢下这房子[n]出去旅行啦‥[p]那么[n]再见啦‥"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message132",
     "id": "132",
     "text": "相談にのってもらった礼だ[n]勝手にこの家[n]使っていいからよ",
-    "translation": "就当是谢谢你听我唠叨的谢礼[n]这房子[n]你随便用吧"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message133",
     "id": "133",
     "text": "じゃあな、ポッカ‥",
-    "translation": "再见啦，波卡‥"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message134",
     "id": "134",
     "text": "う‥う‥[n]さよ‥う‥なら‥",
-    "translation": "1"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message135",
     "id": "135",
     "text": "お前に石をあずけるで[n]チュピピ‥",
-    "translation": "这石头就交给你啦[n]啾哔哔‥"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message136",
     "id": "136",
     "text": "あの子に渡してあげるで[n]チュピピ",
-    "translation": "帮我交给那个孩子哦[n]啾哔哔"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message137",
     "id": "137",
     "text": "タコ",
-    "translation": "章鱼"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message138",
     "id": "138",
     "text": "うう‥",
-    "translation": "呜呜‥"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message139",
     "id": "139",
     "text": "～つれづれ新聞　号外～",
-    "translation": "～闲趣新闻　号外～"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message140",
     "id": "140",
     "text": "だずね人[n]勇者[y][p][L]竜の城へ向かっていると[n][L]思われていた勇者は消息不明。[p][L]勇者を探せ[n][L]勇者を探せ[n][L]勇者を探せ",
-    "translation": "寻人启事[n]勇者[y][p][L]本应前往龙之城的勇者，[n][L]如今下落不明。[p][L]请寻找勇者[n][L]请寻找勇者[n][L]请寻找勇者"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
@@ -16433,77 +16433,77 @@
     "label": "message142",
     "id": "142",
     "text": "あたしはメシベ[n]ひらきそうだけど[n]ひらかないの[p]ねえねえ[n]花粉をプンプンしてして",
-    "translation": "我是雌蕊哦[n]明明感觉快要绽放了[n]却怎么也开不了[p]呐呐[n]快帮我咻咻一下花粉嘛"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message143",
     "id": "143",
     "text": "あたしはメシベ[n]ひらきそうだけど[n]ひらかないの[p]ねえねえ[n]花粉をプンプンしてして",
-    "translation": "我是雌蕊哦[n]明明感觉快要绽放了[n]却怎么也开不了[p]呐呐[n]快帮我咻咻一下花粉嘛"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message144",
     "id": "144",
     "text": "あたしはツボミ[n]ひらきそうだけど[n]ひらかないの",
-    "translation": "我是花苞哦[n]明明感觉快要绽放了[n]却怎么也开不了"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message145",
     "id": "145",
     "text": "あなた‥[n]レインボウロックスから来て[n]ぷんぷんしてくれた子ね？[p]食べちゃっていい？",
-    "translation": "你‥[n]就是从热带原野来[n]帮我咻咻了花粉的孩子吧？[p]可以吃掉你吗？"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message146",
     "id": "146",
     "text": "あなた‥[n]トロピカルフィールドから来て[n]ぷんぷんしてくれた子ね？[p]食べちゃっていい？",
-    "translation": "你‥[n]就是从热带原野来[n]帮我咻咻了花粉的孩子吧？[p]可以吃掉你吗？"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message147",
     "id": "147",
     "text": "あなたキノコの森から来て[n]ぷんぷんしてくれた子ね？[p]食べちゃっていい？",
-    "translation": "你‥就是从蘑菇森林来[n]帮我咻咻了花粉的孩子吧？[p]可以吃掉你吗？"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message148",
     "id": "148",
     "text": "うふふ[n]どっちに行きたいの？",
-    "translation": "呵呵呵[n]你想去哪里呀？"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message149",
     "id": "149",
     "text": "レインボウロックス",
-    "translation": "彩虹岩"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message150",
     "id": "150",
     "text": "トロピカルフィールド",
-    "translation": "热带原野"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message151",
     "id": "151",
     "text": "キノコの森",
-    "translation": "蘑菇森林"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message152",
     "id": "152",
     "text": "今は食べないで",
-    "translation": "现在先别吃我"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
@@ -16524,21 +16524,21 @@
     "label": "message155",
     "id": "155",
     "text": "うふふ、よく来たわね[n]プンプンぼうや[p]また食べられたいのね？",
-    "translation": "呵呵呵，你来啦[n]小闻香师[p]又想被我吃掉了吗？"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message156",
     "id": "156",
     "text": "‥うふふ、おいしそう",
-    "translation": "‥呵呵呵，你看起来真好吃"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
     "label": "message157",
     "id": "157",
     "text": "‥うふふ、もってきたのね[n]‥プンプンしに来たのね‥[p]ありがとう[n]ぼうや[p]これで、あたしの根っ子が[n]彼の所まで開通したわ‥",
-    "translation": "‥呵呵呵，你终于带来啦[n]‥是来帮我咻咻花粉的吧‥[p]谢谢你[n]小弟弟[p]这样的话，我的根[n]就能延伸到他那里啦‥"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
@@ -27696,7 +27696,7 @@
     "label": "message03",
     "id": "3",
     "text": "お絵描きに[n]熱中してる",
-    "translation": "看样子[n]正在专心画画"
+    "translation": "正在热衷于[n]画画"
   },
   {
     "file": "ou_str.c",
@@ -27836,7 +27836,7 @@
     "label": "message01",
     "id": "1",
     "text": "[m]の集めたラブは…",
-    "translation": "通过这些事[n][m]收集到了爱…"
+    "translation": "[m]收集到的爱是…"
   },
   {
     "file": "que_str.c",
@@ -34689,14 +34689,14 @@
     "label": "message03",
     "id": "3",
     "text": "もしや[y]？[n][y]なのかい？",
-    "translation": "莫非是[y]？[n]真是[y]吗？"
+    "translation": ""
   },
   {
     "file": "toum_tok_str.c",
     "label": "message04",
     "id": "4",
     "text": "ああ！",
-    "translation": "啊啊！"
+    "translation": ""
   },
   {
     "file": "toum_tok_str.c",
@@ -34836,7 +34836,7 @@
     "label": "message00",
     "id": "0",
     "text": "よっ兄さん！[n]この家、いらねーか？",
-    "translation": "哟，小哥！[n]这房子，你要不要啊？"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
@@ -34857,175 +34857,175 @@
     "label": "message03",
     "id": "3",
     "text": "これで終わりにしてもいい？",
-    "translation": "能把这个算做结束了吗？"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message04",
     "id": "4",
     "text": "いいよ",
-    "translation": "可以"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message05",
     "id": "5",
     "text": "やだ",
-    "translation": "不行"
+    "translation": "不要"
   },
   {
     "file": "toum_str.c",
     "label": "message06",
     "id": "6",
     "text": "じゃあね。",
-    "translation": "那再见啦。"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message07",
     "id": "7",
     "text": "がんばってね",
-    "translation": "加油"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message08",
     "id": "8",
     "text": "こんちわ[n]おひさま[n]気持ちいいね",
-    "translation": "你好[n]今天天气不错[n]暖洋洋的"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message09",
     "id": "9",
     "text": "あわわわわ…",
-    "translation": "哇啊啊啊…"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message10",
     "id": "10",
     "text": "ぽ…ぽく[n]道しるべのポッカ[n]趣味は縛られる事だよ[p]そして、君の道しるべに[n]なりたいんだ[n]……うう",
-    "translation": "我…我[n]我是指路牌波卡[n]爱好是被绑起来哦[p]而且，我…我想成为[n]你的专属路标[n]……呜呜"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message11",
     "id": "11",
     "text": "ささ…聞いて聞いて[n]…うう",
-    "translation": "那个…你听我说[n]…呜呜"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message12",
     "id": "12",
     "text": "ささ…タコだよタコ…[n]…うう",
-    "translation": "那个…章鱼哦，是章鱼…[n]…呜呜"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message13",
     "id": "13",
     "text": "北は何？",
-    "translation": "北边有什么？"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message14",
     "id": "14",
     "text": "南は何？",
-    "translation": "南边有什么？"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message15",
     "id": "15",
     "text": "東は何？",
-    "translation": "东边有什么？"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message16",
     "id": "16",
     "text": "北の洞窟を抜けると[n]キ…キノコの森…だよ[n]…う[p]勇者もそっちに……[n]行った…よ……",
-    "translation": "穿过北边的洞穴[n]就…就是蘑菇森林…哦[n]…呜[p]勇者大人也往…[n]那边去了…哦……"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message17",
     "id": "17",
     "text": "南に行くと[n]トロピカルフィールド[n]ね…熱帯地帯だよ[p]ヘイガー博士が…[n]住んでるよ…",
-    "translation": "往南走的话[n]就是热带原野[n]是…是热带地区…哦[p]黑格博士…[n]就住在那里…"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message18",
     "id": "18",
     "text": "風がぴゅ～っと…[n]……風の谷…[n]…うううううう",
-    "translation": "风儿呼～地吹过…[n]……是风之谷…[n]…呜呜呜呜呜呜"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message19",
     "id": "19",
     "text": "ああああああああ[p]　　　あ‥りが‥とう‥　　　",
-    "translation": "啊啊啊啊啊啊啊[p]　　　谢‥谢你‥　　　"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message20",
     "id": "20",
     "text": "郵便受け[p]手紙が一通入ってます",
-    "translation": "打开邮箱[p]里面有一封信"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message21",
     "id": "21",
     "text": "郵便受け[p]手紙は一通も入ってません",
-    "translation": "打开邮箱[p]里面一封信也没有"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message22",
     "id": "22",
     "text": "取り出す",
-    "translation": "拿出来"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message23",
     "id": "23",
     "text": "ほっとく",
-    "translation": "放着不管"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message24",
     "id": "24",
     "text": "[L]親愛なるニッカ様[p][L]ついに見タのです神を[n][L]神はやっぱりいたのでス[p][L]午後の礼拝へぜヒどうぞ[n][L]　　　　　　　　　　　　アダー",
-    "translation": "[L]敬爱的尼卡[p][L]我终于见到神了[n][L]原来神是真实存在的[p][L]午后的礼拜务必赏光[n][L]　　　　　　　　　　　　阿达"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message25",
     "id": "25",
     "text": "[L]‥‥兄さん、[n][L]ラブは見つかったかい？[p][L]俺はよぉ[n][L]見つけたぜぇ[p][L]自分の道をよぉ[p][L]今、俺のいる場所は[n][L]キノコの森のその奥の[n][L]古い館の地下牢だ[p][L]今度遊びに来るといい[p][L]俺は毎朝、掘ってるぜぇ[n][L]掘りまくってるぜぇ[n][L]　　　　　　　　　　ニッカ",
-    "translation": "[L]‥小哥，[n][L]你找到爱了吗？[p][L]我呢[n][L]终于算是找到了[p][L]属于自己的路[p][L]现在，我就在[n][L]蘑菇森林深处[n][L]古老公馆的地牢里[p][L]下次有空来玩啊[p][L]我每天早上，都在这里挖洞[n][L]不停地挖，不停地挖[n][L]　　　　　　　　　　尼卡"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message26",
     "id": "26",
     "text": "‥‥‥‥‥‥‥‥‥‥[n]‥‥‥‥‥‥‥‥‥‥[n]‥‥‥‥‥‥‥‥‥‥",
-    "translation": "‥‥‥‥‥‥‥‥‥‥[n]‥‥‥‥‥‥‥‥‥‥[n]‥‥‥‥‥‥‥‥‥‥"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message27",
     "id": "27",
     "text": "ちょっと待ちなよ‥[n]兄さん‥[p]話し相手に[n]なっちゃくれねぇか？",
-    "translation": "稍等一下‥[n]小哥‥[p]能陪我聊几句吗？"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
@@ -35046,105 +35046,105 @@
     "label": "message30",
     "id": "30",
     "text": "そうかい‥[n]残念だな‥[p]あばよ‥",
-    "translation": "这样啊‥[n]那没办法‥[p]再见‥"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message31",
     "id": "31",
     "text": "こっちにきなよ",
-    "translation": "过来"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message32",
     "id": "32",
     "text": "俺の名前はニッカ‥[n]今年で６５才‥[n]仕事は大工の親方だ[p]‥いや、親方だった[n]と言うべきか[p]なんせ最近[n]仕事してねぇからな‥[p]‥ところで[n]兄さん‥[p]愛ってなんだろな？[p]恋愛　家族愛　人類愛[n]色々あるが、どれもこれも[n]はっきりしねぇよな[p]‥‥‥‥[p]‥もし、おまえの相棒が[n]変態だったらどうする？",
-    "translation": "我叫尼卡‥[n]今年６５岁‥[n]职业是木匠的工头[p]‥不对，应该说[p]曾经是工头才对[n]毕竟最近[n]都没怎么干活了‥[p]‥话说回来[n]小哥‥[p]爱到底是什么东西啊？[p]恋爱　亲情　博爱[n]种类那么多[n]可我一个都搞不懂啊[p]‥‥‥‥[p]‥就假如啊，你的搭档[n]是个变态的话，你该咱整？"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message33",
     "id": "33",
     "text": "逃げ出す",
-    "translation": "逃跑"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message34",
     "id": "34",
     "text": "自分も変態になる",
-    "translation": "自己也变成变态"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message35",
     "id": "35",
     "text": "そうだよな‥[n]やっぱそうだよな‥[p]相談にのってくれて[n]ありがとよ[p]俺はよぉ‥生きるぜ[n]衝動のままに[n]欲望のままに[p]‥俺はよぉ[n]今、むしょうに掘りてぇんだ[n]掘って掘って掘りまくりてぇんだ[p]そういうわけで[n]俺はこの家を捨てて[n]旅に出るぜ‥[p]んじゃな[n]あばよ‥",
-    "translation": "就是说啊‥[n]果然是这样啊‥[p]谢谢你[n]愿意听我这么唠叨[p]我‥决定要好好活下去了[n]跟着冲动走[n]跟着欲望走[p]‥我现在[n]超想挖洞的[n]就想挖，挖，挖个不停[p]所以[n]我要丢下这房子[n]出去旅行啦‥[p]那么[n]再见啦‥"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message36",
     "id": "36",
     "text": "相談にのってもらった礼だ[n]勝手にこの家[n]使っていいからよ",
-    "translation": "就当是谢谢你听我唠叨的谢礼[n]这房子[n]你随便用吧"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message37",
     "id": "37",
     "text": "じゃあな、ポッカ‥",
-    "translation": "再见啦，波卡‥"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message38",
     "id": "38",
     "text": "う‥う‥[n]さよ‥う‥なら‥",
-    "translation": "呜‥呜‥[n]再‥见‥"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message39",
     "id": "39",
     "text": "お前に石をあずけるで[n]チュピピ‥",
-    "translation": "这石头就交给你啦[n]啾哔哔‥"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message40",
     "id": "40",
     "text": "あの子に渡してあげるで[n]チュピピ",
-    "translation": "帮我交给那个孩子哦[n]啾哔哔"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message41",
     "id": "41",
     "text": "タコ",
-    "translation": "章鱼"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message42",
     "id": "42",
     "text": "うう‥",
-    "translation": "呜呜‥"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message43",
     "id": "43",
     "text": "～つれづれ新聞　号外～",
-    "translation": "～闲趣新闻　号外～"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message44",
     "id": "44",
     "text": "たずね人[n]勇者[y][p][L]竜の城へ向かっていると[n][L]思われていた勇者は消息不明。[p][L]勇者を探せ[n][L]勇者を探せ[n][L]勇者を探せ",
-    "translation": "寻人启事[n]勇者[y][p][L]本应前往龙之城的勇者，[n][L]如今下落不明。[p][L]请寻找勇者[n][L]请寻找勇者[n][L]请寻找勇者"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
@@ -35158,77 +35158,77 @@
     "label": "message46",
     "id": "46",
     "text": "あたしはメシベ[n]ひらきそうだけど[n]ひらかないの[p]ねえねえ[n]花粉をプンプンしてして",
-    "translation": "我是雌蕊哦[n]明明感觉快要绽放了[n]却怎么也开不了[p]呐呐[n]快帮我咻咻一下花粉嘛"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message47",
     "id": "47",
     "text": "あたしはメシベ[n]ひらきそうだけど[n]ひらかないの[p]ねえねえ[n]花粉をプンプンしてして",
-    "translation": "我是雌蕊哦[n]明明感觉快要绽放了[n]却怎么也开不了[p]呐呐[n]快帮我咻咻一下花粉嘛"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message48",
     "id": "48",
     "text": "あたしはツボミ[n]ひらきそうだけど[n]ひらかないの",
-    "translation": "我是花苞哦[n]明明感觉快要绽放了[n]却怎么也开不了"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message49",
     "id": "49",
     "text": "あなた‥[n]レインボウ・ロックスから来て[n]ぷんぷんしてくれた子ね？[p]食べちゃっていい？",
-    "translation": "你‥[n]就是从彩虹岩来[n]帮我咻咻了花粉的孩子吧？[p]可以吃掉你吗？"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message50",
     "id": "50",
     "text": "あなた‥[n]トロピカルフィールドから来て[n]ぷんぷんしてくれた子ね？[p]食べちゃっていい？",
-    "translation": "你‥[n]就是从热带原野来[n]帮我咻咻了花粉的孩子吧？[p]可以吃掉你吗？"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message51",
     "id": "51",
     "text": "あなたキノコの森から来て[n]ぷんぷんしてくれた子ね？[p]食べちゃっていい？",
-    "translation": "你‥就是从蘑菇森林来[n]帮我咻咻了花粉的孩子吧？[p]可以吃掉你吗？"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message52",
     "id": "52",
     "text": "うふふ[n]どっちに行きたいの？",
-    "translation": "呵呵呵[n]你想去哪里呀？"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message53",
     "id": "53",
     "text": "レインボウ・ロックス",
-    "translation": "彩虹岩"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message54",
     "id": "54",
     "text": "トロピカルフィールド",
-    "translation": "热带原野"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message55",
     "id": "55",
     "text": "キノコの森",
-    "translation": "蘑菇森林"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message56",
     "id": "56",
     "text": "今は食べないで",
-    "translation": "现在先别吃我"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
@@ -35249,21 +35249,21 @@
     "label": "message59",
     "id": "59",
     "text": "うふふ、よく来たわね[n]プンプンぼうや[p]また食べられたいのね？",
-    "translation": "呵呵呵，你来啦[n]小闻香师[p]又想被我吃掉了吗？"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message60",
     "id": "60",
     "text": "‥うふふ、おいしそう",
-    "translation": "‥呵呵呵，你看起来真好吃"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
     "label": "message61",
     "id": "61",
     "text": "‥うふふ、もってきたのね[n]‥プンプンしに来たのね‥[p]ありがとう[n]ぼうや[p]これで、あたしの根っ子が[n]彼の所まで開通したわ‥",
-    "translation": "‥呵呵呵，你终于带来啦[n]‥是来帮我咻咻花粉的吧‥[p]谢谢你[n]小弟弟[p]这样的话，我的根[n]就能延伸到他那里啦‥"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
@@ -36236,7 +36236,7 @@
     "label": "message39",
     "id": "39",
     "text": "肖像画[n]ノンビリキング１２世",
-    "translation": "肖像画[n]悠哉国王１２世"
+    "translation": "肖像画[n]悠哉国王１３世"
   },
   {
     "file": "kai_turo_str.c",
@@ -40639,7 +40639,7 @@
     "label": "item_name",
     "id": "63",
     "text": "王様の手紙",
-    "translation": "国王陛下的信"
+    "translation": ""
   },
   {
     "file": "itemdata.c",
