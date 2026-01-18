@@ -24063,147 +24063,147 @@
     "label": "message01",
     "id": "1",
     "text": "[n]別に名乗るつもりもないし‥",
-    "translation": "[n]我无意报上名号‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message02",
     "id": "2",
     "text": "[n]お前の名前を聞くつもりもない‥",
-    "translation": "[n]也无意打听你的名字‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message03",
     "id": "3",
     "text": "[n]俺はただ鳥を見ている‥",
-    "translation": "[n]我不过是在看鸟‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message04",
     "id": "4",
     "text": "[n]それだけでいいのさ‥",
-    "translation": "[n]这样便足够了‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message05",
     "id": "5",
     "text": "[n]次に来る鳥の色を当てる‥",
-    "translation": "[n]猜猜下一只飞来的鸟是什么颜色‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message06",
     "id": "6",
     "text": "[n]そんな馬鹿げた事だって‥",
-    "translation": "[n]即便只是这般荒唐事‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message07",
     "id": "7",
     "text": "[n]ゲームになっちまうのさ‥",
-    "translation": "[n]也是不错的赌局了‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message08",
     "id": "8",
     "text": "[n]オッズは看板を見なよ‥",
-    "translation": "[n]赔率自己看牌子上的吧‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message09",
     "id": "9",
     "text": "[n]賭けるかい‥？",
-    "translation": "[n]要和我来赌一场吗‥？"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message10",
     "id": "10",
     "text": "[n]賭ける‥",
-    "translation": "[n]赌‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message11",
     "id": "11",
     "text": "[n]やめとく‥",
-    "translation": "[n]还是算了‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message12",
     "id": "12",
     "text": "[n]いくらだ‥？",
-    "translation": "[n]赌多少‥？"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message13",
     "id": "13",
     "text": "[n]　５０ネカ‥",
-    "translation": "[n]　５０才贝‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message14",
     "id": "14",
     "text": "[n]１００ネカ‥",
-    "translation": "[n]１００才贝‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message15",
     "id": "15",
     "text": "[n]３００ネカ‥",
-    "translation": "[n]３００才贝‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message16",
     "id": "16",
     "text": "[n]金がないならやめときな‥",
-    "translation": "[n]没钱的话就算了吧‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message17",
     "id": "17",
     "text": "[n]どいつに賭ける‥？",
-    "translation": "[n]赌哪种颜色‥？"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message18",
     "id": "18",
     "text": "[n]座りなよ‥",
-    "translation": "[n]坐下吧‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message19",
     "id": "19",
     "text": "[n]残念だったな‥",
-    "translation": "[n]可惜啊‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message20",
     "id": "20",
     "text": "[n]お前の勝ちだ‥",
-    "translation": "[n]你赢了‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message21",
     "id": "21",
     "text": "[n][v]ネカ　うけとんな‥",
-    "translation": "[n][v]才贝　拿去吧‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
@@ -24217,427 +24217,427 @@
     "label": "message23",
     "id": "23",
     "text": "[n]もうじき日が暮れる‥",
-    "translation": "[n]不久便是黄昏了‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message24",
     "id": "24",
     "text": "[n]ＺＺＺ‥",
-    "translation": "[n]ＺＺＺ‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message25",
     "id": "25",
     "text": "[n]初めて見た鳥だが‥",
-    "translation": "[n]第一次见的鸟‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message26",
     "id": "26",
     "text": "[n]水色の鳥には違いない‥",
-    "translation": "[n]是水蓝色的‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message27",
     "id": "27",
     "text": "[n][v]ネカ　入ってる‥",
-    "translation": "[n]里面装着[v]才贝‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message28",
     "id": "28",
     "text": "[n]ネカがどっさり入ってる",
-    "translation": "[n]装着一大堆才贝"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message29",
     "id": "29",
     "text": "[n]ネカがたくさん入ってる",
-    "translation": "[n]装着很多才贝"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message30",
     "id": "30",
     "text": "[n]ネカがけっこう入ってる",
-    "translation": "[n]装着不少才贝"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message31",
     "id": "31",
     "text": "[n]ネカがそこそこ入ってる",
-    "translation": "[n]装着一些才贝"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message32",
     "id": "32",
     "text": "[n]ネカが入ってる",
-    "translation": "[n]装着才贝"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message33",
     "id": "33",
     "text": "[n]ネカが多少入ってる",
-    "translation": "[n]装着少许才贝"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message34",
     "id": "34",
     "text": "[n]ネカが少し入ってる",
-    "translation": "[n]装着一点点才贝"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message35",
     "id": "35",
     "text": "[n]ネカがわずかに入ってる",
-    "translation": "[n]装着极少的才贝"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message36",
     "id": "36",
     "text": "[n]ネカがほとんどない",
-    "translation": "[n]几乎没有才贝"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message37",
     "id": "37",
     "text": "[n]少年よ‥",
-    "translation": "[n]少年啊‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message38",
     "id": "38",
     "text": "[n]すべての色の鳥を当てるのは‥",
-    "translation": "[n]能猜中所有颜色的鸟‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message39",
     "id": "39",
     "text": "[n]なかなかできる事じゃないぜ‥",
-    "translation": "[n]可不是件容易事啊‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message40",
     "id": "40",
     "text": "[n]君はなかなか‥",
-    "translation": "[n]你这家伙还真是‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message41",
     "id": "41",
     "text": "[n]鳥を見る目があるな‥",
-    "translation": "[n]有双看鸟的眼睛啊‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message42",
     "id": "42",
     "text": "[n]愛をやるよ‥",
-    "translation": "[n]送你个爱吧‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message43",
     "id": "43",
     "text": "[n]ヨシダによろしくな‥",
-    "translation": "[n]替我向吉田问好‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message44",
     "id": "44",
     "text": "[n]水色‥",
-    "translation": "[n]水蓝色‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message45",
     "id": "45",
     "text": "[n]理性と論理を運ぶ鳥‥",
-    "translation": "[n]承载着理性与逻辑之鸟‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message46",
     "id": "46",
     "text": "[n]黄色‥",
-    "translation": "[n]黄色‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message47",
     "id": "47",
     "text": "[n]芸術と開放を運ぶ鳥‥",
-    "translation": "[n]承载着艺术与自由的鸟‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message48",
     "id": "48",
     "text": "[n]ダイアの髪も黄色だ‥",
-    "translation": "[n]黛娅的头发也是黄色的‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message49",
     "id": "49",
     "text": "[n]個性的なあの娘は将来‥",
-    "translation": "[n]那个有个性的小姑娘‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message50",
     "id": "50",
     "text": "[n]アーティストになるだろう‥",
-    "translation": "[n]将来一定会成为艺术家吧‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message51",
     "id": "51",
     "text": "[n]そう、父親のように‥",
-    "translation": "[n]是啊，就像她父亲一样‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message52",
     "id": "52",
     "text": "[n]赤‥",
-    "translation": "[n]红色‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message53",
     "id": "53",
     "text": "[n]愛情と衝動を運ぶ鳥‥",
-    "translation": "[n]承载着爱意与冲动的鸟‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message54",
     "id": "54",
     "text": "[n]王様の服が赤いのは何故か‥",
-    "translation": "[n]国王的衣服是红色的[n]知道为什么吗‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message55",
     "id": "55",
     "text": "[n]のんびりしてるように見えて‥",
-    "translation": "[n]虽然他表面上天天悠哉悠哉‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message56",
     "id": "56",
     "text": "[n]実はなかなか情熱家‥",
-    "translation": "[n]其实是个相当有热情的人‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message57",
     "id": "57",
     "text": "[n]そして愛情にあふれてる‥",
-    "translation": "[n]而且满怀着爱意‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message58",
     "id": "58",
     "text": "[n]黒‥",
-    "translation": "[n]黑色‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message59",
     "id": "59",
     "text": "[n]神秘と無を運ぶ鳥‥",
-    "translation": "[n]承载着神秘与虚无之鸟‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message60",
     "id": "60",
     "text": "[n]神秘的な女性‥",
-    "translation": "[n]神秘的女人‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message61",
     "id": "61",
     "text": "[n]しかし心は虚無‥",
-    "translation": "[n]内心却一片虚无‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message62",
     "id": "62",
     "text": "[n]冷たい瞳は何を見るのか‥",
-    "translation": "[n]那双冰冷的眼眸在注视着什么呢‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message63",
     "id": "63",
     "text": "[n]光と音の洪水の中で‥",
-    "translation": "[n]在光与音的洪流之中‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message64",
     "id": "64",
     "text": "[n]少年よ‥",
-    "translation": "[n]少年啊‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message65",
     "id": "65",
     "text": "[n]俺は君に感謝するぜ‥",
-    "translation": "[n]我得谢谢你‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message66",
     "id": "66",
     "text": "[n]ゲームによくつきあってくれた‥",
-    "translation": "[n]陪我玩了这么久的游戏‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message67",
     "id": "67",
     "text": "[n]おかげで俺は　無一文さ‥",
-    "translation": "[n]托你的福，我现在一贫如洗了‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message68",
     "id": "68",
     "text": "[n]これで本物の世捨て人になれる‥",
-    "translation": "[n]这样才算得上是真正的浪人了‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message69",
     "id": "69",
     "text": "[n]世の中の「しがらみ」の中で‥",
-    "translation": "[n]在这世间的「牵绊」之中‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message70",
     "id": "70",
     "text": "[n]最もやっかいなもののひとつ‥",
-    "translation": "[n]钱是最麻烦的东西之一‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message71",
     "id": "71",
     "text": "[n]ネカから解放されたんだ‥",
-    "translation": "[n]现在我[n]终于从才贝的束缚中解放了‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message72",
     "id": "72",
     "text": "[n]もはや俺にとってネカは‥",
-    "translation": "[n]如今对我来说，才贝‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message73",
     "id": "73",
     "text": "[n]アクビやクシャミと同じ‥",
-    "translation": "[n]不过跟打哈欠、打喷嚏没两样‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message74",
     "id": "74",
     "text": "[n]一文無しともいえるし‥",
-    "translation": "[n]现在的我可以说是身无分文‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message75",
     "id": "75",
     "text": "[n]無限にあるともいえる‥",
-    "translation": "[n]也可以说是拥有无限‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message76",
     "id": "76",
     "text": "[n]だから‥",
-    "translation": "[n]所以‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message77",
     "id": "77",
     "text": "[n]まだするべきことのある君に‥",
-    "translation": "[n]对你这种还有未竟之事的人来说‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message78",
     "id": "78",
     "text": "[n]一日一回　こづかいをあげよう‥",
-    "translation": "[n]我每天　给你一次零花钱吧‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message79",
     "id": "79",
     "text": "[n]無駄遣いはするなよ‥",
-    "translation": "[n]别乱花啊‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message80",
     "id": "80",
     "text": "[n]今日のこづかいだ‥",
-    "translation": "[n]这是今天的零花钱‥"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message81",
     "id": "81",
     "text": "[n][v]ネカもらった",
-    "translation": "[n]拿到了[v]才贝"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message82",
     "id": "82",
     "text": "[n]～つれづれ新聞　号外！～",
-    "translation": "[n]～闲趣新闻　号外！～"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
     "label": "message83",
     "id": "83",
     "text": "たずね人[n]勇者[y][p][L]竜の城へ向かっていると[n][L]思われていた勇者は消息不明。[p][L]勇者を探せ[n][L]勇者を探せ[n][L]勇者を探せ",
-    "translation": "寻人启事[n]勇者[y][p][L]本应前往龙之城的勇者，[n][L]如今下落不明。[p][L]请寻找勇者[n][L]请寻找勇者[n][L]请寻找勇者"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
@@ -24651,7 +24651,7 @@
     "label": "message85",
     "id": "85",
     "text": "[n]（メモがある‥）[p][L]アタシと初めて知り合った場所‥[n][L]覚えているかしら？[n][L]アナタったら虫めがねを使って‥[p][L]木の陰にかくしておくわ。[n][L]た・か・ら・も・の。[n][L]　　　　ビーハヴ（愛をこめて）",
-    "translation": "[n]（有张纸条‥）[p][L]我和你第一次相遇的地方‥[n][L]还记得吗？[n][L]那时的你，拿着放大镜‥[p][L]我把东西藏在了树荫之下。[n][L]那・便・是・宝・物。[n][L]　　　　比哈夫（怀着所有的爱）"
+    "translation": ""
   },
   {
     "file": "kin1_str.c",
@@ -40863,6 +40863,6 @@
     "label": "template",
     "id": "0",
     "text": "ななしのごんべ",
-    "translation": "无名"
+    "translation": ""
   }
 ]
