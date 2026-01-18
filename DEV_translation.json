@@ -29803,42 +29803,42 @@
     "label": "message03",
     "id": "3",
     "text": "私はここに座っていると[n]充電されるんです",
-    "translation": "我只要坐在这里[n]就能充电"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message04",
     "id": "4",
     "text": "夜は寂しいですね[p]でも充電中だから[n]ここを離れられないんです",
-    "translation": "夜晚真寂寞啊[p]但因为正在充电[n]所以不能离开这里"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message05",
     "id": "5",
     "text": "[z2][z4][z6]の日の夜には[n]ちょっときついですけど[n]クラブへ出かけるんですよ",
-    "translation": "[z2][z4][z6]之日的夜晚[n]虽然有点勉强[n]但我会去俱乐部玩玩"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message06",
     "id": "6",
     "text": "充電、充電・・・[n]また充電です",
-    "translation": "充电、充电・・・[n]又是充电"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message07",
     "id": "7",
     "text": "どうしてこんな身体なのか？",
-    "translation": "为什么我会是这样的身体呢？"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message08",
     "id": "8",
     "text": "ちょっと博士をうらんでいます",
-    "translation": "有点怨恨发明我的博士呢"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
@@ -29922,56 +29922,56 @@
     "label": "message20",
     "id": "20",
     "text": "ざりがにが食いてぇ",
-    "translation": "好想吃寄居蟹啊"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message21",
     "id": "21",
     "text": "仲間が一人多いぞ",
-    "translation": "同伴多了一人哦"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message22",
     "id": "22",
     "text": "仲間が一人多いぞ",
-    "translation": "同伴多了一人哦"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message23",
     "id": "23",
     "text": "仲間が一人多いぞ",
-    "translation": "同伴多了一人哦"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message24",
     "id": "24",
     "text": "ざりがにが食いてぇ",
-    "translation": "好想吃寄居蟹啊"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message25",
     "id": "25",
     "text": "ざりがになんだよ！[n]ざ・り・が・に",
-    "translation": "是寄居蟹啊！[n]寄・居・蟹"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message26",
     "id": "26",
     "text": "ザリガ・・・・・",
-    "translation": "寄居・・・・・"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message27",
     "id": "27",
     "text": "し、しまった！[n]変身の術がとけてしまうー",
-    "translation": "糟、糟了！[n]变身术要失效了ーー"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
@@ -30020,21 +30020,21 @@
     "label": "message34",
     "id": "34",
     "text": "町長に見せる書類を[n]持って来たんです",
-    "translation": "我带来了[n]要给镇长看的文件"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message35",
     "id": "35",
     "text": "ここですか？[n]休み以外は毎日ですよ",
-    "translation": "这里？[n]除了假日，这里每天都开着的"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message36",
     "id": "36",
     "text": "町長が書類を読むのは[n]夜みたいですよ[p]それまでは[n]机の上に置きっぱなしです",
-    "translation": "镇长好像只在晚上[n]才会看文件[p]在那之前[n]就一直放在桌子上吧"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
@@ -30167,49 +30167,49 @@
     "label": "message55",
     "id": "55",
     "text": "侮辱届け[n]被害者リーマン[n]加害者レディテクノ",
-    "translation": "侮辱控诉书[n]受害者　班人[n]加害者　科技女士"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message56",
     "id": "56",
     "text": "不法占拠通知　３６９",
-    "translation": "非法占用通知　３６９"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message57",
     "id": "57",
     "text": "痴漢届け[n]被害者レディテクノ[n]加害者リーマン",
-    "translation": "性骚扰控诉书[n]受害者　科技女士[n]加害者　班人"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message58",
     "id": "58",
     "text": "セクハラ届け[n]被害者レディテクノ[n]加害者リーマン",
-    "translation": "职场骚扰控诉书[n]受害者　科技女士[n]加害者　班人"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message59",
     "id": "59",
     "text": "不法占拠通知　８９５",
-    "translation": "非法占用通知　８９５"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message60",
     "id": "60",
     "text": "人事異動　移動者リーマン[n]旧部署　リーマングループＢ[n]新部署　リーマングループＣ",
-    "translation": "人事调动　调动者　班人[n]原部门　班人集团Ｂ[n]新部门　班人集团Ｃ"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message61",
     "id": "61",
     "text": "[n][n]入力された番号はこの部屋です。",
-    "translation": "[n][n]输入编号对应的是此房间。"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
@@ -30230,7 +30230,7 @@
     "label": "message02",
     "id": "2",
     "text": "清き一票をお願いします",
-    "translation": "恳请你向我投入神圣的一票"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
@@ -30251,7 +30251,7 @@
     "label": "message05",
     "id": "5",
     "text": "うんざりだわ[n]あの機械サラリーマン",
-    "translation": "真讨厌那些[n]机械班人"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
@@ -30475,21 +30475,21 @@
     "label": "message37",
     "id": "37",
     "text": "借金の取りたてではありません",
-    "translation": "我不是来催债的"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message38",
     "id": "38",
     "text": "彼とはライブイベントの交渉です",
-    "translation": "我是来和他协商Ｌｉｖｅ事宜的"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message39",
     "id": "39",
     "text": "売人？・・　違いますよ。",
-    "translation": "商贩？・・　不是哦。"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
@@ -30587,7 +30587,7 @@
     "label": "message53",
     "id": "53",
     "text": "ライブ予定[n]サクリファイス・アニマルズ[n]注意：メンバー揃いしだい",
-    "translation": "Ｌｉｖｅ预告[n]牺牲动物乐队[n]注意：成员集齐后才会开演"
+    "translation": ""
   },
   {
     "file": "club_str.c",
@@ -30601,28 +30601,28 @@
     "label": "message01",
     "id": "1",
     "text": "私はこのテクノポリスを管理しているものです",
-    "translation": "我是管理这座铁克诺都市的人"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message02",
     "id": "2",
     "text": "私は旧型のロボットなんですよ[n]その事に不満はありませんが・・・",
-    "translation": "我是旧型号的机器人[n]虽然我对此没有不满・・・"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message03",
     "id": "3",
     "text": "口の場所がちょっと・・",
-    "translation": "不过嘴巴的位置有点・・"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message04",
     "id": "4",
     "text": "どうなっていくんですかね？[n]このテクノポリスは",
-    "translation": "这座铁克诺都市[n]今后会变成什么样呢？"
+    "translation": ""
   },
   {
     "file": "club_str.c",
@@ -30657,42 +30657,42 @@
     "label": "message09",
     "id": "9",
     "text": "ダンスは楽しいわ",
-    "translation": "跳舞真开心呀"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message10",
     "id": "10",
     "text": "あなたも踊らない？",
-    "translation": "你不一起跳吗？"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message11",
     "id": "11",
     "text": "これから私の仲間が[n]このテクノポリスに[n]増えるらしいわ",
-    "translation": "听说今后我的同伴[n]会在这座铁克诺都市里[n]越来越多"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message12",
     "id": "12",
     "text": "夜になるまで休憩よ[n]今日と明日[n]仕事は休みだからね",
-    "translation": "休息到晚上吧[n]今天和明天[n]都不用工作哦"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message13",
     "id": "13",
     "text": "なんなの？",
-    "translation": "怎么了？"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message14",
     "id": "14",
     "text": "私がロボットだとでもいうの？",
-    "translation": "你是想说我是机器人吗？"
+    "translation": ""
   },
   {
     "file": "club_str.c",
@@ -30713,28 +30713,28 @@
     "label": "message17",
     "id": "17",
     "text": "そう",
-    "translation": "是啊"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message18",
     "id": "18",
     "text": "むきになって踊るのはだめね[p]人間でもロボットでも・・・",
-    "translation": "带着情绪跳舞可不好哦[p]不管是人类还是机器人・・・"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message19",
     "id": "19",
     "text": "ロボットにこんな踊りができる？",
-    "translation": "机器人也能跳出这样的舞吗？"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message20",
     "id": "20",
     "text": "やば　こわれちゃったよ",
-    "translation": "糟了　坏掉了呀"
+    "translation": ""
   },
   {
     "file": "club_str.c",
@@ -30762,56 +30762,56 @@
     "label": "message24",
     "id": "24",
     "text": "テクノポリスは広いから[n]どこかで迷子になっているのか[n]まだ全員揃ってません",
-    "translation": "铁克诺都市这么大[n]说不定是有谁迷路了吧[n]至今全员都没到齐呢"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message25",
     "id": "25",
     "text": "準備ＯＫですよ、[n]サクリファイス・アニマルズ",
-    "translation": "准备就绪啦，[n]牺牲动物乐队"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message26",
     "id": "26",
     "text": "ライブやりますから、[n]是非見に来てください",
-    "translation": "我们要开Ｌｉｖｅ了，[n]一定要来观看哦"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message27",
     "id": "27",
     "text": "私は、[n]ここでライブをやってもらう事が[n]とてもうれしいんです",
-    "translation": "能在这里[n]举办Ｌｉｖｅ[n]我真的非常开心"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message28",
     "id": "28",
     "text": "只今より本日のスペシャルライブが始まります",
-    "translation": "现在开始今天的特别Ｌｉｖｅ"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message29",
     "id": "29",
     "text": "只今より本日のスペシャルライブが始まります",
-    "translation": "现在开始今天的特别Ｌｉｖｅ"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message30",
     "id": "30",
     "text": "スペシャルライブ、どちらが良かったですか？",
-    "translation": "特别Ｌｉｖｅ，你觉得哪场更好？"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message31",
     "id": "31",
     "text": "クリス",
-    "translation": "克莉丝"
+    "translation": ""
   },
   {
     "file": "club_str.c",
@@ -30825,77 +30825,77 @@
     "label": "message33",
     "id": "33",
     "text": "好みですか・・・・？[p]まっ、いいでしょう[n]今後ともよろしくお願いしますよ",
-    "translation": "是个人喜好吗・・・・？[p]算了[n]今后也请多多关照了"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message34",
     "id": "34",
     "text": "そっち系ですか？[p]実はわたしもなんですよ[n]でももう二度と[n]見られないんですよ",
-    "translation": "你喜欢那种风格吗？[p]其实我也挺喜欢的[n]但可惜再也看不到了"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message35",
     "id": "35",
     "text": "しばらくライブはないんですよ[n]いい出演者が[n]なかなかみつからなくてね",
-    "translation": "之后一段时间不会有Ｌｉｖｅ了[n]很难找到合适的出演者呢"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message36",
     "id": "36",
     "text": "でも、フレッドさんという人が[n]やりたいらしいんです",
-    "translation": "不过，有个叫弗雷德的人[n]好像想尝试一下"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message37",
     "id": "37",
     "text": "しろうとだけど[n]ステージは熱いらしいですよ",
-    "translation": "虽然是新手[n]但听说舞台表现很热情"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message38",
     "id": "38",
     "text": "この曲はＡーＢＯＷの[n]ＭＥＸＩＣＡＮ　ＢＥＡＴです",
-    "translation": "下一首，是ＡーＢＯＷ的[n]ＭＥＸＩＣＡＮ　ＢＥＡＴ"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message39",
     "id": "39",
     "text": "この曲はＦＩＮＡＬＯＦＦＳＥＴの[n]ＴＩＬＴです",
-    "translation": "下一首，是ＦＩＮＡＬＯＦＦＳＥＴ的[n]ＴＩＬＴ"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message40",
     "id": "40",
     "text": "この曲はＵＢＩＫ[n]ＣＥＬＥＳＴＩＡＬ ＢＯＤＹです",
-    "translation": "下一首，是ＵＢＩＫ的[n]ＣＥＬＥＳＴＩＡＬ ＢＯＤＹ"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message41",
     "id": "41",
     "text": "ＶＩＰルームでは[n]ＩＭＡＧＥ　ＳＯＵＬの[n]ＴＳ　ＭＵＳＩＣ",
-    "translation": "ＶＩＰ房间播放的是[n]ＩＭＡＧＥ　ＳＯＵＬ的[n]ＴＳ　ＭＵＳＩＣ"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message42",
     "id": "42",
     "text": "ＶＩＰルームでは[n]ランパッパの[n]ポセイドンの子供たち",
-    "translation": "ＶＩＰ房间播放的是[n]拉姆帕帕的[n]波塞冬的孩子们"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message43",
     "id": "43",
     "text": "ＶＩＰルームでは[n]モリ川　ヒロトーの[n]ＧＬＯＳＳＹ　ＰＥＢＢＬＥ",
-    "translation": "ＶＩＰ房间播放的是[n]森川广人的[n]ＧＬＯＳＳＹ　ＰＥＢＢＬＥ"
+    "translation": ""
   },
   {
     "file": "club_str.c",
@@ -31007,21 +31007,21 @@
     "label": "message59",
     "id": "59",
     "text": "踊る？・・・疲れますからね",
-    "translation": "跳舞？・・・会累的啊"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message60",
     "id": "60",
     "text": "町長は孤独なんですよ",
-    "translation": "镇长其实很孤独"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message61",
     "id": "61",
     "text": "あなたもレディのダンス[n]・・・ですか",
-    "translation": "你也喜欢科技女士的[n]・・・舞蹈吗"
+    "translation": ""
   },
   {
     "file": "club_str.c",
@@ -31091,175 +31091,175 @@
     "label": "message71",
     "id": "71",
     "text": "このクラブも盛況ですね",
-    "translation": "这家俱乐部也很热闹呢"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message72",
     "id": "72",
     "text": "そうだな",
-    "translation": "是啊"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message73",
     "id": "73",
     "text": "町長は踊らないんですか？",
-    "translation": "镇长不跳舞吗？"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message74",
     "id": "74",
     "text": "わたしが踊る？",
-    "translation": "我跳舞？"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message75",
     "id": "75",
     "text": "消耗するんだよ・・・[p]君たちのように[n]エントランスで[n]充電してもらえんからな",
-    "translation": "会消耗能量的啊・・・[p]我又不像你们[n]能在入口处那边充电"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message76",
     "id": "76",
     "text": "なるほど",
-    "translation": "原来如此"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message77",
     "id": "77",
     "text": "彼女がうらやましいな",
-    "translation": "真羡慕她啊"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message78",
     "id": "78",
     "text": "えっ・・・",
-    "translation": "诶・・・"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message79",
     "id": "79",
     "text": "次期リーマンは、新型？",
-    "translation": "下一代班人，是新型号吗？"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message80",
     "id": "80",
     "text": "そのようだ",
-    "translation": "好像是呢"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message81",
     "id": "81",
     "text": "私たちはどうなるんですか？",
-    "translation": "那我们会怎么样呢？"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message82",
     "id": "82",
     "text": "・・・・・[n]ロボットの運命は、はかないな",
-    "translation": "・・・・・[n]机器人的一生，就像雨中的泪水啊"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message83",
     "id": "83",
     "text": "それで、レディと同じやつですか？",
-    "translation": "所以，是会和科技女士同一种类型吗？"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message84",
     "id": "84",
     "text": "そうだろうな",
-    "translation": "应该是吧"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message85",
     "id": "85",
     "text": "レディにきらわれてる[n]みたいなんですよ",
-    "translation": "好像我们[n]不太受科技女士待见呢"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message86",
     "id": "86",
     "text": "そうか",
-    "translation": "是吗"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message87",
     "id": "87",
     "text": "それだけですか？",
-    "translation": "你想说的只有这些么？"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message88",
     "id": "88",
     "text": "・・・[n]ロボットの町にクラブなんて[n]変だと思わないか？",
-    "translation": "・・・[n]在机器人的城镇里开俱乐部[n]你不觉得奇怪吗？"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message89",
     "id": "89",
     "text": "それとレディと関係あるんですか？",
-    "translation": "这和科技女士有关系吗？"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message90",
     "id": "90",
     "text": "まあな",
-    "translation": "算是吧"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message91",
     "id": "91",
     "text": "なるほど・・・[n]充電をクラブで",
-    "translation": "原来如此・・・[n]是在俱乐部里充电"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message92",
     "id": "92",
     "text": "楽しく踊りながらですか",
-    "translation": "一边开心的跳舞・・・"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message93",
     "id": "93",
     "text": "その為のクラブだったんですね",
-    "translation": "原来这家俱乐部是为了这个而开的"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message94",
     "id": "94",
     "text": "博士の考えそうな事だな",
-    "translation": "真像博士会想到的点子啊"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message95",
     "id": "95",
     "text": "レディがあんなに踊り好きな[n]理由がやっと分かったぞ[p]これでスッキリしたな",
-    "translation": "终于明白科技女士[n]那么喜欢跳舞的理由了[p]这下我心里痛快多了"
+    "translation": ""
   },
   {
     "file": "ele_str.c",
@@ -32568,63 +32568,63 @@
     "label": "message01",
     "id": "1",
     "text": "ワタシノシゴトハ[n]ジュウデンデス",
-    "translation": "我的工作是[n]充电"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message02",
     "id": "2",
     "text": "ナニカ　ゴヨウデスカ",
-    "translation": "请问有[n]什么事吗"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message03",
     "id": "3",
     "text": "何もない",
-    "translation": "没什么事"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message04",
     "id": "4",
     "text": "きみの名前は？",
-    "translation": "你的名字是？"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message05",
     "id": "5",
     "text": "充電してちょうだい",
-    "translation": "帮我充个电吧"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message06",
     "id": "6",
     "text": "ロビ　デス",
-    "translation": "我叫　罗比"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message07",
     "id": "7",
     "text": "ワタシハ[n]リーマン　センヨウデス",
-    "translation": "我是[n]班人　专用的"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message08",
     "id": "8",
     "text": "タダイマ　ジュウデンチュウ",
-    "translation": "现在正在　充电中"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message09",
     "id": "9",
     "text": "ロビの胸のドアを開けてみますか？",
-    "translation": "要试着打开罗比胸前的门吗？"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
@@ -32645,14 +32645,14 @@
     "label": "message12",
     "id": "12",
     "text": "（＠＠）；",
-    "translation": "（＠＠）；"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message13",
     "id": "13",
     "text": "（；；）！",
-    "translation": "（；；）！"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
@@ -32680,42 +32680,42 @@
     "label": "message17",
     "id": "17",
     "text": "私たちは、リーマン　グループＢとよばれています",
-    "translation": "我们是　班人集团Ｂ"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message18",
     "id": "18",
     "text": "私たちは、リーマン　グループＢとよばれています",
-    "translation": "我们是　班人集团Ｂ"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message19",
     "id": "19",
     "text": "私たちは、リーマン　グループＢとよばれています",
-    "translation": "我们是　班人集团Ｂ"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message20",
     "id": "20",
     "text": "ロビにはお世話になっています",
-    "translation": "我们一直受罗比照顾"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message21",
     "id": "21",
     "text": "ここですか？[n]ロビの充電部屋ですよ",
-    "translation": "这里？[n]这里是罗比的充电室"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message22",
     "id": "22",
     "text": "ここに来ている理由？[p]ロボットに理由なんて・・・・",
-    "translation": "为什么来这里？[p]机器人哪需要什么理由呀・・・・"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
@@ -32743,42 +32743,42 @@
     "label": "message26",
     "id": "26",
     "text": "私たちは、リーマン　グループＣとよばれています",
-    "translation": "我们是　班人集团Ｃ"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message27",
     "id": "27",
     "text": "私たちは、リーマン　グループＣとよばれています",
-    "translation": "我们是　班人集团Ｃ"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message28",
     "id": "28",
     "text": "私たちは、リーマン　グループＣとよばれています",
-    "translation": "我们是　班人集团Ｃ"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message29",
     "id": "29",
     "text": "時間がかかるんですよ。[n]ロビの充電はね",
-    "translation": "罗比的充电[n]要花很长时间哦"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message30",
     "id": "30",
     "text": "ロビは[z7]と[z8]の日に[n]ここにいるんですよ",
-    "translation": "罗比在[z7]和[z8]之日[n]都会待在这里"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message31",
     "id": "31",
     "text": "ここですか？[n]ロビの充電部屋ですよ",
-    "translation": "这里？[n]这里是罗比的充电室"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
@@ -32806,49 +32806,49 @@
     "label": "message35",
     "id": "35",
     "text": "私たちは、リーマン　グループＤとよばれています",
-    "translation": "我们是　班人集团Ｄ"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message36",
     "id": "36",
     "text": "私たちは、リーマン　グループＤとよばれています",
-    "translation": "我们是　班人集团Ｄ"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message37",
     "id": "37",
     "text": "私たちは、リーマン　グループＤとよばれています",
-    "translation": "我们是　班人集团Ｄ"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message38",
     "id": "38",
     "text": "ここですか？[n]ロビの充電部屋ですよ",
-    "translation": "这里？[n]这里是罗比的充电室"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message39",
     "id": "39",
     "text": "充電メーターだけとはね・・・[n]さみしい部屋です",
-    "translation": "这里放着充电的仪表・・・[n]房间有点冷清就是了"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message40",
     "id": "40",
     "text": "ロビは電池がなくなると[n]処理速度が落ちるんですよ",
-    "translation": "罗比要是没电了[n]处理速度就会变慢"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message41",
     "id": "41",
     "text": "[n][n]入力された番号はこの部屋です。",
-    "translation": "[n][n]输入编号对应的是此房间。"
+    "translation": ""
   },
   {
     "file": "roof_str.c",
@@ -32876,70 +32876,70 @@
     "label": "message03",
     "id": "3",
     "text": "ゲーム　ジンギスカン[p]１回　１０ネカ[n]チャレンジしますか？",
-    "translation": "游戏　成吉思汗[p]一次　１０才贝[n]要进行挑战吗？"
+    "translation": ""
   },
   {
     "file": "roof_str.c",
     "label": "message04",
     "id": "4",
     "text": "お金がたりません",
-    "translation": "资金不足"
+    "translation": ""
   },
   {
     "file": "roof_str.c",
     "label": "message05",
     "id": "5",
     "text": "[n]ルール説明[p][n]ミサイルを誘導し[n]敵基地を破壊せよ[p][n]ＯＫボタンを押せば[n]ミサイルは上に加速し[p][n]ＯＫボタンを押していない時[n]ミサイルは落下する[p][n]ミサイルが画面外に出ると[n]ゲームオーバーだ[p][n]気をつけろ",
-    "translation": "[n]规则说明[p][n]引导导弹[n]摧毁敌人基地[p][n]按下ＯＫ键[n]导弹会向上加速[p][n]未按下ＯＫ键时[n]导弹会下落[p][n]导弹飞出画面的话[n]游戏结束[p][n]请小心"
+    "translation": ""
   },
   {
     "file": "roof_str.c",
     "label": "message06",
     "id": "6",
     "text": "コンピューター[p]いじってみますか？",
-    "translation": "这是电脑[p]要试着操作一下吗？"
+    "translation": ""
   },
   {
     "file": "roof_str.c",
     "label": "message07",
     "id": "7",
     "text": "[n][n]月マデノ推定所要時間ハ…[p][n][n]４日と半日デス…",
-    "translation": "[n][n]到达月球的预计所需时间为…[p][n][n]４天半…"
+    "translation": ""
   },
   {
     "file": "roof_str.c",
     "label": "message08",
     "id": "8",
     "text": "[n]開発中ですよ",
-    "translation": "[n]还在开发中哦"
+    "translation": ""
   },
   {
     "file": "roof_str.c",
     "label": "message09",
     "id": "9",
     "text": "[n]乗りますか？",
-    "translation": "[n]要乘坐吗？"
+    "translation": ""
   },
   {
     "file": "roof_str.c",
     "label": "message10",
     "id": "10",
     "text": "[n]どうぞ",
-    "translation": "[n]请"
+    "translation": ""
   },
   {
     "file": "roof_str.c",
     "label": "message11",
     "id": "11",
     "text": "[n]おゆきなさい",
-    "translation": "[n]请慢走"
+    "translation": ""
   },
   {
     "file": "roof_str.c",
     "label": "message12",
     "id": "12",
     "text": "ゲームの説明を聞く",
-    "translation": "听取游戏说明"
+    "translation": ""
   },
   {
     "file": "tera_str.c",
@@ -39253,70 +39253,70 @@
     "label": "message03",
     "id": "3",
     "text": "ゲーム　ジンギスカン[p]１回　１００ネカ[n]チャレンジしますか？",
-    "translation": "游戏　成吉思汗[p]一次　１００才贝[n]要进行挑战吗？"
+    "translation": ""
   },
   {
     "file": "roof_zing_str.c",
     "label": "message04",
     "id": "4",
     "text": "コンピューター[p]いじってみますか？",
-    "translation": "这是电脑[p]要试着操作一下吗？"
+    "translation": ""
   },
   {
     "file": "roof_zing_str.c",
     "label": "message05",
     "id": "5",
     "text": "[n][n]月マデノ推定所要時間ハ…[p][n][n]５日と半日デス…",
-    "translation": "[n][n]到达月球的预计所需时间为…[p][n][n]５天半…"
+    "translation": ""
   },
   {
     "file": "roof_zing_str.c",
     "label": "message06",
     "id": "6",
     "text": "開発中ですよ",
-    "translation": "还在开发中哦"
+    "translation": ""
   },
   {
     "file": "roof_zing_str.c",
     "label": "message07",
     "id": "7",
     "text": "乗りますか？",
-    "translation": "要乘坐吗？"
+    "translation": ""
   },
   {
     "file": "roof_zing_str.c",
     "label": "message08",
     "id": "8",
     "text": "どうぞ",
-    "translation": "请"
+    "translation": ""
   },
   {
     "file": "roof_zing_str.c",
     "label": "message09",
     "id": "9",
     "text": "おゆきなさい",
-    "translation": "请慢走"
+    "translation": ""
   },
   {
     "file": "roof_zing_str.c",
     "label": "message10",
     "id": "10",
     "text": "ＲＥＡＤＹ？",
-    "translation": "ＲＥＡＤＹ？"
+    "translation": ""
   },
   {
     "file": "roof_zing_str.c",
     "label": "message11",
     "id": "11",
     "text": "ＧＯ！",
-    "translation": "ＧＯ！"
+    "translation": ""
   },
   {
     "file": "roof_zing_str.c",
     "label": "message12",
     "id": "12",
     "text": "ゲームオーバー",
-    "translation": "游戏结束"
+    "translation": ""
   },
   {
     "file": "g_msg.c",
