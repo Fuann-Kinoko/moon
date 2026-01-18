@@ -6878,7 +6878,7 @@
     "label": "message59",
     "id": "59",
     "text": "ほな、ちょっとコツを[n]教えましょか？[p]生き物の死骸を[n]探すんですわ[p]すると近くに[n]そいつの魂が[n]フラフラしとるはず[p]そいつを[n]すかさずキャッチ[n]してくんなはれ[p]まあ、後は色んな人に話しかけて[n]面白そうな話があったら[n]首をつっこんで見る事ですわ[p]誰かに何か頼まれたら[n]ちゃんとメモっとかな[n]あきませんよ[p]人間ちゅうのは[n]忘れっぽいからね[p]ほな、さいなら",
-    "translation": "那，要不咱教您点诀窍？[p]去寻找动物的尸体[p]这样的话，应该会有它的灵魂[n]就在附近晃悠[p]看准时机[n]把它抓住[n]带回来就行啦[p]之后就是多跟各种人搭话[n]要是有听起来有趣的故事[n]就凑过去看看[p]要是谁拜托了您什么事[n]可要好好记下来[n]不然会忘的哦[p]人啊[n]是很健忘的嘛[p]那之后再聊啦"
+    "translation": "那，要不咱教您点诀窍？[p]去寻找生物的死骸[p]这样的话，应该会有它的灵魂[n]就在附近晃悠[p]看准时机[n]把它抓住[n]带回来就行啦[p]之后就是多跟各种人搭话[n]要是有听起来有趣的故事[n]就凑过去看看[p]要是谁拜托了您什么事[n]可要好好记下来[n]不然会忘的哦[p]人啊[n]是很健忘的嘛[p]那之后再聊啦"
   },
   {
     "file": "bars_str.c",
@@ -9265,7 +9265,7 @@
     "label": "message12",
     "id": "12",
     "text": "この前からね[n]食前に聞き酒サービスしているの[p]これは食材が聞いていた[n]音が聞こえる不思議なお酒よ",
-    "translation": "最近，我们开始[n]提供餐前品酒服务了哟[p]我们提供一种能听见[n]食材心声的神奇美酒"
+    "translation": "从之前开始[n]我们就提供餐前品酒服务哟[p]这是一种能听到[n]食材心声的神奇美酒"
   },
   {
     "file": "cyun_str.c",
@@ -9531,14 +9531,14 @@
     "label": "message50",
     "id": "50",
     "text": "はいさ",
-    "translation": "好嘞"
+    "translation": "拿好"
   },
   {
     "file": "cyun_str.c",
     "label": "message51",
     "id": "51",
     "text": "ほいさ",
-    "translation": "好嘞"
+    "translation": "来啦"
   },
   {
     "file": "cyun_str.c",
@@ -27976,266 +27976,266 @@
     "label": "message00",
     "id": "0",
     "text": "ヨシダさん",
-    "translation": "吉田先生"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message01",
     "id": "1",
     "text": "‥‥ひまやね",
-    "translation": "‥‥真闲呀"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message02",
     "id": "2",
     "text": "なんか歌いましょか？",
-    "translation": "要不要咱来首歌呀？"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message03",
     "id": "3",
     "text": "旅は～道～づれ～[n]世は～情け～",
-    "translation": "旅途～有～伴～[n]人间～有情～"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message04",
     "id": "4",
     "text": "ピッピの助は[n]ピケ～っと生きる～",
-    "translation": "叽叽助呀～[n]唧唧～栖不息～"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message05",
     "id": "5",
     "text": "今日もピッピッ～[n]明日もピッピッ～",
-    "translation": "今日唧唧～[n]复唧唧～"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message06",
     "id": "6",
     "text": "ピッピの助はイ～キ～ル～",
-    "translation": "叽叽助呀～朝气～不停息～"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message07",
     "id": "7",
     "text": "どないです？[n]",
-    "translation": "您觉得怎样呀？[n]"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message08",
     "id": "8",
     "text": "即興やねんけど‥",
-    "translation": "虽然是咱的即兴作啦‥"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message09",
     "id": "9",
     "text": "みんなでピケ～っと[n]生きましょかぁ～いう歌",
-    "translation": "是首要大家一起活力～满满地[n]活下去呀～的歌"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message10",
     "id": "10",
     "text": "自信作やってんけどなぁ",
-    "translation": "算得上是咱的得意之作啦"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message11",
     "id": "11",
     "text": "今からおもろいもん見せたるで",
-    "translation": "现在给您看点好玩的"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message12",
     "id": "12",
     "text": "な、おもろいやろ？",
-    "translation": "看，好玩吧？"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message13",
     "id": "13",
     "text": "（今夜もよろしくたのみます！",
-    "translation": "（今晚也请多关照啦！"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message14",
     "id": "14",
     "text": "（夜の空は危険やからね",
-    "translation": "（夜空可危险啦"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message15",
     "id": "15",
     "text": "（フクロウ先生に[n]なびげ～しょん[n]してもらうんよ",
-    "translation": "（得让猫头鹰老师[n]给咱导航～[n]才行啊"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message16",
     "id": "16",
     "text": "フクロウ先生",
-    "translation": "猫头鹰老师"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message17",
     "id": "17",
     "text": "あてんしょんぷり～ず[n]あてんしょんぷり～ず",
-    "translation": "注～意～啦[n]注～意～啦"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message18",
     "id": "18",
     "text": "右手をごらんくださいませ～",
-    "translation": "请看看右手哟～"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message19",
     "id": "19",
     "text": "右手に見えますのが～[n]ムーンワールド名物[n]「竜の七つ星」でございます～",
-    "translation": "您右手看到的是～[n]月世界的名景[n]「龙之七星」哟～"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message20",
     "id": "20",
     "text": "それは遠い遠い[n]遠い昔の物語でございます～",
-    "translation": "那是很久很久[n]很久很久以前的故事哟～"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message21",
     "id": "21",
     "text": "青空の扉を守る[n]竜神様がおりました～",
-    "translation": "有一位守护着青空之门的[n]龙神大人哟～"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message22",
     "id": "22",
     "text": "竜神様が言うことにゃ～",
-    "translation": "龙神大人说呀～"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message23",
     "id": "23",
     "text": "ある時、ギギ～と音がして～",
-    "translation": "有一天，传来吱吱～的声音～"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message24",
     "id": "24",
     "text": "閉じてしまった青空の扉～",
-    "translation": "青空之门就关上啦～"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message25",
     "id": "25",
     "text": "百年たっても[n]開かないのでございます～",
-    "translation": "就算过了一百年[n]也没人能打开啦～"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message26",
     "id": "26",
     "text": "とても悲しい竜神様ぁ～[n]千年、泣いたという話ぃ～",
-    "translation": "龙神大人可伤心啦～[n]听说哭了一千年啊～"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message27",
     "id": "27",
     "text": "そういうわけで[n]七つ星～[n]目玉の星が真っ赤やね～",
-    "translation": "所以呀[n]那七星～[n]中间的主星是红彤彤的呀～"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message28",
     "id": "28",
     "text": "‥夜の星座の物語ぃ～[n]遠い昔の物語ぃ～",
-    "translation": "‥这就是夜晚星座的物语～[n]是很久很久以前的故事啦～"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message29",
     "id": "29",
     "text": "ほんま[n]お星様って不思議やねぇ～",
-    "translation": "真的呀[n]星星这东西可真神奇呀～"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message30",
     "id": "30",
     "text": "やばいで！[n]やばい雲ゆきや！！",
-    "translation": "糟啦！[n]乌云来啦！！"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message31",
     "id": "31",
     "text": "右よ～し[n]左よ～し",
-    "translation": "右边检查完～毕[n]左边检查完～毕"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message32",
     "id": "32",
     "text": "旅はええねぇ",
-    "translation": "旅途真不错呀"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message33",
     "id": "33",
     "text": "あんさん長旅は初めてか？",
-    "translation": "客人您是第一次长途旅行吗？"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message34",
     "id": "34",
     "text": "本日は[n]晴天なり～[n]晴天なり～",
-    "translation": "今天天气[n]晴天～[n]晴天～"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message35",
     "id": "35",
     "text": "[m]はん！[n]バリバリ島が[n]見えてきましたでぇ！",
-    "translation": "[m]！[n]现在能望到[n]巴厘巴厘岛啦！"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message36",
     "id": "36",
     "text": "お客様に御連絡～[n]お客様に御連絡～",
-    "translation": "通知各位客人～[n]通知各位客人～"
+    "translation": ""
   },
   {
     "file": "mo00_str.c",
     "label": "message37",
     "id": "37",
     "text": "着陸体勢に入りますよって[n]しっかりカゴを持ちなはれ～",
-    "translation": "笼子即将着陆[n]请抓紧笼子，不要松手～"
+    "translation": ""
   },
   {
     "file": "spc_str.c",
@@ -30027,7 +30027,7 @@
     "label": "message35",
     "id": "35",
     "text": "ここですか？[n]休み以外は毎日ですよ",
-    "translation": "这里？[n]除了假日，每天都会来这里"
+    "translation": "这里？[n]除了假日，这里每天都开着的"
   },
   {
     "file": "chou_str.c",
@@ -30860,21 +30860,21 @@
     "label": "message38",
     "id": "38",
     "text": "この曲はＡーＢＯＷの[n]ＭＥＸＩＣＡＮ　ＢＥＡＴです",
-    "translation": "现在播放的是ＡーＢＯＷ的[n]ＭＥＸＩＣＡＮ　ＢＥＡＴ"
+    "translation": "下一首，是ＡーＢＯＷ的[n]ＭＥＸＩＣＡＮ　ＢＥＡＴ"
   },
   {
     "file": "club_str.c",
     "label": "message39",
     "id": "39",
     "text": "この曲はＦＩＮＡＬＯＦＦＳＥＴの[n]ＴＩＬＴです",
-    "translation": "现在播放的是ＦＩＮＡＬＯＦＦＳＥＴ的[n]ＴＩＬＴ"
+    "translation": "下一首，是ＦＩＮＡＬＯＦＦＳＥＴ的[n]ＴＩＬＴ"
   },
   {
     "file": "club_str.c",
     "label": "message40",
     "id": "40",
     "text": "この曲はＵＢＩＫ[n]ＣＥＬＥＳＴＩＡＬ ＢＯＤＹです",
-    "translation": "现在播放的是ＵＢＩＫ的[n]ＣＥＬＥＳＴＩＡＬ ＢＯＤＹ"
+    "translation": "下一首，是ＵＢＩＫ的[n]ＣＥＬＥＳＴＩＡＬ ＢＯＤＹ"
   },
   {
     "file": "club_str.c",
@@ -31007,7 +31007,7 @@
     "label": "message59",
     "id": "59",
     "text": "踊る？・・・疲れますからね",
-    "translation": "为什么跳舞？[n]・・・因为上班累了啊"
+    "translation": "跳舞？・・・会累的啊"
   },
   {
     "file": "club_str.c",
@@ -32001,70 +32001,70 @@
     "label": "message13",
     "id": "13",
     "text": "すごい熱気です",
-    "translation": "气氛真热烈啊"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
     "label": "message14",
     "id": "14",
     "text": "これがロックですか？",
-    "translation": "这就是摇滚吗？"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
     "label": "message15",
     "id": "15",
     "text": "たぶんそうだと思います",
-    "translation": "我想大概是吧"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
     "label": "message16",
     "id": "16",
     "text": "演奏している方たちは？",
-    "translation": "正在演奏的各位是？"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
     "label": "message17",
     "id": "17",
     "text": "一度殺されたそうですよ",
-    "translation": "听说他们已经被杀死了"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
     "label": "message18",
     "id": "18",
     "text": "お気の毒に",
-    "translation": "ＲＩＰ"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
     "label": "message19",
     "id": "19",
     "text": "魂の叫びというわけですか",
-    "translation": "那现在，是它们灵魂的呐喊吗？"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
     "label": "message20",
     "id": "20",
     "text": "それがロックなのかもしれません",
-    "translation": "也许这就是摇滚吧"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
     "label": "message21",
     "id": "21",
     "text": "[n]♪お♪い",
-    "translation": "[n]♪喂♪喂"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
     "label": "message22",
     "id": "22",
     "text": "[n]♪た♪す♪け♪て♪く♪れ♪て[p][n]♪さ♪ん♪きゅ♪う♪な[p][n]♪こ♪の♪Ｍ♪Ｄ♪や♪る♪よ",
-    "translation": "[n]♪多♪谢♪你♪帮♪了♪我♪们[p][n]♪真♪的♪非♪常♪感♪谢[p][n]记♪得♪听♪听♪这♪个♪Ｍ♪Ｄ"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
@@ -32078,84 +32078,84 @@
     "label": "message00",
     "id": "0",
     "text": "チップ防御システム",
-    "translation": "芯片防御系统"
+    "translation": ""
   },
   {
     "file": "paz_str.c",
     "label": "message01",
     "id": "1",
     "text": "ロック解除を始める",
-    "translation": "开始解锁"
+    "translation": ""
   },
   {
     "file": "paz_str.c",
     "label": "message02",
     "id": "2",
     "text": "今はやめておく",
-    "translation": "现在先不动"
+    "translation": ""
   },
   {
     "file": "paz_str.c",
     "label": "message03",
     "id": "3",
     "text": "ロックＡ解除！",
-    "translation": "锁定Ａ　解除！"
+    "translation": ""
   },
   {
     "file": "paz_str.c",
     "label": "message04",
     "id": "4",
     "text": "ロックＢ解除！",
-    "translation": "锁定Ｂ　解除！"
+    "translation": ""
   },
   {
     "file": "paz_str.c",
     "label": "message05",
     "id": "5",
     "text": "ロックＣ解除！",
-    "translation": "锁定Ｃ　解除！"
+    "translation": ""
   },
   {
     "file": "paz_str.c",
     "label": "message06",
     "id": "6",
     "text": "最終ロック解除！",
-    "translation": "最终锁定　解除！"
+    "translation": ""
   },
   {
     "file": "paz_str.c",
     "label": "message07",
     "id": "7",
     "text": "ＥＲＲＯＲ！",
-    "translation": "ＥＲＲＯＲ！"
+    "translation": ""
   },
   {
     "file": "paz_str.c",
     "label": "message08",
     "id": "8",
     "text": "もう一度最初からやる",
-    "translation": "从最初开始"
+    "translation": ""
   },
   {
     "file": "paz_str.c",
     "label": "message09",
     "id": "9",
     "text": "やめる",
-    "translation": "放弃"
+    "translation": ""
   },
   {
     "file": "paz_str.c",
     "label": "message10",
     "id": "10",
     "text": "すべてのロックが解除されました",
-    "translation": "成功解除了所有锁定"
+    "translation": ""
   },
   {
     "file": "paz_str.c",
     "label": "message11",
     "id": "11",
     "text": "チップ入手！",
-    "translation": "获得了芯片！"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
@@ -32421,7 +32421,7 @@
     "label": "message37",
     "id": "37",
     "text": "使用禁止にするかどうか[n]一度みんなの意見をまとめる[n]必要にせまられているのです",
-    "translation": "关于是否要禁止使用手机[n]我们必须先收集[n]大家的意见"
+    "translation": "关于是否要禁止使用[n]我们必须先收集[n]大家的意见"
   },
   {
     "file": "ree_str.c",
@@ -32624,7 +32624,7 @@
     "label": "message09",
     "id": "9",
     "text": "ロビの胸のドアを開けてみますか？",
-    "translation": "要试着打开罗比胸前的开口吗？"
+    "translation": "要试着打开罗比胸前的门吗？"
   },
   {
     "file": "robi_str.c",
@@ -32890,7 +32890,7 @@
     "label": "message05",
     "id": "5",
     "text": "[n]ルール説明[p][n]ミサイルを誘導し[n]敵基地を破壊せよ[p][n]ＯＫボタンを押せば[n]ミサイルは上に加速し[p][n]ＯＫボタンを押していない時[n]ミサイルは落下する[p][n]ミサイルが画面外に出ると[n]ゲームオーバーだ[p][n]気をつけろ",
-    "translation": "[n]规则说明[p][n]引导导弹[n]摧毁敌人基地[p][n]按下ＯＫ键[n]导弹会向上加速[p][n]松开ＯＫ键时[n]导弹会下落[p][n]导弹飞出画面的话[n]游戏结束[p][n]请小心"
+    "translation": "[n]规则说明[p][n]引导导弹[n]摧毁敌人基地[p][n]按下ＯＫ键[n]导弹会向上加速[p][n]未按下ＯＫ键时[n]导弹会下落[p][n]导弹飞出画面的话[n]游戏结束[p][n]请小心"
   },
   {
     "file": "roof_str.c",
@@ -32911,7 +32911,7 @@
     "label": "message08",
     "id": "8",
     "text": "[n]開発中ですよ",
-    "translation": "[n]还在开发中呢"
+    "translation": "[n]还在开发中哦"
   },
   {
     "file": "roof_str.c",
@@ -38070,7 +38070,7 @@
     "label": "message37",
     "id": "37",
     "text": "こんなときは[n]オトコがなんとかするもんでしょ  ",
-    "translation": "怎么办呀[n]这时候，会不会[n]有位帅气的男孩登场呀"
+    "translation": "怎么办呀[n]这时候，会不会有位帅气的男孩登场呀"
   },
   {
     "file": "un1_str.c",
@@ -38399,7 +38399,7 @@
     "label": "message19",
     "id": "19",
     "text": "かぶってみる",
-    "translation": "试着穿上看看"
+    "translation": "试着装上看看"
   },
   {
     "file": "un2_str.c",
@@ -39274,7 +39274,7 @@
     "label": "message06",
     "id": "6",
     "text": "開発中ですよ",
-    "translation": "还在开发中呢"
+    "translation": "还在开发中哦"
   },
   {
     "file": "roof_zing_str.c",
@@ -39673,7 +39673,7 @@
     "label": "md_name_table",
     "id": "50",
     "text": "２００１",
-    "translation": "２００１"
+    "translation": "废案"
   },
   {
     "file": "g_msg.c",
