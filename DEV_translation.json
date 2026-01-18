@@ -26296,56 +26296,56 @@
     "label": "message08",
     "id": "8",
     "text": "ターンテーブル２台で作り上げた[n][L]ＤＪワークＨＩＰＨＯＰ。スクラ[n][L]ッチも聞きごたえアリ。",
-    "translation": "用两台碟机打造的ＤＪ嘻哈作品。[n][L]搓碟的音效也很有嚼头。"
+    "translation": "用两台碟机打造的[n][L]ＤＪ嘻哈作品。搓碟的音效[n][L]也很有嚼头。"
   },
   {
     "file": "box1_str.c",
     "label": "message09",
     "id": "9",
     "text": "ファンクベースのエレクトリック[n][L]サウンドに、ドラムんベースも取[n][L]り入れた意欲作。",
-    "translation": "以放克贝斯为基底的电子曲风，还[n][L]融入了ＤＮＢ元素，绝对是诚意满[n][L]满的作品。"
+    "translation": "以放克贝斯为基底的电子曲风，[n][L]还融入了ＤＮＢ元素，[n][L]绝对是诚意满满的作品。"
   },
   {
     "file": "box1_str.c",
     "label": "message10",
     "id": "10",
     "text": "複雑なプログラミングで構成され[n][L]たトリッキーなリズムがうなる、[n][L]それが醍醐味なのさ。わかる？",
-    "translation": "复杂编程构建出的电子节拍真是神[n][L]中神，要的就是这股醍醐味。"
+    "translation": "复杂编程构建出的[n][L]电子节拍真是神中神[n][L]要的就是这股醍醐味。"
   },
   {
     "file": "box1_str.c",
     "label": "message11",
     "id": "11",
     "text": "うねりベースが分身の術。ビート[n][L]がマカロニウェスタンと融合し、[n][L]西部をダンスフロアに変えた。",
-    "translation": "律动感十足的贝斯堪称点睛之笔。[n][L]节拍与意大利西部片风格完美融合[n][L]直接将西部荒野变成了舞池。"
+    "translation": "律动感十足的贝斯堪称点睛之笔。[n][L]节拍与意大利西部片风格完美融合，[n][L]直接将西部荒野变成了舞池。"
   },
   {
     "file": "box1_str.c",
     "label": "message12",
     "id": "12",
     "text": "ファンカデリック色濃いＨＩＰＨ[n][L]ＯＰをベースに、フィメールボイ[n][L]スとアーシーなホーンが絡むよ。",
-    "translation": "迷幻放克色彩浓郁的嘻哈为基底，[n][L]异域的女声唱腔与粗粝的管乐完美[n][L]交织。"
+    "translation": "迷幻放克色彩浓郁的嘻哈为基底，[n][L]异域的女声唱腔与粗粝的管乐完美交织。"
   },
   {
     "file": "box1_str.c",
     "label": "message13",
     "id": "13",
     "text": "ヘヴィーでアブストラクトなイン[n][L]ダストリアルグルーヴが圧倒的重[n][L]圧感を持って君の耳を直撃。",
-    "translation": "厚重又抽象的工业风律动，带着压[n][L]倒性的压迫感，直击你的耳膜。"
+    "translation": "厚重又抽象的工业风律动[n][L]带着压倒性的压迫感，直击你的耳膜。"
   },
   {
     "file": "box1_str.c",
     "label": "message14",
     "id": "14",
     "text": "躍動感とストレートなエモーショ[n][L]ンが聞く者を挑発する。デジタル[n][L]な腰で聞けよ！感じろよ！",
-    "translation": "鼓点迸发的能量配上直白的情绪宣[n][L]泄，直击你的神经。用电子的身躯[n][L]去感受，去聆听吧！"
+    "translation": "鼓点迸发的能量配上直白的情绪宣泄[n][L]直击你的神经。[n][L]用电子的身躯去感受，去聆听吧！"
   },
   {
     "file": "box1_str.c",
     "label": "message15",
     "id": "15",
     "text": "交錯するＳＡＸ。うなれチョッパ[n][L]ーベース。魂をゆさぶるサウンド[n][L]でテクノロジーの壁は崩壊寸前。",
-    "translation": "交织缠绕的萨克斯，搭配轰鸣震颤[n][L]的电贝斯。这震撼灵魂的旋律，即[n][L]将冲破科技的壁垒。"
+    "translation": "交织缠绕的萨克斯，搭配[n][L]轰鸣震颤的电贝斯。这震撼灵魂的旋律，即将冲破科技的壁垒。"
   },
   {
     "file": "box1_str.c",
@@ -26394,462 +26394,462 @@
     "label": "message00",
     "id": "0",
     "text": "[z11]水の情景[n][n]ＫＩＮ　ＴＡＩＩ",
-    "translation": "[z11]水の情景[n][n]ＫＩＮ　ＴＡＩＩ"
+    "translation": ""
   },
   {
     "file": "box2_str.c",
     "label": "message01",
     "id": "1",
     "text": "[z11]ＭＩＳＴＹ　ＩＳＬＡＮＤ[n][n]切替マサミチ",
-    "translation": "[z11]ＭＩＳＴＹ　ＩＳＬＡＮＤ[n][n]切替マサミチ"
+    "translation": ""
   },
   {
     "file": "box2_str.c",
     "label": "message02",
     "id": "2",
     "text": "[z11]くつしたの穴[n][n]あすなろボーイズ",
-    "translation": "[z11]くつしたの穴[n][n]あすなろボーイズ"
+    "translation": ""
   },
   {
     "file": "box2_str.c",
     "label": "message03",
     "id": "3",
     "text": "[z11]ＬＯＶＥ　ＭＯＯＮＣＨＩＬＤ[n][n]ランパッパ",
-    "translation": "[z11]ＬＯＶＥ　ＭＯＯＮＣＨＩＬＤ[n][n]ランパッパ"
+    "translation": ""
   },
   {
     "file": "box2_str.c",
     "label": "message04",
     "id": "4",
     "text": "[z11]ヘッズ・イン・クラウズ[n][n]モリ川ヒロトー",
-    "translation": "[z11]ヘッズ・イン・クラウズ[n][n]モリ川ヒロトー"
+    "translation": ""
   },
   {
     "file": "box2_str.c",
     "label": "message05",
     "id": "5",
     "text": "[z11]ＳＰＯＯＮＪＡＭ２ＭＤ[n][n]ＡＫＩＲＡ",
-    "translation": "[z11]ＳＰＯＯＮＪＡＭ２ＭＤ[n][n]ＡＫＩＲＡ"
+    "translation": ""
   },
   {
     "file": "box2_str.c",
     "label": "message06",
     "id": "6",
     "text": "[z11]２２６　Ｗ．４６[z17]　[z15][n][n]Ｍ．ＳＯＮＯＹＡＭＡ",
-    "translation": "[z11]２２６　Ｗ．４６[z17]　[z15][n][n]Ｍ．ＳＯＮＯＹＡＭＡ"
+    "translation": ""
   },
   {
     "file": "box2_str.c",
     "label": "message07",
     "id": "7",
     "text": "[z11]銀の糸のつむぎ歌[n][n]ＴＯＭＯＣＯ",
-    "translation": "[z11]銀の糸のつむぎ歌[n][n]ＴＯＭＯＣＯ"
+    "translation": ""
   },
   {
     "file": "box2_str.c",
     "label": "message08",
     "id": "8",
     "text": "リラクゼーションツールとしての[n][L]アンビエントではくくれない、文[n][L]字どおり水の情景が浮かぶ。",
-    "translation": "这绝非归类为放松的氛围音乐，旋[n][L]律响起，水波荡漾的画面便字面意[n][L]义上在眼前铺展开来。"
+    "translation": ""
   },
   {
     "file": "box2_str.c",
     "label": "message09",
     "id": "9",
     "text": "ラテンテイストのボサノバに、心[n][L]地よいエキゾチカラウンジミュー[n][L]ジックがほどよくブレンド。",
-    "translation": "拉丁风情的波萨诺瓦里，恰到好处[n][L]地融入了惬意的异域Ｌｏｕｎｇｅ[n][L]音乐元素。"
+    "translation": ""
   },
   {
     "file": "box2_str.c",
     "label": "message10",
     "id": "10",
     "text": "広大な大地を思わせるスケールに[n][L]クレオール感覚がＭＩＸ、ホール[n][L]オヴソックスとはまさにこの事。",
-    "translation": "辽阔大地般的宏大编曲里，Ｍｉｘ[n][L]着克里奥尔音乐的独特韵味，小众[n][L]宝藏音乐恰如其名。"
+    "translation": ""
   },
   {
     "file": "box2_str.c",
     "label": "message11",
     "id": "11",
     "text": "堅苦しくないクラシカルなフレー[n][L]ズに耳を傾けてみれば、ほら、や[n][L]さしい気持ちがやってくるよ。",
-    "translation": "试着静下心聆听这些不拘谨的古典[n][L]乐句，果然温柔的情绪自然而然就[n][L]涌上心头了。"
+    "translation": ""
   },
   {
     "file": "box2_str.c",
     "label": "message12",
     "id": "12",
     "text": "美しいメロディー新発見。アンビ[n][L]エントミニマルミュージックがひ[n][L]とときの清涼感を与えてくれる。",
-    "translation": "新发现的绝美旋律。氛围极简音乐[n][L]带来了片刻的清爽与惬意。"
+    "translation": ""
   },
   {
     "file": "box2_str.c",
     "label": "message13",
     "id": "13",
     "text": "軽快なリズムがさわやかな夏の到[n][L]来を告げる。聞こえるかい？疾走[n][L]するネオ・クロスオーヴァー。",
-    "translation": "轻快的节奏宣告着清爽夏日的到来[n][L]你感受到了吗？这疾驰般的Ｎｅｏ[n][L]Ｃｒｏｓｓｏｖｅｒ。"
+    "translation": ""
   },
   {
     "file": "box2_str.c",
     "label": "message14",
     "id": "14",
     "text": "耳と体にやさしい正統派ＪＡＺＺ[n][L]フュージョン。確かなテクニック[n][L]に支えられた感情豊かなＳＡＸ。",
-    "translation": "对耳朵和身体都无比友好的正统融[n][L]合爵士。扎实的演奏技巧支撑起饱[n][L]含情感的萨克斯独奏。"
+    "translation": ""
   },
   {
     "file": "box2_str.c",
     "label": "message15",
     "id": "15",
     "text": "ケルトの風に乗って、オーボエと[n][L]フルートが織り成すのはまぎれも[n][L]ない銀の糸。",
-    "translation": "凯尔特的风迎面拂来，双簧管与长[n][L]笛交织出的旋律，无疑是一缕缕闪[n][L]耀的银丝。"
+    "translation": ""
   },
   {
     "file": "box2_str.c",
     "label": "message16",
     "id": "16",
     "text": "これください（１００ネカ）",
-    "translation": "就要这个（１００才贝）"
+    "translation": ""
   },
   {
     "file": "box2_str.c",
     "label": "message17",
     "id": "17",
     "text": "批評を聞く",
-    "translation": "听听乐评"
+    "translation": ""
   },
   {
     "file": "box2_str.c",
     "label": "message18",
     "id": "18",
     "text": "もどる",
-    "translation": "返回"
+    "translation": ""
   },
   {
     "file": "box2_str.c",
     "label": "message19",
     "id": "19",
     "text": "売り切れです",
-    "translation": "已出售"
+    "translation": ""
   },
   {
     "file": "box2_str.c",
     "label": "message20",
     "id": "20",
     "text": "まいどありー",
-    "translation": "多谢惠顾ー"
+    "translation": ""
   },
   {
     "file": "box2_str.c",
     "label": "message21",
     "id": "21",
     "text": "ネカが足りないんだよね",
-    "translation": "你的才贝不够了"
+    "translation": ""
   },
   {
     "file": "box3_str.c",
     "label": "message00",
     "id": "0",
     "text": "[z11]ＰＯＰ　ＭＡＹ　ＤＡＹ[n][n]ＱＹＰＴＨＯＮＥ",
-    "translation": "[z11]ＰＯＰ　ＭＡＹ　ＤＡＹ[n][n]ＱＹＰＴＨＯＮＥ"
+    "translation": ""
   },
   {
     "file": "box3_str.c",
     "label": "message01",
     "id": "1",
     "text": "[z11]ＥＭＯＴＩＯＮ　２[n][n]今川ツトム",
-    "translation": "[z11]ＥＭＯＴＩＯＮ　２[n][n]今川ツトム"
+    "translation": ""
   },
   {
     "file": "box3_str.c",
     "label": "message02",
     "id": "2",
     "text": "[z11]ＭＡＤＡＭＣＡＲ　ＣＬＡＳＨ[n][n]タカツカタダシ",
-    "translation": "[z11]ＭＡＤＡＭＣＡＲ　ＣＬＡＳＨ[n][n]タカツカタダシ"
+    "translation": ""
   },
   {
     "file": "box3_str.c",
     "label": "message03",
     "id": "3",
     "text": "[z11]ＷＡＲＰーＷＥＴーＷＯＯＤＳ[n][n]ＴＨＥ　ＳＬＥＥＰＷＡＬＫ",
-    "translation": "[z11]ＷＡＲＰーＷＥＴーＷＯＯＤＳ[n][n]ＴＨＥ　ＳＬＥＥＰＷＡＬＫ"
+    "translation": ""
   },
   {
     "file": "box3_str.c",
     "label": "message04",
     "id": "4",
     "text": "[z11]Ｉ’Ｍ　ＷＡＩＴＩＮＧ‥[n][n]ＫＩＮＧＬＥＴ",
-    "translation": "[z11]Ｉ’Ｍ　ＷＡＩＴＩＮＧ‥[n][n]ＫＩＮＧＬＥＴ"
+    "translation": ""
   },
   {
     "file": "box3_str.c",
     "label": "message05",
     "id": "5",
     "text": "[z11]ＢＵＢＢＬＥ　ＳＴＡＲ[n][n]セロニアス・モンキース",
-    "translation": "[z11]ＢＵＢＢＬＥ　ＳＴＡＲ[n][n]セロニアス・モンキース"
+    "translation": ""
   },
   {
     "file": "box3_str.c",
     "label": "message06",
     "id": "6",
     "text": "[z11]ＴＨＥ　ＯＴＨＥＲ　ＪＥＴ[n][n]ヴィーナスフライキャッチャー",
-    "translation": "[z11]ＴＨＥ　ＯＴＨＥＲ　ＪＥＴ[n][n]ヴィーナスフライキャッチャー"
+    "translation": ""
   },
   {
     "file": "box3_str.c",
     "label": "message07",
     "id": "7",
     "text": "[z11]ＭＡＮＯＮ　ＭＡ　ＶＩＥ[n][n]ＭＩＮＯＲＵ　ＫＩＤＡ",
-    "translation": "[z11]ＭＡＮＯＮ　ＭＡ　ＶＩＥ[n][n]ＭＩＮＯＲＵ　ＫＩＤＡ"
+    "translation": ""
   },
   {
     "file": "box3_str.c",
     "label": "message08",
     "id": "8",
     "text": "チープでどこかなつかしい、珠玉[n][L]のＰＯＰ玉手箱。スウィートキャ[n][L]ラメルミュージックはいかが？",
-    "translation": "廉价却又莫名怀旧，这就是藏满珍[n][L]宝的ＰＯＰ百宝箱。糖果焦糖味旋[n][L]律的味道如何？"
+    "translation": ""
   },
   {
     "file": "box3_str.c",
     "label": "message09",
     "id": "9",
     "text": "冷たいマシンビートと泣きのギタ[n][L]ーがエモーショナルに昇華する。[n][L]インテリジェントな情熱キラリ。",
-    "translation": "冰冷的机器节拍与Ｅｍｏ的吉他声[n][L]交融升华。充满激情的ＩＤＭ。"
+    "translation": ""
   },
   {
     "file": "box3_str.c",
     "label": "message10",
     "id": "10",
     "text": "スパイ映画を思わせる小気味良い[n][L]アップビートで、ＭＡＤＡＭ　Ｃ[n][L]ＡＲは彼方へ消える‥",
-    "translation": "伴随着让人联想到间谍片的Ｕｐｂ[n][L]ｅａｔ，Ｍａｄａｍ　Ｃａｒ的身[n][L]影在远方渐渐消失‥"
+    "translation": ""
   },
   {
     "file": "box3_str.c",
     "label": "message11",
     "id": "11",
     "text": "エフェクティブなギターとウィス[n][L]パーヴォイスが、哀しくもはかな[n][L]い独自の世界を展開していく。",
-    "translation": "挂满了效果器的吉他音墙搭配气声[n][L]唱腔，缓缓铺展开一个哀伤又虚幻[n][L]的独特世界。"
+    "translation": ""
   },
   {
     "file": "box3_str.c",
     "label": "message12",
     "id": "12",
     "text": "キュートなボイスと心のこもった[n][L]シーケンス。しっとりした中にも[n][L]熱いほとばしりが見え隠れ。",
-    "translation": "甜美的声线配上注入真心的合成器[n][L]音序，在温婉的基调下，炽热的悸[n][L]动正若隐若现。"
+    "translation": ""
   },
   {
     "file": "box3_str.c",
     "label": "message13",
     "id": "13",
     "text": "宇宙のモンドは泡まみれ。星のコ[n][L]ラージュ見え隠れ。宇宙生命と書[n][L]いてコスモゾーンと読む。",
-    "translation": "宇宙的蒙多浸在泡沫之中，群星的[n][L]斑斓拼贴忽明忽暗。这是名为宇宙[n][L]生命，读作宇宙地带的幻梦。"
+    "translation": ""
   },
   {
     "file": "box3_str.c",
     "label": "message14",
     "id": "14",
     "text": "ノスタルジックな悠久のミディア[n][L]ムテンポで、新しくもトラッドな[n][L]英香の感触に酔ってみるか。",
-    "translation": "伴着怀旧悠长的中速节拍，不妨沉[n][L]醉在英香这股复古又新潮的独特韵[n][L]律触感里。"
+    "translation": ""
   },
   {
     "file": "box3_str.c",
     "label": "message15",
     "id": "15",
     "text": "シネマＪＡＺＺ風のグッドセンス[n][L]アレンジは、フレンチの香りであ[n][L]たりを満たすんだ。　　",
-    "translation": "带着标准爵士风格的巧妙编曲，满[n][L]溢着法式浪漫风情。"
+    "translation": ""
   },
   {
     "file": "box3_str.c",
     "label": "message16",
     "id": "16",
     "text": "これください（１００ネカ）",
-    "translation": "就要这个（１００才贝）"
+    "translation": ""
   },
   {
     "file": "box3_str.c",
     "label": "message17",
     "id": "17",
     "text": "批評を聞く",
-    "translation": "听听乐评"
+    "translation": ""
   },
   {
     "file": "box3_str.c",
     "label": "message18",
     "id": "18",
     "text": "もどる",
-    "translation": "返回"
+    "translation": ""
   },
   {
     "file": "box3_str.c",
     "label": "message19",
     "id": "19",
     "text": "売り切れです",
-    "translation": "已出售"
+    "translation": ""
   },
   {
     "file": "box3_str.c",
     "label": "message20",
     "id": "20",
     "text": "まいどありー",
-    "translation": "多谢惠顾ー"
+    "translation": ""
   },
   {
     "file": "box3_str.c",
     "label": "message21",
     "id": "21",
     "text": "ネカが足りないんだよね",
-    "translation": "你的才贝不够了"
+    "translation": ""
   },
   {
     "file": "box4_str.c",
     "label": "message00",
     "id": "0",
     "text": "[z11]月アカリじょんがらロード[n][n]大ちゃん",
-    "translation": "[z11]月アカリじょんがらロード[n][n]大ちゃん"
+    "translation": ""
   },
   {
     "file": "box4_str.c",
     "label": "message01",
     "id": "1",
     "text": "[z11]父よ私に神の力をください[n][n]イナウイニ河岸ピープル",
-    "translation": "[z11]父よ私に神の力をください[n][n]イナウイニ河岸ピープル"
+    "translation": ""
   },
   {
     "file": "box4_str.c",
     "label": "message02",
     "id": "2",
     "text": "[z11]面[n][n]ＳＯＮ　ＣＡＲＩＧＲＡＰＨＩ[z12]",
-    "translation": "[z11]面[n][n]ＳＯＮ　ＣＡＲＩＧＲＡＰＨＩ[z12]"
+    "translation": ""
   },
   {
     "file": "box4_str.c",
     "label": "message03",
     "id": "3",
     "text": "[z11]ＢＬＵＥ[n][n]ジオラミック・フォノ・オーダー",
-    "translation": "[z11]ＢＬＵＥ[n][n]ジオラミック・フォノ・オーダー"
+    "translation": ""
   },
   {
     "file": "box4_str.c",
     "label": "message04",
     "id": "4",
     "text": "[z11]アワの唄[n][n]和完",
-    "translation": "[z11]アワの唄[n][n]和完"
+    "translation": ""
   },
   {
     "file": "box4_str.c",
     "label": "message05",
     "id": "5",
     "text": "[z11]宇宙のお祭り日[n][n]Ｎーゲージ",
-    "translation": "[z11]宇宙のお祭り日[n][n]Ｎーゲージ"
+    "translation": ""
   },
   {
     "file": "box4_str.c",
     "label": "message06",
     "id": "6",
     "text": "[z11]スケルツァーレ　ア　ノッテ[n][n]ＭＥＬＡＧＲＡＮＡ",
-    "translation": "[z11]スケルツァーレ　ア　ノッテ[n][n]ＭＥＬＡＧＲＡＮＡ"
+    "translation": ""
   },
   {
     "file": "box4_str.c",
     "label": "message07",
     "id": "7",
     "text": "[z11]月魚[n][n]ヒロミチ　サカモト",
-    "translation": "[z11]月魚[n][n]ヒロミチ　サカモト"
+    "translation": ""
   },
   {
     "file": "box4_str.c",
     "label": "message08",
     "id": "8",
     "text": "正調ツガル三味線で渡るじょんが[n][L]らロードは、険しくも月アカリが[n][L]頼りダス。",
-    "translation": "踩着标准津轻三味线的调子，走在[n][L]这条上河原小路上，前路虽险，仍[n][L]有月色可依。"
+    "translation": ""
   },
   {
     "file": "box4_str.c",
     "label": "message09",
     "id": "9",
     "text": "アマゾン秘儀の村祭りの聖歌を現[n][L]地録音でダイレクトに伝える。森[n][L]と大地のメッセージ。",
-    "translation": "直接收录了亚马逊秘境村祭圣歌的[n][L]现场音源。森林与大地的讯息。"
+    "translation": ""
   },
   {
     "file": "box4_str.c",
     "label": "message10",
     "id": "10",
     "text": "お互いに一歩も引かないアグレッ[n][L]シブなサックスとベースによるイ[n][L]ンプロヴィゼイションの世界。",
-    "translation": "萨克斯和贝斯互不相让，火力全开[n][L]的自由即兴演奏世界。"
+    "translation": ""
   },
   {
     "file": "box4_str.c",
     "label": "message11",
     "id": "11",
     "text": "個性的な音の運びはまさにノンジ[n][L]ャンル。１６和音奇盤による職人[n][L]芸もまたノンジャンルだ。",
-    "translation": "独特的音色运用堪称无流派风格。[n][L]用十六和弦奇琴弹奏的这位职人也[n][L]同样难以分辨流派。"
+    "translation": ""
   },
   {
     "file": "box4_str.c",
     "label": "message12",
     "id": "12",
     "text": "ナガウタ系三味線がしぼりだす、[n][L]古来伝来オリエンタルな神の唄。[n][L]いにしえの言霊に神が宿る。",
-    "translation": "长歌系三味线，演奏自古流传的东[n][L]方神之曲。古老的言灵之中，神明[n][L]正栖居于此。"
+    "translation": ""
   },
   {
     "file": "box4_str.c",
     "label": "message13",
     "id": "13",
     "text": "ファニーヴォイスも光る、アシッ[n][L]ドでフォーキーな、極彩お祭りソ[n][L]ングでハッピーカーニバル。",
-    "translation": "搞笑的声音同样亮眼，既Ａｃｉｄ[n][L]又带民谣味，在极彩的祭典之歌中[n][L]进入开心的嘉年华。"
+    "translation": ""
   },
   {
     "file": "box4_str.c",
     "label": "message14",
     "id": "14",
     "text": "夜と戯れればラテンの血も騒ぐよ[n][L]ね。ラテンパーカッションは女性[n][L]の腰もうずかせるという事か。",
-    "translation": "入夜后的嬉戏让拉丁之血躁动起来[n][L]拉丁的小打，大概有着能让姑娘都[n][L]摇曳腰肢的魔力吧。"
+    "translation": ""
   },
   {
     "file": "box4_str.c",
     "label": "message15",
     "id": "15",
     "text": "チェロの多重録音による、メラン[n][L]コリックでマカ不思議な独自の世[n][L]界観にどっぷり浸れよ。",
-    "translation": "沉浸在这由大提琴多轨录音营造的[n][L]忧郁又透着奇妙的独特世界观中吧。"
+    "translation": ""
   },
   {
     "file": "box4_str.c",
     "label": "message16",
     "id": "16",
     "text": "これください（１００ネカ）",
-    "translation": "就要这个（１００才贝）"
+    "translation": ""
   },
   {
     "file": "box4_str.c",
     "label": "message17",
     "id": "17",
     "text": "批評を聞く",
-    "translation": "听听乐评"
+    "translation": ""
   },
   {
     "file": "box4_str.c",
     "label": "message18",
     "id": "18",
     "text": "もどる",
-    "translation": "返回"
+    "translation": ""
   },
   {
     "file": "box4_str.c",
     "label": "message19",
     "id": "19",
     "text": "売り切れです",
-    "translation": "已出售"
+    "translation": ""
   },
   {
     "file": "box4_str.c",
     "label": "message20",
     "id": "20",
     "text": "まいどありー",
-    "translation": "多谢惠顾ー"
+    "translation": ""
   },
   {
     "file": "box4_str.c",
     "label": "message21",
     "id": "21",
     "text": "ネカが足りないんだよね",
-    "translation": "你的才贝不够了"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
