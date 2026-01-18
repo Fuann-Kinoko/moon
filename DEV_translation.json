@@ -16545,14 +16545,14 @@
     "label": "message00",
     "id": "0",
     "text": "しっ　しずかに……[n]幻の魚を追って[n]旅を続けているガマカツです",
-    "translation": "嘘　安静点……[n]我是追寻幻之鱼[n]而踏上旅途的垂钓者蒲克"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message01",
     "id": "1",
     "text": "君も釣りしに来たのかい？",
-    "translation": "你也是来钓鱼的吗？"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
@@ -16573,35 +16573,35 @@
     "label": "message04",
     "id": "4",
     "text": "なるほどね[n]釣りはいいもんね",
-    "translation": "原来如此[n]钓鱼可是件美事呢"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message05",
     "id": "5",
     "text": "早く道具を持っておいで[n]このポイントはカナリいいから",
-    "translation": "赶紧拿上渔具过来[n]这个钓点可是相当不错的"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message06",
     "id": "6",
     "text": "なんだ残念だな[n]釣り仲間が増えたと思ったのに…",
-    "translation": "哎呀真可惜[n]还以为能多个钓鱼伙伴呢…"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message07",
     "id": "7",
     "text": "でもね　ここはいいよ[n]釣りをしなくても[n]景色が楽しめるから",
-    "translation": "不过 这块真的不错[n]就算不钓鱼[n]也能好好欣赏风景"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message08",
     "id": "8",
     "text": "夜になったら来てみるといい[n]夜空がすごくきれいだから",
-    "translation": "到了晚上可以来这儿瞧瞧[n]夜空会美得不像话"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
@@ -16615,77 +16615,77 @@
     "label": "message10",
     "id": "10",
     "text": "すぴすぴ",
-    "translation": "咻噼咻噼"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message11",
     "id": "11",
     "text": "初めてなら教えてあげるけど？",
-    "translation": "要是新手的话，我可以教你哦？"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message12",
     "id": "12",
     "text": "教わる",
-    "translation": "我学"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message13",
     "id": "13",
     "text": "教わらない",
-    "translation": "我不学"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message14",
     "id": "14",
     "text": "まずは極意１[p]魚に食べられたら[n]エサがなくなるよ",
-    "translation": "先讲垂钓奥义其１[p]鱼饵被鱼吃掉的话[n]可就没的钓了"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message15",
     "id": "15",
     "text": "がんばってねー",
-    "translation": "加油哦ー"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message16",
     "id": "16",
     "text": "極意２[n]ＯＫボタンを押して[n]餌をつけてじっと待つ",
-    "translation": "垂钓奥义其２[n]按下ＯＫ键[n]上好鱼饵后静静等待"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message17",
     "id": "17",
     "text": "極意３[n]浮きが全部沈んだら[n]テンポよくＯＫボタン",
-    "translation": "垂钓奥义其３[n]浮漂完全沉下水后[n]看准节奏按ＯＫ键"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message18",
     "id": "18",
     "text": "今だ！[n]ＯＫボタンを押して！",
-    "translation": "就是现在！[n]快按ＯＫ键！"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message19",
     "id": "19",
     "text": "うまいじゃん",
-    "translation": "真厉害啊"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message20",
     "id": "20",
     "text": "釣るの？",
-    "translation": "要钓吗？"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
@@ -16706,14 +16706,14 @@
     "label": "message23",
     "id": "23",
     "text": "釣りをしたいなら道具が必要だよ[p]城下町のキュリオの店に[n]僕が使っていた[n]釣りセットが売ってるよ",
-    "translation": "想钓鱼的话得有渔具才行[p]城镇那边柯里奥的店里[n]还卖着我以前用过的[n]钓鱼套装呢"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message24",
     "id": "24",
     "text": "いやこんにちわ[p]釣りは自然への挑戦[n]男のハートがうずくよね[p]ところで、あなたも釣りに？",
-    "translation": "哎呀，你好[p]钓鱼可是对自然的挑战[n]能让男子汉的心潮澎湃[p]话说回来，你也是来钓鱼的？"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
@@ -16727,154 +16727,154 @@
     "label": "message26",
     "id": "26",
     "text": "ちがいます",
-    "translation": "不是的"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message27",
     "id": "27",
     "text": "キミいいね[p]僕は幻の魚を追っているガマカツ[p]この沼に幻の魚が[n]いたらしいんだが[n]水が澱んでしまった…[p]かわいそうに、[n]幻の魚も死んで[n]しまったのかな[p]まぁ、それはよしとして[n]釣りを教えてあげよう[p]さあさあ、腰掛けて[n]釣り道具を使ってごらん",
-    "translation": "你这小子挺不错的嘛[p]我是追寻幻之鱼的蒲克[p]听说这片沼泽里[n]曾有幻之鱼栖息[n]可如今水都变浑浊了…[p]这些鱼真可怜啊[n]难道幻之鱼[n]也已经死掉了吗[p]先不提这个[n]我来教你钓鱼吧[p]来来来，坐下[n]试试看用这些渔具"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message28",
     "id": "28",
     "text": "それは残念[n]またいつか…",
-    "translation": "真是遗憾啊[n]希望下次还有机会…"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message29",
     "id": "29",
     "text": "座れよ",
-    "translation": "快坐下吧"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message30",
     "id": "30",
     "text": "明日こそ…",
-    "translation": "明天一定要…"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message31",
     "id": "31",
     "text": "今日はもう寝るよ[n]明日も早いからね",
-    "translation": "今天该去睡觉啦[n]明天还得早起呢"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message32",
     "id": "32",
     "text": "まだだよ",
-    "translation": "还没好呢"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message33",
     "id": "33",
     "text": "まだまだ",
-    "translation": "还差得远呢"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message34",
     "id": "34",
     "text": "もう少し",
-    "translation": "再等一会儿"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message35",
     "id": "35",
     "text": "スジがいいね。[n]今度ここで釣りコンテストを[n]開くから出場してよ",
-    "translation": "你这性子真不错啊。[n]下次要在这里举办钓鱼大赛[n]记得来参加哦"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message36",
     "id": "36",
     "text": "もう少しだ",
-    "translation": "就差一点点"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message37",
     "id": "37",
     "text": "どうぞ[n]若者に釣りの楽しみを[n]知ってもらいたいからね",
-    "translation": "请便吧[n]我只是希望年轻人也能[n]体会到钓鱼的乐趣罢了"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message38",
     "id": "38",
     "text": "筋がいいぞ",
-    "translation": "你这小伙子真不错"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message39",
     "id": "39",
     "text": "ちょっとまって[n]もうすぐ準備がおわるから",
-    "translation": "稍等一下[n]马上就准备好啦"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message40",
     "id": "40",
     "text": "さぁ釣りコンテストだ[n]参加料は１００ネカだよ[n]参加するかい？",
-    "translation": "好了，钓鱼大赛准备好咯[n]报名费要１００才贝[n]你要不要参加？"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message41",
     "id": "41",
     "text": "それは残念[n]またいつか…",
-    "translation": "真是遗憾啊[n]希望下次还有机会…"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message42",
     "id": "42",
     "text": "おっいいね[n]それじゃ用意して",
-    "translation": "哦，不错嘛[n]那你赶紧准备好"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message43",
     "id": "43",
     "text": "３・２・１[p]スタート",
-    "translation": "３・２・１[p]开始！"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message44",
     "id": "44",
     "text": "終わり！",
-    "translation": "结束！"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message45",
     "id": "45",
     "text": "よく頑張ったね[n]釣果[v]匹で優勝です[n]おめでとう！",
-    "translation": "干得漂亮啊[n]钓获了[v]条鱼，是你赢了[n]恭喜你！"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message46",
     "id": "46",
     "text": "釣果[v]匹です[n]優勝には至らず…　残念だね",
-    "translation": "钓获了[v]条鱼[n]没能夺冠…　真是可惜"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message47",
     "id": "47",
     "text": "ネカ、足りないよ[n]とっとと帰りな",
-    "translation": "你的才贝不够[n]还是赶紧回去吧"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
@@ -16902,280 +16902,280 @@
     "label": "message51",
     "id": "51",
     "text": "スタート",
-    "translation": "开始！"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message52",
     "id": "52",
     "text": "餌がなくなってるよ",
-    "translation": "鱼饵已经用完啦"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message53",
     "id": "53",
     "text": "おっいいね。[n]ところで、釣りの説明を聞くかい？",
-    "translation": "哦，不错嘛。[n]话说回来，要听听钓鱼的规则吗？"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message54",
     "id": "54",
     "text": "聞く",
-    "translation": "要听"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message55",
     "id": "55",
     "text": "聞かない",
-    "translation": "不听"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message56",
     "id": "56",
     "text": "釣りの説明だ。よく聞いてくれ[p]このコンテストは[n]時間制になっている[p]規定時間内に[n]一番多く釣った人が優勝だ[p]まずサオを降ろしたら[n]ウキをじっと見るんだ。",
-    "translation": "现在讲钓鱼规则。你仔细听好了[p]这场比赛是[n]限时制的[p]在规定时间内[n]钓获最多的人就能夺冠[p]将把鱼竿抛下去后[n]就要死死盯住浮漂了。"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message57",
     "id": "57",
     "text": "そしてウキが全部沈んだら[n]サオを上げる。",
-    "translation": "然后等浮漂完全沉下水后[n]就立刻扬起鱼竿。"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message58",
     "id": "58",
     "text": "魚がかかっていれば[n]あとはタイミングの問題。[n]うまくサオを上げれば釣れるよ",
-    "translation": "要是有鱼上钩的话[n]接下来就看时机了。[n]只要找准节奏扬竿就能钓上来"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message59",
     "id": "59",
     "text": "わかった？",
-    "translation": "明白了吗？"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message60",
     "id": "60",
     "text": "わかった",
-    "translation": "明白了"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message61",
     "id": "61",
     "text": "わからない",
-    "translation": "没明白"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message62",
     "id": "62",
     "text": "ウキが全部沈んだら[n]サオを上げる",
-    "translation": "浮漂完全沉水后[n]就扬起鱼竿"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message63",
     "id": "63",
     "text": "魚がかかっていればサオが[n]きしむからあとは[n]タイミングよく釣るんだ",
-    "translation": "有鱼上钩的话鱼竿会[n]发出咯吱声，接下来只要[n]找准时机就能钓上来了"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message64",
     "id": "64",
     "text": "今日はまだ、[n]沼の主が夢に出てこないんだ",
-    "translation": "今天，沼泽之主[n]仍然没有出现在我的梦中"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message65",
     "id": "65",
     "text": "おっ・・・[n]さっきまで沼の主の夢を[n]見てたんだ",
-    "translation": "哦・・・[n]我梦见沼泽之主了[n]就在刚刚"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message66",
     "id": "66",
     "text": "助けてあげたいけど、どうしたらいいのか・・・",
-    "translation": "我很想帮它，可又不知道该怎么做才好・・・"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message67",
     "id": "67",
     "text": "うわー おどろいた！",
-    "translation": "哇ー　吓我一跳！"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message68",
     "id": "68",
     "text": "ちょうどいま例の貝クジラの夢をみてたんです",
-    "translation": "我刚才正梦见那只传说中的贝鲸呢"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message69",
     "id": "69",
     "text": "助けて欲しいみたいだけど",
-    "translation": "它好像在向我求救"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message70",
     "id": "70",
     "text": "どうすれば助けられるのだ",
-    "translation": "到底要怎么做才能帮到它呢"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message71",
     "id": "71",
     "text": "餌がありません",
-    "translation": "没有鱼饵"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message72",
     "id": "72",
     "text": "次のコンテストは７日後だよ。",
-    "translation": "下一场比赛在７天后哦。"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message73",
     "id": "73",
     "text": "[ig]",
-    "translation": "[ig]"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message74",
     "id": "74",
     "text": "これから餌を捜しに行くんだ",
-    "translation": "我现在要去找鱼饵了"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message75",
     "id": "75",
     "text": "やあ、釣れてるかい？",
-    "translation": "哟，钓得怎么样啦？"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message76",
     "id": "76",
     "text": "景色がきれい",
-    "translation": "风景真美"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message77",
     "id": "77",
     "text": "サオがありません",
-    "translation": "没有钓竿"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message78",
     "id": "78",
     "text": "貝クジラ[n]救出するでチュ[n]チュピピピピピ",
-    "translation": "贝鲸[n]救出成功啾哔[n]啾哔哔哔哔ーー "
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message79",
     "id": "79",
     "text": "釣りをしますか？",
-    "translation": "要钓鱼吗？"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message80",
     "id": "80",
     "text": "やあ、釣りしに来たのかい？[p]教えようか？",
-    "translation": "哟，是来钓鱼的吗？[p]要我教你吗？"
+    "translation": ""
   },
   {
     "file": "doku_str_gama.c",
     "label": "message81",
     "id": "81",
     "text": "[n]（メモがある‥）[p][L]オナカがふくれたら[n][L]オレはコタツで寝たいんだ。[n]　　　ビーハヴ・ザ・パイレーツ",
-    "translation": "[n]（有张纸条‥）[p][L]肚子饿扁的时候[n][L]就超想窝在暖桌里睡觉啊。[n]　　　比哈夫・Ｔｈｅ・海盗"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message00",
     "id": "0",
     "text": "しっ　しずかに……[n]幻の魚を追って[n]旅を続けているガマカツです",
-    "translation": "嘘　安静点……[n]我是追寻幻之鱼[n]而踏上旅途的垂钓者蒲克"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message01",
     "id": "1",
     "text": "君も釣りしに来たのかい？",
-    "translation": "你也是来钓鱼的吗？"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message02",
     "id": "2",
     "text": "はい",
-    "translation": "是啊"
+    "translation": "是"
   },
   {
     "file": "gama_str.c",
     "label": "message03",
     "id": "3",
     "text": "いいえ",
-    "translation": "不是哦"
+    "translation": "否"
   },
   {
     "file": "gama_str.c",
     "label": "message04",
     "id": "4",
     "text": "なるほどね[n]釣りはいいもんね",
-    "translation": "原来如此[n]钓鱼可是件美事呢"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message05",
     "id": "5",
     "text": "早く道具を持っておいで[n]このポイントはカナリいいから",
-    "translation": "赶紧拿上渔具过来[n]这个钓点可是相当不错的"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message06",
     "id": "6",
     "text": "なんだ残念だな[n]釣り仲間が増えたと思ったのに…",
-    "translation": "哎呀真可惜[n]还以为能多个钓鱼伙伴呢…"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message07",
     "id": "7",
     "text": "でもね　ここはいいよ[n]釣りをしなくても[n]景色が楽しめるから",
-    "translation": "不过 这块真的不错[n]就算不钓鱼[n]也能好好欣赏风景"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message08",
     "id": "8",
     "text": "夜になったら来てみるといい[n]夜空がすごくきれいだから",
-    "translation": "到了晚上可以来这儿瞧瞧[n]夜空会美得不像话"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
@@ -17189,105 +17189,105 @@
     "label": "message10",
     "id": "10",
     "text": "すぴすぴ",
-    "translation": "咻噼咻噼"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message11",
     "id": "11",
     "text": "初めてなら教えてあげるけど？",
-    "translation": "要是新手的话，我可以教你哦？"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message12",
     "id": "12",
     "text": "教わる",
-    "translation": "我学"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message13",
     "id": "13",
     "text": "教わらない",
-    "translation": "我不学"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message14",
     "id": "14",
     "text": "まずは極意１[p]魚に食べられたら[n]エサがなくなるよ",
-    "translation": "先讲垂钓奥义其１[p]鱼饵被鱼吃掉的话[n]可就没的钓了"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message15",
     "id": "15",
     "text": "がんばってねー",
-    "translation": "加油哦ー"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message16",
     "id": "16",
     "text": "極意２[n]ＯＫボタンを押して[n]餌をつけてじっと待つ",
-    "translation": "垂钓奥义其２[n]按下ＯＫ键[n]上好鱼饵后静静等待"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message17",
     "id": "17",
     "text": "極意３[n]浮きが全部沈んだら[n]テンポよくＯＫボタン",
-    "translation": "垂钓奥义其３[n]浮漂完全沉下水后[n]看准节奏按ＯＫ键"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message18",
     "id": "18",
     "text": "今だ！[n]ＯＫボタンを押して！",
-    "translation": "就是现在！[n]快按ＯＫ键！"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message19",
     "id": "19",
     "text": "うまいじゃん",
-    "translation": "真厉害啊"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message20",
     "id": "20",
     "text": "釣るの？",
-    "translation": "要钓吗？"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message21",
     "id": "21",
     "text": "はい",
-    "translation": "要"
+    "translation": "是"
   },
   {
     "file": "gama_str.c",
     "label": "message22",
     "id": "22",
     "text": "いいえ",
-    "translation": "不要"
+    "translation": "否"
   },
   {
     "file": "gama_str.c",
     "label": "message23",
     "id": "23",
     "text": "釣りをしたいなら道具が必要だよ[p]城下町のキュリオの店に[n]僕が使っていた[n]釣りセットが売ってるよ",
-    "translation": "想钓鱼的话得有渔具才行[p]城镇那边柯里奥的店里[n]还卖着我以前用过的[n]钓鱼套装呢"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message24",
     "id": "24",
     "text": "いやこんにちわ[p]釣りは自然への挑戦[n]男のハートがうずくよね[p]ところで、あなたも釣りに？",
-    "translation": "哎呀，你好[p]钓鱼可是对自然的挑战[n]能让男子汉的心潮澎湃[p]话说回来，你也是来钓鱼的？"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
@@ -17301,154 +17301,154 @@
     "label": "message26",
     "id": "26",
     "text": "ちがいます",
-    "translation": "不是的"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message27",
     "id": "27",
     "text": "キミいいね[p]僕は幻の魚を追っているガマカツ[p]この沼に幻の魚が[n]いたらしいんだが[n]水が澱んでしまった…[p]かわいそうに、[n]幻の魚も死んで[n]しまったのかな[p]まぁ、それはよしとして[n]釣りを教えてあげよう[p]さあさあ、腰掛けて[n]釣り道具を使ってごらん",
-    "translation": "你这小子挺不错的嘛[p]我是追寻幻之鱼的蒲克[p]听说这片沼泽里[n]曾有幻之鱼栖息[n]可如今水都变浑浊了…[p]这些鱼真可怜啊[n]难道幻之鱼[n]也已经死掉了吗[p]先不提这个[n]我来教你钓鱼吧[p]来来来，坐下[n]试试看用这些渔具"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message28",
     "id": "28",
     "text": "それは残念[n]またいつか…",
-    "translation": "真是遗憾啊[n]希望下次还有机会…"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message29",
     "id": "29",
     "text": "座れよ",
-    "translation": "快坐下吧"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message30",
     "id": "30",
     "text": "明日こそ…",
-    "translation": "明天一定要…"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message31",
     "id": "31",
     "text": "今日はもう寝るよ[n]明日も早いからね",
-    "translation": "今天该去睡觉啦[n]明天还得早起呢"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message32",
     "id": "32",
     "text": "まだだよ",
-    "translation": "还没好呢"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message33",
     "id": "33",
     "text": "まだまだ",
-    "translation": "还差得远呢"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message34",
     "id": "34",
     "text": "もう少し",
-    "translation": "再等一会儿"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message35",
     "id": "35",
     "text": "スジがいいね。[n]今度ここで釣りコンテストを[n]開くから出場してよ",
-    "translation": "你这性子真不错啊。[n]下次要在这里举办钓鱼大赛[n]记得来参加哦"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message36",
     "id": "36",
     "text": "もう少しだ",
-    "translation": "就差一点点"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message37",
     "id": "37",
     "text": "どうぞ[n]若者に釣りの楽しみを[n]知ってもらいたいからね",
-    "translation": "请便吧[n]我只是希望年轻人也能[n]体会到钓鱼的乐趣罢了"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message38",
     "id": "38",
     "text": "筋がいいぞ",
-    "translation": "你这小伙子真不错"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message39",
     "id": "39",
     "text": "ちょっとまって[n]もうすぐ準備がおわるから",
-    "translation": "稍等一下[n]马上就准备好啦"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message40",
     "id": "40",
     "text": "さぁ釣りコンテストだ[n]参加料は１００ネカだよ[n]参加するかい？",
-    "translation": "好了，钓鱼大赛准备好咯[n]报名费要１００才贝[n]你要不要参加？"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message41",
     "id": "41",
     "text": "それは残念[n]またいつか…",
-    "translation": "真是遗憾啊[n]希望下次还有机会…"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message42",
     "id": "42",
     "text": "おっいいね[n]それじゃ用意して",
-    "translation": "哦，不错嘛[n]那你赶紧准备好"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message43",
     "id": "43",
     "text": "３・２・１[p]スタート",
-    "translation": "３・２・１[p]开始！"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message44",
     "id": "44",
     "text": "終わり！",
-    "translation": "结束！"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message45",
     "id": "45",
     "text": "よく頑張ったね[n]釣果[v]匹で優勝です[n]おめでとう！",
-    "translation": "干得漂亮啊[n]钓获了[v]条鱼，是你赢了[n]恭喜你！"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message46",
     "id": "46",
     "text": "釣果[v]匹です[n]優勝には至らず…　残念だね",
-    "translation": "钓获了[v]条鱼[n]没能夺冠…　真是可惜"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message47",
     "id": "47",
     "text": "ネカ、足りないよ[n]とっとと帰りな",
-    "translation": "你的才贝不够[n]还是赶紧回去吧"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
@@ -17476,322 +17476,322 @@
     "label": "message51",
     "id": "51",
     "text": "スタート",
-    "translation": "开始！"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message52",
     "id": "52",
     "text": "餌がなくなってるよ",
-    "translation": "鱼饵已经用完啦"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message53",
     "id": "53",
     "text": "おっいいね。[n]ところで、釣りの説明を聞くかい？",
-    "translation": "哦，不错嘛。[n]话说回来，要听听钓鱼的规则吗？"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message54",
     "id": "54",
     "text": "聞く",
-    "translation": "要听"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message55",
     "id": "55",
     "text": "聞かない",
-    "translation": "不听"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message56",
     "id": "56",
     "text": "釣りの説明だ。よく聞いてくれ[p]このコンテストは[n]時間制になっている[p]規定時間内に[n]一番多く釣った人が優勝だ[p]まずサオを降ろしたら[n]ウキをじっと見るんだ。[p]エサがなくなったら終わりだから[n]余分に持ってた方がいいよ",
-    "translation": "现在讲钓鱼规则。你仔细听好了[p]这场比赛是[n]限时制的[p]在规定时间内[n]钓获最多的人就能夺冠[p]将把鱼竿抛下去后[n]就要死死盯住浮漂了。[p]鱼饵用完你的比赛就结束[n]多带点鱼饵准没错"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message57",
     "id": "57",
     "text": "そしてウキが全部沈んだら[n]サオを上げる。",
-    "translation": "然后等浮漂完全沉下水后[n]就立刻扬起鱼竿。"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message58",
     "id": "58",
     "text": "魚がかかっていれば[n]あとはタイミングの問題。[n]うまくサオを上げれば釣れるよ",
-    "translation": "要是有鱼上钩的话[n]接下来就看时机了。[n]只要找准节奏扬竿就能钓上来"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message59",
     "id": "59",
     "text": "わかった？",
-    "translation": "明白了吗？"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message60",
     "id": "60",
     "text": "わかった",
-    "translation": "明白了"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message61",
     "id": "61",
     "text": "わからない",
-    "translation": "没明白"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message62",
     "id": "62",
     "text": "ウキが全部沈んだら[n]サオを上げる",
-    "translation": "浮漂完全沉水后[n]就扬起鱼竿"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message63",
     "id": "63",
     "text": "魚がかかっていればサオが[n]きしむからあとは[n]タイミングよく釣るんだ",
-    "translation": "有鱼上钩的话鱼竿会[n]发出咯吱声，接下来只要[n]找准时机就能钓上来了"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message64",
     "id": "64",
     "text": "・・・",
-    "translation": "・・・"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message65",
     "id": "65",
     "text": "・・・",
-    "translation": "・・・"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message66",
     "id": "66",
     "text": "助けてあげたいけど、どうしたらいいのか・・・",
-    "translation": "我很想帮它，可又不知道该怎么做才好・・・"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message67",
     "id": "67",
     "text": "・・・",
-    "translation": "・・・"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message68",
     "id": "68",
     "text": "ちょうどいま例の貝クジラの夢をみてたんです",
-    "translation": "我刚才正梦见那只传说中的贝鲸呢"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message69",
     "id": "69",
     "text": "助けて欲しいみたいだけど",
-    "translation": "它好像在向我求救"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message70",
     "id": "70",
     "text": "どうすれば助けられるのだ",
-    "translation": "到底要怎么做才能帮到它呢"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message71",
     "id": "71",
     "text": "餌がありません",
-    "translation": "没有鱼饵了"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message72",
     "id": "72",
     "text": "次のコンテストは７日後だよ",
-    "translation": "下一场比赛在７天后哦"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message73",
     "id": "73",
     "text": "よく釣れる",
-    "translation": "钓得真不错"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message74",
     "id": "74",
     "text": "あまりつれない",
-    "translation": "钓得不太行啊"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message75",
     "id": "75",
     "text": "[ig]",
-    "translation": "[ig]"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message76",
     "id": "76",
     "text": "餌をあげるよ",
-    "translation": "我给你点鱼饵吧"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message77",
     "id": "77",
     "text": "サオがありません",
-    "translation": "没有鱼竿了"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message78",
     "id": "78",
     "text": "これから餌を捜しに行くんだ",
-    "translation": "我现在要去找鱼饵了"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message79",
     "id": "79",
     "text": "やあ、釣れてるかい？",
-    "translation": "哟，钓得怎么样啦？"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message80",
     "id": "80",
     "text": "なんだか",
-    "translation": "还行"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message81",
     "id": "81",
     "text": "サオがありません",
-    "translation": "没有鱼竿了"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message82",
     "id": "82",
     "text": "２００ネカＧＥＴ！",
-    "translation": "获得了２００才贝！"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message83",
     "id": "83",
     "text": "賞金は[v]ネカ[p]はい",
-    "translation": "奖金是[v]才贝[p]没错"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message84",
     "id": "84",
     "text": "５匹以上釣ると[n]もっといい物がもらえるから[n]がんばってね",
-    "translation": "要是能钓上５条以上[n]就能拿到更棒的奖励[n]加油吧"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message85",
     "id": "85",
     "text": "月のかけらを[n]あげるでチュピピ",
-    "translation": "送你一片月之碎片[n]啾哔哔哔"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message86",
     "id": "86",
     "text": "こんなくだらない催しに[n]参加しちゃうんだな？[p]コンテストとはつまり[n]針のついた糸を池に投げ入れて[n]水質を悪化させる運動だろう？",
-    "translation": "你居然会参加这种无聊的活动啊？[p]所谓的钓鱼大赛[n]说白了不就是[n]把带钩子的线扔进池子里[n]污染水质的勾当吗？"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message87",
     "id": "87",
     "text": "そこにいるオヤジが[n]ボロ靴や空缶を竿で回収する姿を[n]見た事もあるぞ[p]しかも弱った魚を[n]「リリース」とつぶやきながら[n]ほうり込んでもいたな",
-    "translation": "我可是见过那个大叔[n]用鱼竿捞破烂鞋子[n]还有什么空罐子的模样啊[p]而且他还一边念叨着「放流」[n]一边把受伤的鱼[n]随手扔回水里了啊"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message88",
     "id": "88",
     "text": "[n]深く反省したまえ",
-    "translation": "[n]你给我好好反省反省"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message89",
     "id": "89",
     "text": "君には失望したよ[n]部員ＮＯ．４",
-    "translation": "我对你太失望了[n]４号队员"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message90",
     "id": "90",
     "text": "・・・さあ始めようか",
-    "translation": "・・・那么开始吧"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message91",
     "id": "91",
     "text": "釣りをしますか？",
-    "translation": "要钓鱼吗？"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message92",
     "id": "92",
     "text": "やあ、釣りしに来たのかい？[p]教えようか？",
-    "translation": "哟，是来钓鱼的吗？[p]要我教你吗？"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message93",
     "id": "93",
     "text": "おっいいね。[n]でも、サオがないね",
-    "translation": "哦，不错嘛。[n]不过，你没有鱼竿呢"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message94",
     "id": "94",
     "text": "おっいいね。[n]でも、エサがないね",
-    "translation": "哦，不错嘛。[n]不过，你没有鱼饵呢"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message95",
     "id": "95",
     "text": "[n]（メモがある‥）[p][L]オナカがふくれたら[n][L]オレはコタツで寝たいんだ。[n]　　　ビーハヴ・ザ・パイレーツ",
-    "translation": "[n]（有张纸条‥）[p][L]肚子饿扁的时候[n][L]就超想窝在暖桌里睡觉啊。[n]　　　比哈夫・Ｔｈｅ・海盗"
+    "translation": ""
   },
   {
     "file": "gama_str.c",
     "label": "message96",
     "id": "96",
     "text": "おめでとう！[n]新記録だよ",
-    "translation": "恭喜你！[n]创下新纪录了"
+    "translation": ""
   },
   {
     "file": "s11_str.c",
@@ -34808,7 +34808,7 @@
     "label": "message03",
     "id": "3",
     "text": "テレビを見ますか？",
-    "translation": "要看电视吗？"
+    "translation": ""
   },
   {
     "file": "tmin_str.c",
@@ -34822,7 +34822,7 @@
     "label": "message05",
     "id": "5",
     "text": "こ～ん～ば～ん～わ～[n][m]は～ん[p]一緒に学校いきましょうか～",
-    "translation": "晚～上～好～[n][m]饭～[p]要不要一起去上学呀～"
+    "translation": ""
   },
   {
     "file": "tmin_str.c",
