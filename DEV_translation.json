@@ -28277,7 +28277,7 @@
     "label": "message05",
     "id": "5",
     "text": "プログラムされておる…",
-    "translation": "自动引导至卫星轨道…"
+    "translation": "引导至卫星轨道的…"
   },
   {
     "file": "spc_str.c",
@@ -28375,7 +28375,7 @@
     "label": "message19",
     "id": "19",
     "text": "メイン通信システムが[n]破壊されてしまったようだ",
-    "translation": "主通信系统似乎已经[n]彻底损坏了"
+    "translation": "主通信系统似乎已经[n]被彻底破坏了"
   },
   {
     "file": "spc_str.c",
@@ -28389,7 +28389,7 @@
     "label": "message21",
     "id": "21",
     "text": "…これ以上、おまえと通信する[n]事はできん…",
-    "translation": "…与你的通信…[n]已经撑不了多久了…"
+    "translation": "…已经无法再…[n]与你进行通信了…"
   },
   {
     "file": "spc_str.c",
@@ -35746,112 +35746,112 @@
     "label": "message00",
     "id": "0",
     "text": "来てくれたのですね[n][m]～",
-    "translation": "你终于来了[n][m]～"
+    "translation": ""
   },
   {
     "file": "rock_str.c",
     "label": "message01",
     "id": "1",
     "text": "あなたが来るのを[n]みんなで待っていましたよ～[p]宇宙を飛び越えるほどのラブを[n]集める事ができたのですね～[p]つまり、あなたのラブレベルが[p]《[e]》を[n]越えているという事～！？[p]すばらしい～！！[p]さあさあ[n]御主人様がお待ちかねで[n]ございます～[p]月の城へいらっしゃいませ～",
-    "translation": "大家一直都在等你呢～[p]竟然能汇聚起[n]足以跨越宇宙的爱意～[p]也就是说，你的爱之等级[p]已经超越了《[e]》呀～！？[p]太厉害了～！！[p]快快快[n]城堡的主人[n]已经恭候多时啦～[p]欢迎来到月之城～"
+    "translation": ""
   },
   {
     "file": "rock_str.c",
     "label": "message02",
     "id": "2",
     "text": "ひゃ～[n]むちゃくちゃ酔うたわ～",
-    "translation": "哇～[n]真是晕得一塌糊涂～"
+    "translation": ""
   },
   {
     "file": "rock_str.c",
     "label": "message03",
     "id": "3",
     "text": "ふらふらや～",
-    "translation": "摇摇晃晃的～"
+    "translation": ""
   },
   {
     "file": "rock_str.c",
     "label": "message04",
     "id": "4",
     "text": "へ～",
-    "translation": "诶～"
+    "translation": ""
   },
   {
     "file": "rock_str.c",
     "label": "message05",
     "id": "5",
     "text": "ここが月なんやね～",
-    "translation": "这里就是月球啊～"
+    "translation": ""
   },
   {
     "file": "rock_str.c",
     "label": "message06",
     "id": "6",
     "text": "月の住人の皆様～",
-    "translation": "月球的各位居民～"
+    "translation": ""
   },
   {
     "file": "rock_str.c",
     "label": "message07",
     "id": "7",
     "text": "おはつにおめにかかります～",
-    "translation": "初次见面～"
+    "translation": ""
   },
   {
     "file": "rock_str.c",
     "label": "message08",
     "id": "8",
     "text": "ヨシダでございます～",
-    "translation": "咱是吉田～"
+    "translation": ""
   },
   {
     "file": "rock_str.c",
     "label": "message09",
     "id": "9",
     "text": "ピヨ？[p][m]はん？[p][m]はん、[n]どこにいてますの？[p]あんさんら[n][m]いう人[n]みかけんかった？",
-    "translation": "啾？[p][m]大人？[p][m]大人[n]在哪里啊？[p]你们有没有[n]看到叫[m]的人啊？"
+    "translation": ""
   },
   {
     "file": "rock_str.c",
     "label": "message10",
     "id": "10",
     "text": "[m]は～ん[n][m]は～ん",
-    "translation": "[m]大人～[n][m]大人～"
+    "translation": ""
   },
   {
     "file": "rock_str.c",
     "label": "message11",
     "id": "11",
     "text": "どこにおりますの～",
-    "translation": "到底在哪里呀～"
+    "translation": ""
   },
   {
     "file": "rock_str.c",
     "label": "message12",
     "id": "12",
     "text": "…なんや？",
-    "translation": "…啥啊？"
+    "translation": ""
   },
   {
     "file": "rock_str.c",
     "label": "message13",
     "id": "13",
     "text": "うわ！！[n]なんやあんた！？[p]なにすんねん！？",
-    "translation": "哇！！[n]你谁啊！？[p]要搞啥啊！？"
+    "translation": ""
   },
   {
     "file": "rock_str.c",
     "label": "message14",
     "id": "14",
     "text": "[n]…やばいで！[n]…やばいくもゆきやで！",
-    "translation": "[n]…糟了！[n]…这下完蛋了呀！"
+    "translation": ""
   },
   {
     "file": "rock_str.c",
     "label": "message15",
     "id": "15",
     "text": "[n][n]あつ",
-    "translation": "[n][n]好烫"
+    "translation": ""
   },
   {
     "file": "tobi_str.c",
