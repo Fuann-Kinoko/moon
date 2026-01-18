@@ -10357,7 +10357,7 @@
     "label": "message19",
     "id": "19",
     "text": "スートラ　コクンテ　[n]クルンテ　ルリンパ　[n]パランカ　テロテロ",
-    "translation": "苏特拉　库昆特[n]库伦特　卢林帕[n]帕兰卡　特罗特罗"
+    "translation": "苏特拉　库昆特[n]库伦特　卢林帕[n]帕兰卡　太罗太罗"
   },
   {
     "file": "kin2_cyun_str.c",
@@ -14039,7 +14039,7 @@
     "label": "message26",
     "id": "26",
     "text": "[n]（メモがある‥）[p][L]楽しかったぞ小僧。[n][L]お前の勇気と知恵に[n][L]心から賛辞を呈する。[p][L]またいつか[n][L]どこかで出会う日を[n][L]楽しみにしているよ。[p][L]７つの海は俺の海だ。[n][L]お前の海は見つかったかい？[n][L]　　　　　　　　大海賊ビーハヴ",
-    "translation": "[n]（有一张纸条‥）[p][L]小子，看你的冒险着实让人愉快。[n][L]我打心底里[n][L]赞赏你的勇气与智慧。[p][L]期待某天[n][L]在某处[n][L]与你再会吧。[p][L]普天七海皆是我的地盘。[n][L]你找到属于自己的那片海了吗？[n][L]　　　　　　　　大海盗比哈夫"
+    "translation": "[n]（有一张纸条‥）[p][L]小子，看你的冒险让人愉快。[n][L]我打心底里[n][L]赞赏你的勇气与智慧。[p][L]期待某天[n][L]在某处[n][L]与你再会吧。[p][L]普天七海皆是我的地盘。[n][L]你找到属于自己的那片海了吗？[n][L]　　　　　　　　大海盗比哈夫"
   },
   {
     "file": "s02_str_field.c",
@@ -14291,7 +14291,7 @@
     "label": "message25",
     "id": "25",
     "text": "ヘイガーバッチ照合[n]お通り下さい",
-    "translation": "黑格徽章验证成功[n]请通过"
+    "translation": "请出示黑格徽章[n]进行验证"
   },
   {
     "file": "fld2_str.c",
@@ -24889,7 +24889,7 @@
     "label": "message19",
     "id": "19",
     "text": "スートラ　コクンテ　[n]クルンテ　ルリンパ　[n]パランカ　テロー　　",
-    "translation": "苏特拉　库昆特　[n]库伦特　卢林帕　[n]帕兰卡　特罗　　"
+    "translation": "苏特拉　库昆特　[n]库伦特　卢林帕　[n]帕兰卡　太罗　　"
   },
   {
     "file": "kin2_str.c",
@@ -25680,7 +25680,7 @@
     "label": "message19",
     "id": "19",
     "text": "スートラ　コクンテ　[n]クルンテ　ルリンパ　[n]パランカ　テロテロ",
-    "translation": "苏特拉　库昆特[n]库伦特　卢林帕[n]帕兰卡　特罗特罗"
+    "translation": "苏特拉　库昆特[n]库伦特　卢林帕[n]帕兰卡　太罗太罗"
   },
   {
     "file": "kin6_str.c",
@@ -28648,280 +28648,280 @@
     "label": "message00",
     "id": "0",
     "text": "極秘資料[n]ヘイガーファイル",
-    "translation": "绝密资料[n]黑格档案"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message01",
     "id": "1",
     "text": "？？？？？",
-    "translation": "？？？？？"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message02",
     "id": "2",
     "text": "旧３２Ｒー１型回路",
-    "translation": "旧３２Ｒー１型回路"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message03",
     "id": "3",
     "text": "ＳＭＰ頭脳回路[R]組み込み図",
-    "translation": "ＳＭＰ大脑回路[R]装配图"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message04",
     "id": "4",
     "text": "ＬＣＰ実験[R]処理チャート",
-    "translation": "ＬＣＰ实验[R]处理图表"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message05",
     "id": "5",
     "text": "「空の天井」探査図[n]タル人間９号応答受信記録",
-    "translation": "「天空天花板」探查图[n]桶人９号应答接收记录"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message06",
     "id": "6",
     "text": "Ｒ・Ｏ・Ｓ[n]人工気象映像処理に関する研究",
-    "translation": "Ｒ・Ｏ・Ｓ[n]人工气象影像处理相关研究"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message07",
     "id": "7",
     "text": "[n]第３ブロック",
-    "translation": "[n]第３区块"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message08",
     "id": "8",
     "text": "資料を閉じる",
-    "translation": "关闭资料"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message09",
     "id": "9",
     "text": "解読機[p]制作年月日[n]雨雲の年[n]十三月　　　太陽の日",
-    "translation": "解读机[p]制作日期[n]雨云之年[n]十三月　　　太阳之日"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message10",
     "id": "10",
     "text": "トランスポーター[p]",
-    "translation": "传送装置[p]"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message11",
     "id": "11",
     "text": "本棚",
-    "translation": "书架"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message12",
     "id": "12",
     "text": "空間ゼロ理論",
-    "translation": "空间零理论"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message13",
     "id": "13",
     "text": "ムーンワールドの地質学",
-    "translation": "月球世界地质学"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message14",
     "id": "14",
     "text": "実験プラント観察日誌",
-    "translation": "实验工厂观察日志"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message15",
     "id": "15",
     "text": "他の本を見る",
-    "translation": "查看其他书籍"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message16",
     "id": "16",
     "text": "本はもういい",
-    "translation": "不看书了"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message17",
     "id": "17",
     "text": "空間ゼロ理論[n]コッカー・ヘイガー著[p]パメル空間における存在値ゼロと[n]は、虚数空間においても同じ理論[n]が適応されると考えられている。[p]ゼロとは無であると同時に、無限[n]の可能性を指す値でもある。　　",
-    "translation": "空间零理论[n]科克尔・黑格著[p]帕梅尔空间中的存在值零，其理论[n]在虚数空间中同样适用。　　　　[p]零既是虚无，同时也是蕴含无限可[n]能性的数值。　　　　　　　　　"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message18",
     "id": "18",
     "text": "ムーンワールドの地質学[n]コッカー・ヘイガー著[p]この世界を断面にしてみると、全[n]体が二つの地層でできている事が[n]わかる。　　　　　　　　　　　[p]上岩部は柔らかい地層で形成され[n]うつわ型の岩碗層が上岩部を支え[n]ているのである。　　　　　　　",
-    "translation": "月世界地质学[n]科克尔・黑格著[p]若将这个世界切开来看，会发现整[n]体由两个地层构成。　　　　　　[p]上岩部由柔软的地层形成，碗状的[n]岩碗层支撑着上岩部。　　　　　"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message19",
     "id": "19",
     "text": "実験プラント観察日誌[n]シュタイン・ヘイガー著[p]地水の年　七月　山びこの日　[n]実験プラント完成、ＴＲー０型[n]をプラントに投入。　　　　　[p]大河の年　十月　　三日月の日[n]ＴＲーＧ０～１５を投入。プラ[n]ント内の周期行動を観測開始。[p]滝壷の年　四月　ネカの日　　[n]Ｌ１を投入。プラント内に変化[n]をもたらす実験を試みるが失敗",
-    "translation": "实验工厂观察日志[n]施泰因·黑格 著[p]地水之年　七月　　山响之日　[n]实验工厂完工，将ＴＲー０型投[n]入工厂。　　　　　　　　　　[p]大河之年　十月　　新月之日　[n]投入ＴＲーＧ０～１５。开始观[n]测其周期性行为。　　　　　　[p]瀑布之年　四月　　才贝之日　[n]投入Ｌ１。尝试进行实验，测试[n]是否为工厂带来变化。失败。　"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message20",
     "id": "20",
     "text": "タル人間１号[p]制作年月日[n]大河の年[n]十月　　山びこの日",
-    "translation": "桶人１号[p]制作日期[n]大河之年[n]十月　　山响之日"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message21",
     "id": "21",
     "text": "ん？何の用だ？",
-    "translation": "嗯？有什么事？"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message22",
     "id": "22",
     "text": "なぬ？[p]王様から手紙？[p]さっさとよこせいっ！",
-    "translation": "什么？[p]国王陛下的信？[p]赶紧拿来！"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message23",
     "id": "23",
     "text": "[L]親愛なるヘイガーへ[p][L]今、目の前にいる少年は[n][L]「月まで飛んでけ作戦」の[n][L]協力者じゃ[p][L]ところで、まだパイロットが[n][L]決まっておらぬはず[p][L]この少年を探査船の[n][L]パイロットにどうじゃ？[p][L]なかなかナイスな提案じゃろ？[p][L]二人で世のため人のため[n][L]がんばってくれい[n][L]　　　　　　　　　　おうさま",
-    "translation": "[L]致亲爱的黑格[p][L]如今在你面前的少年[n][L]是老夫为「飞向月球作战计划」[n][L]派来的协助者[p][L]话说回来，飞行员[n][L]应该还没确定吧[p][L]让这少年来当[n][L]探查船的飞行员如何？[p][L]这提议不错吧？[p][L]你们二人要为了世界[n][L]为了人们好好努力啊[n][L]　　　　　　　　　　　　国王"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message24",
     "id": "24",
     "text": "世の為！？[p]人の為！？[p]ぬわ～っ！[n]偽善者のセリフに[n]虫ずが走るわい！[p]あっちも偽善者[n]こっちも偽善者[n]きィィィィィィィィィ[p]いくら王様の提案とはいえ[n]わしはお前をパイロットとして[n]認めたわけではないからな！[p]お前はたんに[n]パイロット候補である！[p]見習いである[n]弟子である[n]青にさいであ～る[p]ロケットに乗りたいなら[n]残っている開発作業を[n]手伝うのであ～る！[p]んじゃま、説明するから[n]よく聞けい！[p]ヘイガーグラフィーオン！",
-    "translation": "为了世界！？[p]为了人们！？[p]恶心至极！[n]这种伪善者的台词[n]起死我的鸡皮疙瘩了！[p]那边也是伪善者[n]这边也是伪善者[n]烦死了ーー！[p]就算是国王陛下如此提议[n]吾辈可没承认你能当[n]什么飞行员啊！[p]你只不过是[n]飞行员的候选人而已！[p]是学徒[n]是弟子[n]是菜鸟啊ーー！[p]想坐火箭的话[n]就去帮忙完成[n]剩下的开发工作！[p]好了，我来解释[n]你仔细听着！[p]黑格图形演示　ＯＮ！"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message25",
     "id": "25",
     "text": "これが浮遊探査ロボ[n]タル人間シリーズの理論形態を[n]応用したヘイガーロケット７[p]吾輩が「空の天井」を[n]飛び越える為に開発を始めた[n]有人月探査船であ～るっ！",
-    "translation": "这就是应用了浮游探查机器人[n]桶人系列的理论形态[n]而制成的黑格火箭７号[p]是本天才为了飞越[n]「天空的天花板」[n]而着手开发的载人月球探查船啊！"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message26",
     "id": "26",
     "text": "これから言う開発資材を[n]集めてくるのだっ！",
-    "translation": "把我接下来要说的[n]开发材料都收集回来！"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message27",
     "id": "27",
     "text": "軌道計算機に[n]旧３２Ｒー１型回路",
-    "translation": "轨道计算机用[n]旧３２Ｒー１型回路"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message28",
     "id": "28",
     "text": "冷却システム開発資材",
-    "translation": "冷却系统开发材料"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message29",
     "id": "29",
     "text": "ロケット推進装置[n]ＭＣＭエンジン開発資材",
-    "translation": "火箭推进装置[n]ＭＣＭ引擎开发材料"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message30",
     "id": "30",
     "text": "ＨＲ１０３度以上の[n]アルコールを[n]１００リットル",
-    "translation": "ＨＲ１０３度以上的[n]酒精[n]１００升"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message31",
     "id": "31",
     "text": "パワーコンソール開発資材",
-    "translation": "动力控制台开发材料"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message32",
     "id": "32",
     "text": "ちゃんと憶えたかぁ？[n]憶えたら[n]さっさと集めてくるのであ～る[p]材料集めに出発であ～るっ！",
-    "translation": "都记好了吗？[n]记好的话[n]赶紧去收集回来ーー！[p]出发去收集材料吧ーー！"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message33",
     "id": "33",
     "text": "探査船の開発状況は？",
-    "translation": "探查船的开发进度如何？"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message34",
     "id": "34",
     "text": "さようなら",
-    "translation": "再见"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message35",
     "id": "35",
     "text": "もう一度、探査船の説明して",
-    "translation": "再给我讲一次探查船"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message36",
     "id": "36",
     "text": "ひぃぃぃ[n]おまえはアホか[p]アホの質問で頭が狂うぅぅぅ[n]ああ、やばいやばい[n]一緒におるとアホがうつるわ！[p]説明してやるから[n]さっさと失せろ[p]ヘイガーグラフィーオン",
-    "translation": "嘶ーー[n]你是蠢猪吗[p]这种蠢问题都要把我逼疯了！[n]啊，糟了糟了[n]跟你待在一起会被传染成蠢猪的！[p]吾辈再给你说明一次[n]之后就别找我了！[p]黑格图形演示　ＯＮ"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message37",
     "id": "37",
     "text": "これが浮遊探査ロボ[n]タル人間シリーズの理論形態を[n]応用したヘイガーロケット７[p]吾輩が「空の天井」を[n]飛び越える為に開発を始めた[n]有人月探査船であ～る",
-    "translation": "这就是应用了浮游探查机器人[n]桶人系列的理论形态[n]而制成的黑格火箭７号[p]是本天才为了飞越[n]「天空的天花板」[n]而着手开发的载人月球探查船啊！"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message38",
     "id": "38",
     "text": "もう二度と説明せんからな！",
-    "translation": "吾辈不会再说明第二次了！"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message39",
     "id": "39",
     "text": "ほれ、さっさと集めてこい！",
-    "translation": "快点，赶紧收集回来！"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
@@ -28949,189 +28949,189 @@
     "label": "message43",
     "id": "43",
     "text": "お～ま～え～は～[p]ボケナスかぁ～[p]お前が何にも持ってこんのに[n]開発が進むはずなかろう！[p]ゴミでも何でも持ってきてみろ！[p]吾輩は天才であるからして[n]インスピレーションで[n]問題解決であ～る",
-    "translation": "你～这～个～[p]大蠢猪啊～！[p]你什么都不拿来[n]开发怎么可能推进！[p]就算是垃圾也好什么也好都拿来试试！[p]吾辈可是天才[n]靠灵感[n]就能解决所有问题！"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message44",
     "id": "44",
     "text": "開発進行状況？？？％",
-    "translation": "开发进度？？？％"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message45",
     "id": "45",
     "text": "ほほ～ん[n]ほほほほ～ん[p][ig]‥？[p]鼻くそたれ[n]すっとこどっこい[n]パープリン[p]もっとましな物もってこい！",
-    "translation": "呵～呵[n]呵哈哈哈哈～[p][ig]‥？[p]你这乱流鼻涕[n]毛手毛脚的[n]没脑子的小鬼头[p]拿点更好的东西来！"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message46",
     "id": "46",
     "text": "ほほ～ん[n]ほほほほ～ん[p][ig]‥？[p]鼻くそたれ[n]すっとこどっこい[n]パープリン[p]もっとましな物もってこい！[p]‥‥‥‥‥‥‥[n]いや‥待て‥待てよ‥",
-    "translation": "呵～呵[n]呵哈哈哈哈～[p][ig]‥？[p]你这乱流鼻涕[n]毛手毛脚的[n]没脑子的小鬼头[p]拿点更好的东西来！[p]‥‥‥‥‥‥‥[n]不对‥等一下‥等等‥"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message47",
     "id": "47",
     "text": "＆＃／＊？；○×△＠？[p]来たぁぁぁぁぁぁぁぁ[n]頭の中にぃぃぃ[n]ピキーンと来たぁぁぁぁ[p]これは使えるやも[n]しれぇぇぇぇぇぇん！",
-    "translation": "＆＃／＊？；○×△＠？[p]有灵感了！！！！！！[n]脑袋里！！！！[n]灵光一现！！！！！！[p]这东西说不定[n]能用得上啊啊啊！！！"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message48",
     "id": "48",
     "text": "旧３２Ｒー１型回路！！[n]やっと持ってきたか！[n]ほれ、さっさとよこせ！",
-    "translation": "旧３２Ｒー１型回路！！[n]终于给吾辈拿来了吗！[n]快点，赶紧给我！"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message49",
     "id": "49",
     "text": "開発進行状況１００％[n]月面探査船の完成であ～る！",
-    "translation": "开发进度１００％[n]月球探查船完工～！"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message50",
     "id": "50",
     "text": "吾輩はもうれつに感動しちょるよ[n]くぅぅぅぅぅぅ[p]すでにロケットの発射準備は完了！[p]一気に月まで[n]飛んで行けぇぇぇい[n]ど～んと、飛んで行け～！[p]後はお前がロケットに[n]乗り込むだけである！[p]…吾輩がどれだけこの日を[n]待ち望んでいた事か！[p]くぅぅぅ[n]涙がちょちょぎれて[n]鼻水すすりでるぅぅぅぅ",
-    "translation": "吾辈已经感动到不行啦[n]呜哇～～～～[p]火箭的发射准备已经完成！[p]一口气[n]飞向月球吧～～！[n]冲啊，飞起来～～！[p]接下来只要你[n]坐上火箭就行了！[p]…吾辈等这一天[n]等了多久啊！[p]呜哇[n]眼泪止不住地流[n]鼻涕都要流出来了～～"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message51",
     "id": "51",
     "text": "お～ま～え～は～[p]ボケナスかぁ～[p]ロケットは[n]完成したっちゅうとろうが！！[p]キィィィィィィィっと来る[p]お前と話しとると[n]脳みそが溶けるわ！[p]ロケットはテクノポリスに[n]あるのぉぉぉ[p]そんな事は世界の常識なのぉ[p]くわ～",
-    "translation": "你～这～个～[p]大蠢猪啊～～！[p]火箭[n]都已经完工了啊！！[p]气死我了[p]跟你说话[n]脑子都要阿巴阿巴了！[p]火箭就在[n]铁克诺都市里啊～～[p]这种事不是常识吗～～"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message52",
     "id": "52",
     "text": "解読成功[p]これはムーンワールドで[n]奇盤と呼ばれている[n]古代の石板です[p]ここにはカクンテ人の[n]慣習言語について記されて[n]いるようです[p]ホメ　　　儀式　ボマーナ　朝　[n]ドマンサ　夜　　テロ　　　食う[n]バーマ　　きのこ",
-    "translation": "解密成功[p]这是月世界中[n]被称为奇盘的[n]古代石板[p]上面似乎记载着[n]卡昆特人的[n]习俗语言[p]霍梅　　　仪式　博马纳　　早晨[n]哆曼萨　　夜晚　特罗　　　进食[n]巴玛　　　蘑菇　　　　　　　"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message53",
     "id": "53",
     "text": "解読成功[p]これはムーンワールドで[n]奇盤と呼ばれている[n]古代の石板です[p]ここにはカクンテ人の[n]色覚言語について記されて[n]いるようです[p]カンタ　赤　ソンホ　黒[n]ポンタ　金　タンパ　白[n]モンタ　緑",
-    "translation": "解密成功[p]这是月世界中[n]被称为奇盘的[n]古代石板[p]上面似乎记载着[n]卡昆特人的[n]色觉语言[p]坎塔　红色　松霍　黑色[n]蓬塔　金色　坦帕　白色[n]蒙塔　绿色　　　　　　"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message54",
     "id": "54",
     "text": "解読成功[p]これはムーンワールドで[n]奇盤と呼ばれている[n]古代の石板です[p]空の天井を飛び超える[n]秘術が記されているようです。[p]しかし、それ以上は[n]解読できません",
-    "translation": "解密成功[p]这是月世界中[n]被称为奇盘的[n]古代石板[p]上面似乎记载着[n]飞越天空的天花板的秘术。[p]但除此之外[n]无法进一步解密"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message55",
     "id": "55",
     "text": "解読成功[p]これはムーンワールドで[n]奇盤と呼ばれている[n]古代の石板です[p]何かを生み出す為の[n]魔方陣のようです[p]しかし、それ以上は[n]解読できません",
-    "translation": "解密成功[p]这是月世界中[n]被称为奇盘的[n]古代石板[p]看起来像是[n]用于创造某物的魔法阵。[p]但除此之外[n]无法进一步解密"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message56",
     "id": "56",
     "text": "解読成功[p]これはムーンワールドで[n]奇盤と呼ばれている[n]古代の石板です[p]何かの隠し場所が[n]記されているようです[p]しかし、それ以上は[n]解読できません",
-    "translation": "解密成功[p]这是月球世界中[n]被称为奇盘的[n]古代石板[p]上面似乎记载着[n]某个隐藏地点。[p]但除此之外[n]无法进一步解密"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message57",
     "id": "57",
     "text": "解読成功[p]これはムーンワールドで[n]奇盤と呼ばれている[n]古代の石板です[p]何かの隠し場所が[n]記されているようです[p]しかし、それ以上は[n]解読できません",
-    "translation": "解密成功[p]这是月球世界中[n]被称为奇盘的[n]古代石板[p]上面似乎记载着[n]某个隐藏地点。[p]但除此之外[n]无法进一步解密"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message58",
     "id": "58",
     "text": "解読不能[p]？？？？？？？？？？",
-    "translation": "解密失败[p]？？？？？？？？？？"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message59",
     "id": "59",
     "text": "解読不能[p]？？？？？？？？？？",
-    "translation": "解密失败[p]？？？？？？？？？？"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message60",
     "id": "60",
     "text": "解読不能[p]？？？？？？？？？？",
-    "translation": "解密失败[p]？？？？？？？？？？"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message61",
     "id": "61",
     "text": "パッパパッパパ～ン！",
-    "translation": "啪帕帕帕帕～砰！"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message62",
     "id": "62",
     "text": "ふん！[p]言っておくが、わしは[n]お前に助けられたなどと[n]思っとらんからなっ！[p]研究のじゃまであ～る[n]きィィィィィィ",
-    "translation": "哼！[p]先说清楚，吾辈可没[n]觉得是被你[n]帮助了！[p]你只是在打扰[n]吾辈的研究而已～～"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message63",
     "id": "63",
     "text": "石には[n]不思議な生き物の絵が[n]描かれている[p]しかし、それ以上の事は[n]何も読みとれない‥",
-    "translation": "石头上[n]画着神秘生物的图案[n][p]但除此之外[n]再也解读不出其他信息‥"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message64",
     "id": "64",
     "text": "‥‥‥‥[p][m]‥[p]吾輩と少し話をしよう[p]愛についてだ[p]愛とは何であるか？[p]この世界の中に[n]愛はあるのだろうか？[p]この世界の外に[n]愛はあるのだろうか？[p]空の天井を越える話をすると[n]誰もが吾輩を笑うのだ[p]しかし、吾輩は[n]空の天井を越えたいのだ[p]空の天井を越える事‥[p]それが吾輩のラブである[p]ふっ‥‥[p]くだらん話をしたな[n]忘れてかまわんぞ",
-    "translation": "‥‥‥‥[p][m]‥[p]跟吾辈聊会儿吧[p]关于爱的话题[p]爱是什么？[p]这个世界上[n]存在爱吗？[p]这个世界之外[n]存在爱吗？[p]每当吾辈说要飞越[n]天空的天花板，所有人都会嘲笑我[p]但吾辈[n]就是想飞越天空的天花板[p]飞越天空天花板这件事‥[p]就是吾辈的爱啊[p]呼‥‥[p]说了些无聊的话[n]忘了也没关系"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message65",
     "id": "65",
     "text": "吾輩の机である‥[n]どきたまえ",
-    "translation": "这是吾辈的桌子‥[n]不准你碰"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
     "label": "message66",
     "id": "66",
     "text": "何だそれは？[p]研究のじゃまであ～る[n]きィィィィィィ",
-    "translation": "那是什么？[p]别打扰我的研究[n]烦死了！"
+    "translation": ""
   },
   {
     "file": "syui_str.c",
     "label": "message00",
     "id": "0",
     "text": "心が豊か、財布も豊か、[n]あなたの人生を豊かにする[n]ヘイガー発明基金[p]これより先は[n]特会員の方のみ[n]御入場いただけます",
-    "translation": "心灵富足，钱包充盈，[n]让你的人生圆满丰盈[n]黑格发明基金[p]前方区域[n]仅限特级会员入场"
+    "translation": ""
   },
   {
     "file": "syui_str.c",
     "label": "message01",
     "id": "1",
     "text": "準会員　　　　１０ネカ[n]正会員　　１０００ネカ[n]特会員　１００００ネカ",
-    "translation": "　准会员　　　　１０才贝[n]正式会员　　１０００才贝[n]特级会员　１００００才贝"
+    "translation": ""
   },
   {
     "file": "syui_str.c",
     "label": "message02",
     "id": "2",
     "text": "まいどありがとう[n]ございました",
-    "translation": "非常感谢您的[n]支持"
+    "translation": ""
   },
   {
     "file": "syui_str.c",
@@ -29145,21 +29145,21 @@
     "label": "message04",
     "id": "4",
     "text": "特会員バッチを[n]お持ちでない方の御入場は[n]ここまでとなっております[p]あしからず",
-    "translation": "未持有特级会员徽章的各位[n]仅可入场至此处[p]敬请谅解"
+    "translation": ""
   },
   {
     "file": "syui_str.c",
     "label": "message05",
     "id": "5",
     "text": "清き心のあなたの募金[n]お待ちしております",
-    "translation": "我们静候拥有纯净心灵的你[n]慷慨解囊"
+    "translation": ""
   },
   {
     "file": "syui_str.c",
     "label": "message06",
     "id": "6",
     "text": "しかたない、募金するか‥",
-    "translation": "没办法，捐款吧‥"
+    "translation": ""
   },
   {
     "file": "syui_str.c",
@@ -29173,98 +29173,98 @@
     "label": "message08",
     "id": "8",
     "text": "　　　　　１ネカ",
-    "translation": "　　　　　１才贝"
+    "translation": ""
   },
   {
     "file": "syui_str.c",
     "label": "message09",
     "id": "9",
     "text": "　　　１００ネカ",
-    "translation": "　　　１００才贝"
+    "translation": ""
   },
   {
     "file": "syui_str.c",
     "label": "message10",
     "id": "10",
     "text": "　　１０００ネカ",
-    "translation": "　　１０００才贝"
+    "translation": ""
   },
   {
     "file": "syui_str.c",
     "label": "message11",
     "id": "11",
     "text": "お金が足りません",
-    "translation": "资金不足"
+    "translation": ""
   },
   {
     "file": "syui_str.c",
     "label": "message12",
     "id": "12",
     "text": "あなた様からの御寄付は[n][v]ネカになります",
-    "translation": "您的捐款金额为[n][v]才贝"
+    "translation": ""
   },
   {
     "file": "syui_str.c",
     "label": "message13",
     "id": "13",
     "text": "おめでとうございます[p]あなた様の御寄付が[n]合計[v]ネカ[n]になりました[p]ヘイガー基金より[n]会員バッチを進呈します[n]お受け取りください",
-    "translation": "恭喜您[p]您的捐款总额[n]已达[v]才贝[n][p]黑格基金[n]为您送上会员徽章[n]请您收下"
+    "translation": ""
   },
   {
     "file": "syui_str.c",
     "label": "message14",
     "id": "14",
     "text": "おめでとうございます[p]あなた様の御寄付が[n]合計[v]ネカ[n]になりました[p]ヘイガー基金より[n]特会員の金バッチを進呈します[n]お受け取りください",
-    "translation": "恭喜您[p]您的捐款总额[n]已达[v]才贝[n][p]黑格基金[n]为您送上特级会员的金徽章[n]请您收下"
+    "translation": ""
   },
   {
     "file": "syui_str.c",
     "label": "message15",
     "id": "15",
     "text": "あなた様からの御寄付は[n][v]ネカ[n]になります",
-    "translation": "您的捐款金额为[n][v]才贝"
+    "translation": ""
   },
   {
     "file": "syui_str.c",
     "label": "message16",
     "id": "16",
     "text": "ようこそ、特会員様",
-    "translation": "欢迎您，特级会员大人"
+    "translation": ""
   },
   {
     "file": "syui_str.c",
     "label": "message17",
     "id": "17",
     "text": "１００００ネカ募金して[n]特会員になろう！",
-    "translation": "捐款１００００才贝[n]成为特级会员吧！"
+    "translation": ""
   },
   {
     "file": "syui_str.c",
     "label": "message18",
     "id": "18",
     "text": "募金箱がいっぱいです",
-    "translation": "捐款箱已装满"
+    "translation": ""
   },
   {
     "file": "syuo_str.c",
     "label": "message00",
     "id": "0",
     "text": "正会員の皆様[n]おはようございます[n]こちらはヘイガー発明基金本部[p]朝の観光案内の時間です[p]あなたの発明、世界の発明[n]心も豊か財布も豊か[n]ヘイガー発明基金にようこそ",
-    "translation": "各位正式会员好[n]这里是黑格发明基金本部[p]现在是日间参观导览时间[p]你的发明，世界的发明[n]心灵富足，钱包充盈[n]欢迎来到黑格发明基金"
+    "translation": ""
   },
   {
     "file": "syuo_str.c",
     "label": "message01",
     "id": "1",
     "text": "ヘイガー発明基金は[n]雲の年３年に[n]設立いたしました[p]それ以来、私どもは日々[n]努力精進を惜しまず発明研究に[n]取り組んでおります",
-    "translation": "黑格发明基金于[n]云历３年[n]正式成立[p]自创立以来，我们始终[n]孜孜不倦地努力精进，致力于[n]各类发明研究"
+    "translation": ""
   },
   {
     "file": "syuo_str.c",
     "label": "message02",
     "id": "2",
     "text": "あなたの募金が世界を救う[p]これからも、よりいっそうの[n]ご協力をお願いいたします",
-    "translation": "您的捐款将拯救世界[p]今后也恳请各位[n]继续鼎力支持"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
