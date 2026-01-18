@@ -900,7 +900,7 @@
     "label": "zukan27",
     "id": "26",
     "text": "【ゆきんこさん】[n]古くからお寺の守り神として親しまれてきた。お経が大好きで、とくに魔除け系を聞くとじっとしていられない。",
-    "translation": "【雪童子】[n]自古便是深受喜爱的寺庙守护神。最爱听念经，特别是听驱魔类的经文，一听见便坐不住。"
+    "translation": "【雪童子】[n]自古便是深受喜爱的寺庙守护神。最爱听念经，特别是驱魔类的经文，一听解决坐不住。"
   },
   {
     "file": "monster.c",
@@ -23552,294 +23552,294 @@
     "label": "message00",
     "id": "0",
     "text": "さあさ、あがんなさい[n]えんりょは[n]のーにーどじゃよ",
-    "translation": "来来来，上来[n]客气啥[n]没必要"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message01",
     "id": "1",
     "text": "風がぶろうした[n]みたいじゃのう",
-    "translation": "瞧着[n]像是刮过狂风似的"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message02",
     "id": "2",
     "text": "屋根の風車がまわると[n]この柱もまわるんじゃよ[n]慣れんうちはうるさいが‥",
-    "translation": "屋顶的风车一转[n]这柱子也跟着转[n]刚开始不习惯是挺吵的‥"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message03",
     "id": "3",
     "text": "長年聞いとるうちに[n]今じゃマヒして[n]気にならなくなったわい",
-    "translation": "听了这么多年[n]现在都麻木了[n]都注意不到了"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message04",
     "id": "4",
     "text": "すりーぷしとっても[n]気がつかんくらいじゃ",
-    "translation": "就算这么睡着[n]也一点儿感觉没有"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message05",
     "id": "5",
     "text": "一人住まいが長いと[n]ろんりーなもんで[n]話し相手が欲しくてのう",
-    "translation": "一个人住久了[n]也难怪那啥，Ｌｏｎｅｌｙ？[n]反正就想找个人说说话"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message06",
     "id": "6",
     "text": "かといって[n]隣の西洋人ふぁみりーとは[n]なじめないんじゃよ",
-    "translation": "可话虽如此[n]我跟隔壁那洋鬼子一家[n]实在合不来"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message07",
     "id": "7",
     "text": "わしは西洋風が大嫌いでな[n]とくに言葉づかいがいかん",
-    "translation": "我最恨西洋那一套[n]尤其是他们说话那调调，真让人受不了"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message08",
     "id": "8",
     "text": "ところが[n]隣のぼいすがまた[n]よくひびくからのう",
-    "translation": "可偏偏[n]隔壁的动静[n]就老往我这边传"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message09",
     "id": "9",
     "text": "このままではわしにまで[n]あの言葉づかいが[n]うつってしまいそうじゃ",
-    "translation": "再这么下去[n]我都要被他们[n]那洋腔怪调带偏了"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message10",
     "id": "10",
     "text": "おぬしは西洋風は好きか？",
-    "translation": "你小子喜欢西洋风吗？"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message11",
     "id": "11",
     "text": "好き",
-    "translation": "喜欢"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message12",
     "id": "12",
     "text": "嫌い",
-    "translation": "讨厌"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message13",
     "id": "13",
     "text": "なぬ！？[n]貴様、西洋かぶれか！",
-    "translation": "什么！？[n]你这小子，崇洋媚外！"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message14",
     "id": "14",
     "text": "わしが嫌いだと[n]言っておるのに[n]貴様は好きだと言うかー！[p]老い先短いジジィが[n]嫌っているのを知ってて[n]わざと好きだと答えるのかーっ",
-    "translation": "老子都明说了讨厌[n]你居然还说喜欢！[p]明知我都半截身子入土了[n]讨厌这玩意儿[n]还故意说喜欢来气我是吧！"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message15",
     "id": "15",
     "text": "なぬ！？[n]貴様、西洋風の格好を[n]しておるではないか！",
-    "translation": "什么！？[n]你小子[n]穿着西洋风的衣服说这话！"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message16",
     "id": "16",
     "text": "やんぐは正直に生きろ！[n]なめてんのか！？[p]それともジジイになんか[n]本当の事は言えねえのか！？[n]何？　ジジイだとぉ！？",
-    "translation": "做人要诚实点！[n]看不起老头是吧！？[p]还是说对着老子[n]连句真话都不敢讲了！？[n]怎么？[n]觉得我老了好欺负？"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message17",
     "id": "17",
     "text": "‥すまん[n]年をとると[n]すぐえきさいとしていかん",
-    "translation": "‥抱歉[n]人一上年纪[n]就容易上火"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message18",
     "id": "18",
     "text": "ところでさっきの話じゃが[n]３人組の妖怪が[n]うろついておる",
-    "translation": "哦，话说回来[n]就是有３个妖怪[n]天天在这附近闲逛呢"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message19",
     "id": "19",
     "text": "ばすに入っておると[n]３人組のとーくぼいすが[n]聞こえてくるんじゃ",
-    "translation": "只要靠近巴士[n]大老远就能听到他们３人的那啥[n]Ｔａｌｋ？"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message20",
     "id": "20",
     "text": "冷蔵庫がどうとか‥[n]タンスがどうとか‥",
-    "translation": "一会儿说冰箱怎么样‥[n]一会儿说衣柜怎么样‥"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message21",
     "id": "21",
     "text": "やつらめきっと[n]まいはうすに忍び込もうと[n]しとるんじゃな",
-    "translation": "那伙人肯定[n]想趁着半夜[n]偷偷溜进这边来"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message22",
     "id": "22",
     "text": "なあに‥このわしもまだ[n]盗っ人に入られるほど[n]モウロクはしておらんぞ",
-    "translation": "别怕‥老子还没老到[n]连小偷都能随便闯进来的地步[n]还没老糊涂呢！"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message23",
     "id": "23",
     "text": "そう思うじゃろ？",
-    "translation": "你觉得是吧？"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message24",
     "id": "24",
     "text": "思う",
-    "translation": "觉得是"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message25",
     "id": "25",
     "text": "思わない",
-    "translation": "不觉得"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message26",
     "id": "26",
     "text": "なぬーっ！？[n]モウロクしとると[n]思うとるのかーっ！！",
-    "translation": "什ー么！？[n]你真觉得[n]老子是老糊涂了！！"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message27",
     "id": "27",
     "text": "きっ、貴様のような若僧に[n]モウロクジジイなどと[n]思われたくないわ！！[p]ああちくしょう！[n]こんなハナったれの若僧に[n]かっ　かっ",
-    "translation": "呸！老子才不想[n]被你这种乳臭未干的小子[n]当成个糊涂老头！！[p]可恶！[n]居然被你这种毛头小子[n]哼　哼"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message28",
     "id": "28",
     "text": "なぬーっ！？[n]モウロクしてないとは[n]思わないのかーっ！？",
-    "translation": "什ー么！？[n]你居然不觉得[n]老子糊涂？"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message29",
     "id": "29",
     "text": "つっ、つまり[n]モウロクジジイだと[n]言いてえんだなこの野郎！[p]わかってんだちきしょう[n]うわっはっはぁー[n]おれはクサレポンコツだー！",
-    "translation": "呸！说白了[n]你就是拐弯抹角[n]讽刺我是个糊涂老头是吧！[p]老子清楚得很[n]哇哈哈哈ー[n]我就是个老不死的！"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message30",
     "id": "30",
     "text": "‥ふうーっ",
-    "translation": "‥呼ー"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message31",
     "id": "31",
     "text": "あまりあんぐりー[n]させんでくれ‥",
-    "translation": "别让我这么上火[n]行不‥"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message32",
     "id": "32",
     "text": "おぬしはバカにするが[n]わしもやんぐだった頃は[n]かなり暴れたもんじゃよ",
-    "translation": "你小子别看不起我[n]老子年轻的时候[n]也是相当能折腾的"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message33",
     "id": "33",
     "text": "そういえば[n]こんな事があってな‥",
-    "translation": "对了[n]以前还发生过这么一档子事‥"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message34",
     "id": "34",
     "text": "‥‥‥‥‥‥‥‥‥[n]‥‥‥‥‥‥‥‥‥[n]‥‥‥‥‥‥‥‥‥",
-    "translation": "‥‥‥‥‥‥‥‥‥[n]‥‥‥‥‥‥‥‥‥[n]‥‥‥‥‥‥‥‥‥"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message35",
     "id": "35",
     "text": "質問に答えねえんだな！？[n]ようしわかった！[n]上等だこんちくしょう！",
-    "translation": "问你话不回答是吧！？[n]行，我知道了！[n]好得很啊，你这混小子！"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message36",
     "id": "36",
     "text": "もう完全にキレたぞオラ！",
-    "translation": "老子现在彻底火大了！"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message37",
     "id": "37",
     "text": "顔も見たくないわ！[n]‥どんな顔かは知らんが！",
-    "translation": "别让老子再看见你脸！[n]‥虽然也不知道你长啥样！"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message38",
     "id": "38",
     "text": "二度と来んな！",
-    "translation": "以后别再来了！"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message39",
     "id": "39",
     "text": "（エレベーター起動）",
-    "translation": "（电梯启动）"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message40",
     "id": "40",
     "text": "コリャーッ！！",
-    "translation": "Ｏｉ！！"
+    "translation": ""
   },
   {
     "file": "jn_str.c",
     "label": "message41",
     "id": "41",
     "text": "[n]「趣味の三味線」",
-    "translation": "[n]「喜爱的三味线」"
+    "translation": ""
   },
   {
     "file": "js_str.c",
@@ -23888,147 +23888,147 @@
     "label": "message06",
     "id": "6",
     "text": "コリャーッ！！",
-    "translation": "Ｏｉ！！"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message07",
     "id": "7",
     "text": "もうすりーぷしとるわい！",
-    "translation": "还让不让人睡了！"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message08",
     "id": "8",
     "text": "んあ！？[n]なんじゃお前は？",
-    "translation": "嗯？[n]你是谁啊？"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message09",
     "id": "9",
     "text": "いきなりびっぐぼいすで[n]そーりーじゃったのう",
-    "translation": "刚刚那么大声[n]实在那啥，Ｓｏｒｒｙ咯"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message10",
     "id": "10",
     "text": "じつは３人組の妖怪が[n]このへんをうろついておる",
-    "translation": "只是附近经常有３个妖怪[n]在这逛来逛去的"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message11",
     "id": "11",
     "text": "そいつらとかんちがいして[n]しもうたんじゃ",
-    "translation": "我把你当成他们[n]误会了"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message12",
     "id": "12",
     "text": "ま、立ち話もなんじゃ[n]まいはうすに入らんか[n]うぇるかむじゃ",
-    "translation": "害，站着说话也不是事儿[n]要不要进屋坐坐[n]喝杯温水？"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message13",
     "id": "13",
     "text": "ああ、それと[n]ひとつ言っとくが‥",
-    "translation": "对了[n]还有句丑话跟你说在前‥"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message14",
     "id": "14",
     "text": "どあーをのっくするのは[n]やめてくれ[n]西洋風のしきたりは禁止じゃ！",
-    "translation": "别在这儿搞什么敲门那套[n]洋人的规矩在这儿不准用！"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message15",
     "id": "15",
     "text": "[n]帰れ！！",
-    "translation": "[n]滚回去！！"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message16",
     "id": "16",
     "text": "[n]チャンス！",
-    "translation": "[n]机会来了！"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message17",
     "id": "17",
     "text": "[n]‥‥ヒソヒソ‥",
-    "translation": "[n]‥‥偷偷摸摸‥"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message18",
     "id": "18",
     "text": "‥では、エレベーターの[n]起動方法は‥‥",
-    "translation": "‥那么，电梯的[n]启动方法是‥‥"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message19",
     "id": "19",
     "text": "‥レイタンレイレイタン[n]という事で‥",
-    "translation": "‥念叨雷谭雷雷谭[n]就行了‥"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message20",
     "id": "20",
     "text": "[n]‥‥りょうかいー",
-    "translation": "[n]‥‥明白ー"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message21",
     "id": "21",
     "text": "‥‥ちゃんと[n]おぼえなさいよ！",
-    "translation": "‥‥给我好好[n]记住了！"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message22",
     "id": "22",
     "text": "[n]レイタンレイレイタンよ！",
-    "translation": "[n]是雷谭雷雷谭！"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message23",
     "id": "23",
     "text": "分かっている[n]確認しただけだ",
-    "translation": "我知道[n]只是确认一下"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message24",
     "id": "24",
     "text": "[n]‥‥りょうかーい‥",
-    "translation": "[n]‥‥明白ー‥"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message25",
     "id": "25",
     "text": "おん　あきゃぼ　べいしゃろ[n]のう　そわか　はらばらりた[n]ぼうしじった　ぼだはだみや[p][n]悪霊退散！",
-    "translation": "嗡　阿伽波　贝沙罗[n]喃　娑婆迦　诃罗跋罗利怛[n]菩提尸怛　波达诃达弥耶[p][n]恶灵退散！"
+    "translation": ""
   },
   {
     "file": "js_str.c",
     "label": "message26",
     "id": "26",
     "text": "なに聞かすんじゃコリャー！",
-    "translation": "你在那儿偷听啥呢Ｏｉ！"
+    "translation": ""
   },
   {
     "file": "js_str.c",
@@ -38112,7 +38112,7 @@
     "label": "message43",
     "id": "43",
     "text": "（あちち‥）",
-    "translation": "（烫烫烫‥）"
+    "translation": "（呀，疼‥）"
   },
   {
     "file": "un1_str.c",
@@ -38756,14 +38756,14 @@
     "label": "message44",
     "id": "44",
     "text": "ダイアハ　ペロゴンヲ[n]オウチノナカデ[n]カイタガッテルト　オモウノ[p]デモ　オソウジガ[n]タイヘンデショ？[p]ダカラネ[n]コノ　ヌイグルミデ[n]ゴマカシチャウノ",
-    "translation": "我觉得黛娅肯定[n]想把佩罗贡[n]养在家里[p]可是打扫起来[n]多麻烦呀？[p]所以[n]我才在做这个玩偶[n]至少能分散她点注意力"
+    "translation": "我觉得黛娅肯定[n]想把佩罗贡[n]养在家里[p]可是打扫起来[n]多麻烦呀？[p]所以[n]我才做了这个玩偶[n]至少能分散她点注意力"
   },
   {
     "file": "un3_str.c",
     "label": "message45",
     "id": "45",
     "text": "ダイアハ　ペロゴンヲ[n]オウチノナカデ[n]カイタガッテルト　オモウノ[p]デモ　オソウジガ[n]タイヘンデショ？[p]ダカラネ[n]コノ　ヌイグルミデ[n]ゴマカシチャウノ",
-    "translation": "我觉得黛娅肯定[n]想把佩罗贡[n]养在家里[p]可是打扫起来[n]多麻烦呀？[p]所以[n]我才在做这个玩偶[n]至少能分散她点注意力"
+    "translation": "我觉得黛娅肯定[n]想把佩罗贡[n]养在家里[p]可是打扫起来[n]多麻烦呀？[p]所以[n]我才做了这个玩偶[n]至少能分散她点注意力"
   },
   {
     "file": "un3_str.c",
