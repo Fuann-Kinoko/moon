@@ -235,7 +235,7 @@
     "label": "message33",
     "id": "33",
     "text": "リーマンの[n]携帯電話アンケート達成",
-    "translation": "对班人的手机调查问卷[n]完成了"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -249,7 +249,7 @@
     "label": "message35",
     "id": "35",
     "text": "レディに気づかせましたね",
-    "translation": "让科技女士察觉到她的秘密"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -263,7 +263,7 @@
     "label": "message37",
     "id": "37",
     "text": "ジンギスカン最高レベルクリアー",
-    "translation": "成功通关了成吉思汗最高难度"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -305,21 +305,21 @@
     "label": "message43",
     "id": "43",
     "text": "ロボ町長のラブですね",
-    "translation": "机器人镇长的爱"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message44",
     "id": "44",
     "text": "サイケの夢がかないましたね",
-    "translation": "实现了赛克的梦想"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message45",
     "id": "45",
     "text": "歌子のような妻が[n]ガンコな職人を[n]陰で支えているのです",
-    "translation": "原来是像歌子这样的妻子[n]一直支持着她顽固的职人丈夫"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -333,7 +333,7 @@
     "label": "message47",
     "id": "47",
     "text": "ロビのラブは鋼鉄のラブ",
-    "translation": "罗比的爱是钢铁般的爱"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -2678,7 +2678,7 @@
     "label": "message33",
     "id": "33",
     "text": "全部ノ　リーマンガ[n]大集合スル時ガ狙イ目[n]チカラニナッテアゲタマエ",
-    "translation": "全员班人，，，[n]全体集合的时刻，，，[n]都来出份力吧，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
@@ -2692,7 +2692,7 @@
     "label": "message35",
     "id": "35",
     "text": "踊リ疲レタ　レディ‥[n]ロボ町長ガ　彼女ノ秘密ヲ[n]ＶＩＰルームデ　立チ話",
-    "translation": "跳舞跳累了的女士，，，[n]机器人镇长在ＶＩＰ房里，，，[n]聊她的秘密，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
@@ -2748,14 +2748,14 @@
     "label": "message43",
     "id": "43",
     "text": "ロボ町長ト　リーマン[n]ＶＩＰルームデ話シテル[n][z2]・[z4]・[z6]",
-    "translation": "机器人镇长和班人，，，[n]在ＶＩＰ房聊天，，，[n][z2]・[z4]・[z6]，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message44",
     "id": "44",
     "text": "サイケノ夢ハ[n]ライブノ成功ナンダッテ",
-    "translation": "据说赛克的梦想，，，[n]就是Ｌｉｖｅ成功，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
@@ -2776,7 +2776,7 @@
     "label": "message47",
     "id": "47",
     "text": "ロビ　ハ[n]充電シナイト動ケナイ[n]ロボットダカラ",
-    "translation": "罗比这个机器人，，，[n]不充电就无法行动，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
@@ -31714,168 +31714,168 @@
     "label": "message01",
     "id": "1",
     "text": "あなた、人間じゃないわね。[n]・・私は、レディ・テクノ",
-    "translation": "你看起来不是人类呢。[n]・・你好，我是科技女士"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
     "label": "message02",
     "id": "2",
     "text": "うんざりだわ[n]あの機械サラリーマン",
-    "translation": "真讨厌那些[n]机械班人"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
     "label": "message03",
     "id": "3",
     "text": "別に用はないんでしょ。",
-    "translation": "有什么事么？"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
     "label": "message04",
     "id": "4",
     "text": "これからはロボットの時代よ",
-    "translation": "今后是机器人的时代哦"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
     "label": "message05",
     "id": "5",
     "text": "私、どうしたのかしら？",
-    "translation": "我、刚刚怎么了？"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
     "label": "message06",
     "id": "6",
     "text": "ショートしたんだよ",
-    "translation": "短路了？"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
     "label": "message07",
     "id": "7",
     "text": "わからないよ",
-    "translation": "我不知道"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
     "label": "message08",
     "id": "8",
     "text": "ワタシ…",
-    "translation": "我…"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
     "label": "message09",
     "id": "9",
     "text": "音楽と[n]踊りが好きよ…",
-    "translation": "我喜欢音乐[n]和跳舞…"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
     "label": "message10",
     "id": "10",
     "text": "踊ってると[n]アタマの中が白くなって[p]体の奥から[n]エネルギーが満ちてくるの",
-    "translation": "跳舞的时候[n]总感觉脑袋一片空白[p]这时才能感到，从身体深处[n]涌出的满满能量"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
     "label": "message11",
     "id": "11",
     "text": "あの感じが好きで[n]クラブにはよく行った…",
-    "translation": "因为喜欢那种感觉[n]所以我以前经常去俱乐部…"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
     "label": "message12",
     "id": "12",
     "text": "でもやっと分かったわ[p]ロボ町長、ロビ、リーマン…[p]みんなチャージしないと[n]バッテリー切れちゃって[n]ダサいと思ってたけど",
-    "translation": "不过我终于明白了[p]机器人镇长、罗比、班人们…[p]我以前都觉得它们太逊了[n]大家都得充电[n]不然电池就会耗尽"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
     "label": "message13",
     "id": "13",
     "text": "ワタシもおんなじね[p]ワタシは[n]踊りでチャージするタイプの[n]ロボットなんでしょ？",
-    "translation": "其实我也是一样的吧？[p]我就是那种[n]靠跳舞充电的[n]机器人吧？"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
     "label": "message14",
     "id": "14",
     "text": "そうかも知れない",
-    "translation": "也许是吧"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
     "label": "message15",
     "id": "15",
     "text": "ちがうと思う",
-    "translation": "我觉得不是"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
     "label": "message16",
     "id": "16",
     "text": "ほらこれ",
-    "translation": "你看这个"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
     "label": "message17",
     "id": "17",
     "text": "このタトゥー[n]テクノっぽくて[n]気に入ってるんだけど[p]彫った覚えがないのよ",
-    "translation": "这个纹身[n]很有科技感[n]我还挺喜欢的[p]但我完全不记得什么时候纹的"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
     "label": "message18",
     "id": "18",
     "text": "なに赤くなってるの？[n]ちゃんと[n]こっち来て見てよ",
-    "translation": "你为什么脸红啊？[n]快[n]过来看一下嘛"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
     "label": "message19",
     "id": "19",
     "text": "多分これ[n]ワタシを創った人の[n]サインか何かなのよ…",
-    "translation": "这大概是[n]创造我的人[n]留下的签名之类的吧…"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
     "label": "message20",
     "id": "20",
     "text": "でも平気[p]ワタシって[n]気持ちの切り替えが早いの…[p]っていうか[n]処理スピードが[n]早いんだろうけど",
-    "translation": "不过没关系的[p]我[n]心情转换得很快…[p]或者说[n]我处理器的速度[n]本来就很快吧"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
     "label": "message21",
     "id": "21",
     "text": "だって[n]クヨクヨしても[n]始まらないでしょ[p]気持ちよく踊ってれば[n]生きていけるんだもん[p]わりと幸せかもね！",
-    "translation": "因为[n]其实就算一直闷闷不乐[n]对我也没有好处啊[p]只要开开心心跳舞[n]就能继续活下去[p]这样的人生也不差呢！"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
     "label": "message22",
     "id": "22",
     "text": "さよなら",
-    "translation": "再见"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
     "label": "message23",
     "id": "23",
     "text": "電源を入れますか？",
-    "translation": "要打开电源吗？"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
     "label": "message24",
     "id": "24",
     "text": "電源を切りますか？",
-    "translation": "要关闭电源吗？"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
@@ -31896,7 +31896,7 @@
     "label": "message27",
     "id": "27",
     "text": "[n][n]入力された番号はこの部屋です。",
-    "translation": "[n][n]输入编号对应的是此房间。"
+    "translation": ""
   },
   {
     "file": "livi_str.c",
