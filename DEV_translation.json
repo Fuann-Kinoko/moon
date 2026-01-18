@@ -2846,7 +2846,7 @@
     "label": "message57",
     "id": "57",
     "text": "[n]エー　当サービスハ‥[p]マダ地上ニ残ッテイル[n]「ラブ」ノ中カラ[n]テキトーニ　ヒトツ選ビ[p]ソノアリカノ　ヒントヲ[n]オ教エスルモノデス[p]ナオ　ワタクシ[n]動物ハ大嫌イナノデ[n]「キャッチ」ノラブハ除キマス",
-    "translation": "[n]咳咳ー　本服务呢‥[p]就是从还残留在地面上的[n]那些「爱」里面[n]随便挑出一个[p]然后把[n]它的解谜方法[n]告诉你[p]另外，鄙人阿达[n]生平最讨厌动物[n]所以「捕获」相关的一概排除在外"
+    "translation": "[n]咳咳ー　本服务呢‥[p]就是从还残留在地面上的[n]那些「爱」里面[n]随便挑出一个[p]然后把[n]它的解谜方法[n]告诉你啦[p]另外，鄙人阿达[n]生平最讨厌动物[n]所以「捕获」相关的一概排除在外"
   },
   {
     "file": "aji_str.c",
@@ -9083,7 +9083,7 @@
     "label": "message00",
     "id": "0",
     "text": "ＢＡＲ　ＷＡＮＤＡ[n]夜間のみ営業",
-    "translation": "ＢＡＲ　ＷＡＮＤＡ[n]仅夜间营业"
+    "translation": ""
   },
   {
     "file": "fnsi_str_cat_op.c",
@@ -10238,217 +10238,217 @@
     "label": "message02",
     "id": "2",
     "text": "ムシャ、ムシャ、ムシャ、",
-    "translation": "ムシャ、ムシャ、ムシャ、"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message03",
     "id": "3",
     "text": "カクンテ！",
-    "translation": "卡昆特！"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message04",
     "id": "4",
     "text": "カクンテ！カクンテ！",
-    "translation": "卡昆特！卡昆特！"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message05",
     "id": "5",
     "text": "カクンテ　コクンテ",
-    "translation": "卡昆特　库昆特"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message06",
     "id": "6",
     "text": "ドマーナ　ポッコッポッコ[n]ポンテポンテ　カクンテ！",
-    "translation": "哆玛娜　啵叩叩啵叩[n]嘭忒嘭忒　卡昆特！"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message07",
     "id": "7",
     "text": "オマエ　カクンテ　タスケタ[n]オマエ　イイコトシタ　オモウ",
-    "translation": "你　是卡昆特　救了我们[n]你　做了件好事　我们觉得"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message08",
     "id": "8",
     "text": "スポーレ　カクンテ[n]カポーレ　カクンテ",
-    "translation": "斯波莱　卡昆特[n]卡波莱　卡昆特"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message09",
     "id": "9",
     "text": "ガシャンガシャン　音ナル[n]デカクンテ　キタ",
-    "translation": "咔嚓咔嚓　有响声[n]大卡昆特　来了"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message10",
     "id": "10",
     "text": "ユビカラ　カミナリ　デタ[n]ソレキリ　トットテルリ[n]ウゴカナクナッタ",
-    "translation": "指尖出现　闪电[n]就一瞬间[n]托托特鲁　不动了"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message11",
     "id": "11",
     "text": "オマエタチノ　コトバ[n]スコシ　オボエタ",
-    "translation": "你们的　语言[n]我稍微　记住了一点"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message12",
     "id": "12",
     "text": "オマエモ　スコシ[n]カクンテノ　コトバ[n]オボエル　イイ　オモウ",
-    "translation": "我觉得　你也可以[n]记一点[n]卡昆特的　语言"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message13",
     "id": "13",
     "text": "カクンテ　友達イウ意味　[n]オマエ　カクンテ",
-    "translation": "卡昆特　是朋友的意思[n]你　就是卡昆特"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message14",
     "id": "14",
     "text": "デカクンテ　カタナ[n]フリマワス[n]アブナイ　オモウ",
-    "translation": "大卡昆特　拿着刀[n]挥舞挥舞[n]我觉得　太危险了"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message15",
     "id": "15",
     "text": "トットテルリ[n]ウゴカナクナッタ…[n]トテモ　カナシイコト",
-    "translation": "托托特鲁[n]动弹不得了…[n]真是件　难过事情"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message16",
     "id": "16",
     "text": "スートラバーマ　トナ　ソンホ[n]クルンテバーマ　トナ　カンタ",
-    "translation": "苏特拉巴玛　多纳　松霍[n]库伦泰巴玛　多纳　坎塔"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message17",
     "id": "17",
     "text": "コクンテバーマ　トナ　ポンタ[n]ルリンパバーマ　トナ　モンタ",
-    "translation": "库昆特巴玛　多纳　蓬塔[n]卢林帕巴玛　多纳　蒙塔"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message18",
     "id": "18",
     "text": "ドマンサ　トットテルリ[n]ポイポイチャクンテ[n]ホメ　バーマ",
-    "translation": "哆曼萨　托托特鲁[n]啵咿啵咿恰昆特[n]霍梅　巴玛"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message19",
     "id": "19",
     "text": "スートラ　コクンテ　[n]クルンテ　ルリンパ　[n]パランカ　テロテロ",
-    "translation": "苏特拉　库昆特[n]库伦泰　卢林帕[n]帕兰卡　太罗太罗"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message20",
     "id": "20",
     "text": "ポイポイチャクンテ…[n]トットテルリ…",
-    "translation": "啵咿啵咿恰昆特…[n]托托特鲁…"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message21",
     "id": "21",
     "text": "オマエ　イッショニ[n]復活ノ儀式　スルカ？",
-    "translation": "你　要不要和我们一起[n]举行　复活的仪式？"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message22",
     "id": "22",
     "text": "カクンテ？",
-    "translation": "卡昆特？"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message23",
     "id": "23",
     "text": "カクンテ！",
-    "translation": "卡昆特！"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message24",
     "id": "24",
     "text": "デカクンテ…",
-    "translation": "大卡昆特…"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message25",
     "id": "25",
     "text": "カクンテ　カクンテ　",
-    "translation": "卡昆特　卡昆特"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message26",
     "id": "26",
     "text": "ポイポイ　チャクンテ[n]トットテ～ルリ",
-    "translation": "啵咿啵咿　恰昆特[n]托托特～鲁"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message27",
     "id": "27",
     "text": "テ～ルリ　テ～ルリ",
-    "translation": "特～鲁　特～鲁"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message28",
     "id": "28",
     "text": "バーマ",
-    "translation": "巴玛"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message29",
     "id": "29",
     "text": "ストートラ",
-    "translation": "斯托特拉"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message30",
     "id": "30",
     "text": "コクンテ",
-    "translation": "库昆特"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message31",
     "id": "31",
     "text": "クルンテ",
-    "translation": "库伦特"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message32",
     "id": "32",
     "text": "ルリンパ",
-    "translation": "卢林帕"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
@@ -10462,14 +10462,14 @@
     "label": "message34",
     "id": "34",
     "text": "トットテルリ　マダ　ダメ[n]ココロ　バラバラ[n]散ッテシマッタ",
-    "translation": "托托特鲁　还不行[n]心　碎了碎了[n]散落一地了"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message35",
     "id": "35",
     "text": "オマエ　カクンテ[n]オマエ　アツメル[n]カクンテ？",
-    "translation": "你　卡昆特[n]你来　把碎片收集起来[n]卡昆特？"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
@@ -10483,28 +10483,28 @@
     "label": "message37",
     "id": "37",
     "text": "コレデ　イイ[n]トットテルリ　ココロ[n]ミンナアツマッタ",
-    "translation": "这样就　好啦[n]托托特鲁的　心[n]全部都　集齐了"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message38",
     "id": "38",
     "text": "ウンチャラ　ケッチャラ",
-    "translation": "唔锵啦　咔锵啦"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message39",
     "id": "39",
     "text": "ウー　ヤー　サー",
-    "translation": "呜ー　呀ー　萨ー"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message40",
     "id": "40",
     "text": "トットテルリ[n]神様ノ国ニ[n]帰ッテシマッタ…",
-    "translation": "托托特鲁[n]回到了[n]神明的国度…"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
@@ -10525,21 +10525,21 @@
     "label": "message43",
     "id": "43",
     "text": "オマエ　キライ！[n]オマエ　デカクンテ！",
-    "translation": "你　讨厌！[n]你　大卡昆特！"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message44",
     "id": "44",
     "text": "オマエ　イイヤツ！",
-    "translation": "你　好人！"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message45",
     "id": "45",
     "text": "ハヤク　アツメテコイ！",
-    "translation": "快点　碎片收集过来！"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
@@ -10553,322 +10553,322 @@
     "label": "message47",
     "id": "47",
     "text": "オマエ　イイコト[n]シタ　オモウ",
-    "translation": "你　做了好事[n]我　觉得"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message48",
     "id": "48",
     "text": "ダカラ　カクンテノ　[n]ヒミツノバショ　オシエテヤル",
-    "translation": "所以[n]卡昆特的　秘密基地[n]告诉你"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message49",
     "id": "49",
     "text": "アリガタク　オモエ",
-    "translation": "谢谢我们吧"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message50",
     "id": "50",
     "text": "コッチコイ！",
-    "translation": "这边来！"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message51",
     "id": "51",
     "text": "ウンチャラ[n]ケッチャラ",
-    "translation": "唔锵啦[n]咔锵啦"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message52",
     "id": "52",
     "text": "クカーッ！",
-    "translation": "咕咔ー！"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message53",
     "id": "53",
     "text": "カミサマ　オムカエキタ[n]ソラノ国ニ　カエッテシマッタ[n]トテモ　カナシイ　コト",
-    "translation": "神明　来接它了[n]它回到了　天空的国度[n]真是件　难过事"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message54",
     "id": "54",
     "text": "クーカク！",
-    "translation": "咕咔咕！"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message55",
     "id": "55",
     "text": "クーカク！",
-    "translation": "咕咔咕！"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message56",
     "id": "56",
     "text": "クーカク！",
-    "translation": "咕咔咕！"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message57",
     "id": "57",
     "text": "クーカク！",
-    "translation": "咕咔咕！"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message58",
     "id": "58",
     "text": "クーカク！",
-    "translation": "咕咔咕！"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message59",
     "id": "59",
     "text": "オドロイタ　コト　カクンテ語デ[n]クーカク　イウ",
-    "translation": "卡昆特语里[n]吓了一跳[n]就叫做　咕咔咕"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message60",
     "id": "60",
     "text": "この幻想キノコの森は[n]全ての次元とつながる[n]多次元空間じゃ",
-    "translation": "这片幻想蘑菇森林[n]是连接着所有次元的[n]多元空间"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message61",
     "id": "61",
     "text": "カクンテ人は[n]キノコから出る胞子を食って[n]生きとる",
-    "translation": "卡昆特人[n]一直是靠吃蘑菇散发的孢子[n]延续至今"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message62",
     "id": "62",
     "text": "知っとるか？",
-    "translation": "你知道吗？"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message63",
     "id": "63",
     "text": "臆病な奴らだが[n]なかなか学ぶべき事も多い",
-    "translation": "这群家伙虽然胆小[n]但身上值得学习的地方也不少"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message64",
     "id": "64",
     "text": "友達になりたいなら[n]親切にしてやる事だな",
-    "translation": "想和他们交朋友的话[n]就要好好善待他们啊"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message65",
     "id": "65",
     "text": "よかったな[n]おまえもカクンテの仲間として[n]認められたんじゃな",
-    "translation": "太好了啊[n]你也被它们认可[n]成为卡昆特的伙伴了"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message66",
     "id": "66",
     "text": "トットテルリがいなくなっても[n]カクンテ人達は[n]そんな悲しんでおらんよ",
-    "translation": "就算托托特鲁不在了[n]卡昆特人们[n]也不会一直沉浸在悲伤里"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message67",
     "id": "67",
     "text": "全ての場所は[n]六次元空間を超えた所で[n]つながっておるからな",
-    "translation": "因为所有的地方[n]都在超越六次元空间的层面上[n]相互连接着"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message68",
     "id": "68",
     "text": "オマエが別の世界から[n]来たという事はすぐに分かったぞ",
-    "translation": "我一眼就看出来[n]你是从别的世界来的"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message69",
     "id": "69",
     "text": "そんなに元の世界に帰りたいか？",
-    "translation": "你就这么想回到原来的世界吗？"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message70",
     "id": "70",
     "text": "灰色の雨がふる街…[n]鉄のカタマリが走る道…[n]水の流れない淀んだ世界…",
-    "translation": "下着灰色雨水的街道…[n]铁家伙轰隆驶过的道路…[n]水流停滞，毫无生机的世界…"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message71",
     "id": "71",
     "text": "絵のでる箱の前に座って[n]眠くなるまで遊ぶ…[n]",
-    "translation": "坐在会显示图画的箱子前[n]玩到犯困为止…[n]"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message72",
     "id": "72",
     "text": "……まあ[n]好きなように[n]生きればいいさ",
-    "translation": "……算了[n]各自有各自的活法[n]你愿意就行"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message73",
     "id": "73",
     "text": "オマエの住む三次元の世界は[n]時間の活力と空間の活力で[n]なりたっておる",
-    "translation": "你所居住的三维世界[n]是由时间的活力[n]和空间的活力构成的"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message74",
     "id": "74",
     "text": "変わろうとする力[n]変わりたくないという力[n]それぞれが争っとる世界じゃな",
-    "translation": "是一个渴望改变的力量[n]和抗拒改变的力量[n]一直在相互抗衡的世界"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message75",
     "id": "75",
     "text": "この世界にも[n]争いの好きな者はおるよ",
-    "translation": "就算是在这个世界[n]也有爱挑起纷争的家伙哦"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message76",
     "id": "76",
     "text": "愛とはなにかしっとるか？",
-    "translation": "你知道爱是什么吗？"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message77",
     "id": "77",
     "text": "それは、わしにも分からんよ[n]もし知っていたら教えておくれ",
-    "translation": "这件事，我也不知道[n]倒是你知道的话还请告诉我"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message78",
     "id": "78",
     "text": "ただ、こういう話をしとると[n]いつも酒場のワンダの事を[n]思い出すんじゃよ…",
-    "translation": "只是，每次聊起这个话题[n]我总会想起[n]酒馆里的旺达…"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message79",
     "id": "79",
     "text": "わしもおまえも[n]さまよっとる…",
-    "translation": "不管是我，还是你[n]都是在四处漂泊啊…"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message80",
     "id": "80",
     "text": "…愛を求めてさまよう[n]旅人じゃ[n]ガッハッハッハッハッハ",
-    "translation": "…都是为了追寻爱[n]而流浪的旅人啊[n]哈啊啊哈哈哈哈哈"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message81",
     "id": "81",
     "text": "わしの体は拡散するんじゃ[n]だから同じ所にとどまっておれん",
-    "translation": "我的身体正在慢慢消散[n]所以没办法一直待在同一个地方"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message82",
     "id": "82",
     "text": "わしは夢と現実のはざまで[n]泳いどる[n]これからもずっとじゃ…",
-    "translation": "我游弋在[n]梦境与现实的夹缝之间[n]今后也会一直这样…"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message83",
     "id": "83",
     "text": "現世に未練がないと言えば[n]嘘になるがな",
-    "translation": "要说我对现世毫无留恋[n]那肯定是谎话"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message84",
     "id": "84",
     "text": "ほれ、ここで耳をすましていれば[n]いろいろな世界から[n]歌が聞こえてくる",
-    "translation": "你听，只要在这里静下心来[n]就能听到[n]来自各个世界的歌声"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message85",
     "id": "85",
     "text": "どうじゃ？[n]聞こえるか？",
-    "translation": "怎么样？[n]听到了吗？"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message86",
     "id": "86",
     "text": "色々な物が[n]死んでは生まれ[n]生まれては死ぬ",
-    "translation": "世间万物[n]逝去又新生[n]新生又逝去"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message87",
     "id": "87",
     "text": "あちらで死ぬと[n]こちらで生まれるんじゃよ",
-    "translation": "在那边的世界逝去[n]就会在这边的世界新生"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message88",
     "id": "88",
     "text": "こちらで死ぬと[n]あちらで生まれるんじゃよ",
-    "translation": "在这边的世界逝去[n]就会在那边的世界新生"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message89",
     "id": "89",
     "text": "そして、わしは[n]あちらの世界とこちらの世界を[n]フラフラしとる",
-    "translation": "而我[n]就在那边的世界和这边的世界之间[n]四处游荡"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message90",
     "id": "90",
     "text": "あちらの世界？[n]空の上にあるんじゃ",
-    "translation": "那边的世界？[n]就在天空的彼方"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message91",
     "id": "91",
     "text": "美しい女王様がおったぞ",
-    "translation": "那里的女王陛下可漂亮了"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message92",
     "id": "92",
     "text": "モースト　ビューチフル[n]イン　マイ　ライフじゃった",
-    "translation": "是我这辈子见过最美的…"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
@@ -10882,42 +10882,42 @@
     "label": "message94",
     "id": "94",
     "text": "わざわざ届けてくれたのか？",
-    "translation": "是特意为我送过来的吗？"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message95",
     "id": "95",
     "text": "何も言わんでいい[n]わかっとるよ",
-    "translation": "不用说[n]我明白的"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message96",
     "id": "96",
     "text": "本当に大事な物が分かった時には[n]すでに遅かったという事か…",
-    "translation": "人总是在为时已晚之时[n]才认清真正珍视之物吗…"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message97",
     "id": "97",
     "text": "人生にはよくある話じゃな…[p]ワンダにはワンダの人生があり[n]ワシにはワシの人生がある[p]たしかに指輪は受け取った[p]グッバイ　マイ　ラヴァーじゃ[p]涙の数だけ人は大きくなるんじゃ[p]人生、七転び八起きじゃ[p]恋に終わりはつきものじゃ[p]うう[p]ワンダああ",
-    "translation": "这在人生里也是常有的事啊…[p]旺达有旺达的人生[n]我有我的旅程[p]戒指我就收下了[p]再见，我的Ｌｏｖｅｒ[p]人总是要流过眼泪[n]才能真正成长啊[p]人生本就是七跌八起[p]爱情也终究会有落幕的一天[p]唉[p]旺达啊"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message98",
     "id": "98",
     "text": "そうそう[n]それを研究しとるんじゃ[p]カクンテ人達は[n]そいつをバーマと言いよるわい[p]カクンテ人が病に倒れると[n]バーマを食うて癒すんじゃ[p]むろん、バーマとは[n]キノコの事じゃが「夢の浮き輪」[n]という意味もあるんじゃよ[p]なぜ「夢の浮き輪」が[n]カクンテ人を癒すのかは[n]謎じゃ…",
-    "translation": "对对[n]我正在研究这个呢[p]卡昆特人把这东西叫做巴玛[p]只要有族人病倒[n]吃了巴玛就能痊愈[p]当然啦，巴玛其实就是蘑菇[n]但它还有「梦之浮舟」的意思[p]至于为什么「梦之浮舟」[n]能治愈卡昆特人[n]至今还是个谜…"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message99",
     "id": "99",
     "text": "バーマ！",
-    "translation": "巴玛！"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
@@ -10980,84 +10980,84 @@
     "label": "message108",
     "id": "108",
     "text": "いつもより湿気が多くて[n]なんだか[n]嫌な感じでした…",
-    "translation": "今天的湿气比往常重多了[n]总觉得心里[n]闷闷的不太舒服…"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message109",
     "id": "109",
     "text": "ワタシは[n]幻覚キノコの胞子をよけながら",
-    "translation": "我一边躲闪着[n]幻觉蘑菇飘散的孢子"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message110",
     "id": "110",
     "text": "奥へ　奥へと進みました",
-    "translation": "一步步朝着森林深处走去"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message111",
     "id": "111",
     "text": "しかしキノコは見つかりません",
-    "translation": "可我始终没能找到想要的蘑菇"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message112",
     "id": "112",
     "text": "しかたなく",
-    "translation": "没办法"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message113",
     "id": "113",
     "text": "あきらめて[n]帰ろうと思ったときでした",
-    "translation": "就在我心灰意冷[n]准备转身回去的时候"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message114",
     "id": "114",
     "text": "おどろいたことに…[p]黄金に輝くキノコが[n]てくてく[n]歩いてきたのです",
-    "translation": "意想不到的是…[p]一朵金灿灿的蘑菇[n]竟慢悠悠地[n]朝我走了过来"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message115",
     "id": "115",
     "text": "ワタシは慎重に[n]そのキノコを手に入れ[n]出口へ向かいました",
-    "translation": "我小心翼翼地[n]将那朵蘑菇捧在手里[n]朝着出口的方向走去"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message116",
     "id": "116",
     "text": "するとフローレンスさんが[n]キノコ鍋をつついていました[p]フローレンスさんというのは[n]キノコ好きの[n]かなりラフな方です",
-    "translation": "结果就看到佛罗伦斯先生[n]正用勺子搅着一锅蘑菇汤[p]这位先生[n]可是个十足的蘑菇爱好者[n]性格也随性得很"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message117",
     "id": "117",
     "text": "そしてワタシに言うのです",
-    "translation": "接着他便开口对我说道"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message118",
     "id": "118",
     "text": "おやケンジ…[n]今日も食材集めかの？",
-    "translation": "哎呀，是健司啊…[n]今天又来采食材了？"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message119",
     "id": "119",
     "text": "なにかいいものが[n]見つかったかい？",
-    "translation": "有没有[n]找到什么好东西呀？"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
@@ -11071,42 +11071,42 @@
     "label": "message121",
     "id": "121",
     "text": "今日はこれを見つけました",
-    "translation": "我今天找到了这个"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message122",
     "id": "122",
     "text": "こっ！[n]これはまさしく[n]幻のゴールデンマッシュ！！",
-    "translation": "什！[n]这、这正是[n]传说中的黄金菇啊！！"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message123",
     "id": "123",
     "text": "頼む[p]すまぬ[p]おねがいじゃ！[p]このキノコ…[n]ワシにくれんか？",
-    "translation": "拜托了[p]不好意思[p]求你了！[p]这朵蘑菇…[n]能不能送给我啊？"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message124",
     "id": "124",
     "text": "あ…　いいですよ[n]どうぞ",
-    "translation": "啊…　可以的哦[n]请拿去吧"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message125",
     "id": "125",
     "text": "うひょ～っ[n]シビレるくらい[n]幸せじゃ～",
-    "translation": "耶～～[n]我太幸福啦～"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
     "label": "message126",
     "id": "126",
     "text": "するとフローレンスさんは[n]そのキノコをパクッと[n]食べてしまったのです",
-    "translation": "话音刚落[n]佛罗伦斯先生就咔嚓一口[n]把那朵蘑菇给吃掉了"
+    "translation": ""
   },
   {
     "file": "dj_str.c",
@@ -21389,14 +21389,14 @@
     "label": "message09",
     "id": "9",
     "text": "ありがとう[p]おいしそうなクッキーだ",
-    "translation": "谢谢你[p]这饼干看着够好吃的"
+    "translation": "谢谢你[p]这饼干看着好好吃"
   },
   {
     "file": "hors_str.c",
     "label": "message10",
     "id": "10",
     "text": "おいしかった…[p]なんだか満ち足りた気分だよ[n]それじゃね",
-    "translation": "真好吃呀…[p]感觉浑身都满足了[n]那就这样"
+    "translation": "真好吃呀…[p]感觉浑身都满足了[n]那我走啦"
   },
   {
     "file": "hors_str.c",
@@ -21473,7 +21473,7 @@
     "label": "message21",
     "id": "21",
     "text": "うまかった…[p]なんだか満ち足りた気分だ[n]それじゃな",
-    "translation": "太好吃了…[p]感觉浑身都满足了[n]那就这样"
+    "translation": "太好吃了…[p]感觉浑身都满足了[n]那我走啦"
   },
   {
     "file": "hors_str.c",
@@ -21564,7 +21564,7 @@
     "label": "message00",
     "id": "0",
     "text": "これから小鳥ちゃんに[n]ご飯をあげる[n]大事な仕事なんじゃ",
-    "translation": "老夫该去给小鸟们[n]喂食了[n]这可是件要紧事啊"
+    "translation": ""
   },
   {
     "file": "kai_str.c",
@@ -21578,21 +21578,21 @@
     "label": "message02",
     "id": "2",
     "text": "きょうも無事に朝がきました[n]これも私の[n]働きがあってのことですね",
-    "translation": "今天也是迎来了和平的早晨[n]这全都是我努力的成果啊"
+    "translation": ""
   },
   {
     "file": "kai_str.c",
     "label": "message03",
     "id": "3",
     "text": "今日も無事に１日が終ります[n]これも私の[n]働きのたま物ですね",
-    "translation": "今天也是圆满结束了[n]这全都是我努力的成果啊"
+    "translation": ""
   },
   {
     "file": "kai_str.c",
     "label": "message04",
     "id": "4",
     "text": "まったく、いつもいつも・・・[n]ブツブツ・・・",
-    "translation": "真是的，总是这样・・・[n]碎碎念・・・"
+    "translation": ""
   },
   {
     "file": "kai_str.c",
@@ -21606,14 +21606,14 @@
     "label": "message06",
     "id": "6",
     "text": "全然だめですね[n]息子との約束を果たせるのは[n]いつになることやら・・・",
-    "translation": "怎么完全不行啊[n]和儿子的约定[n]要等到什么时候才能实现・・・"
+    "translation": ""
   },
   {
     "file": "kai_str.c",
     "label": "message07",
     "id": "7",
     "text": "航空力学を応用して…[n]羽よりも軽く…[n]もっと飛べ。ブツブツ…",
-    "translation": "得运用航空力学原理…[n]要比羽毛还轻盈…[n]要飞得更远才行。碎碎念…"
+    "translation": ""
   },
   {
     "file": "kai_str.c",
@@ -21634,21 +21634,21 @@
     "label": "message10",
     "id": "10",
     "text": "明日があるので[n]私は眠ることにします[n]それでは…",
-    "translation": "明天还有事要做[n]我得先睡觉了[n]那么…"
+    "translation": ""
   },
   {
     "file": "kai_str.c",
     "label": "message11",
     "id": "11",
     "text": "眠いー",
-    "translation": "好困ー"
+    "translation": ""
   },
   {
     "file": "kai_str.c",
     "label": "message12",
     "id": "12",
     "text": "‥‥うう[n]‥‥退屈だぁ[p]早く噴水公園に帰りてぇ",
-    "translation": "‥嗯[n]‥好无聊啊[p]真想早点回喷泉公园去"
+    "translation": ""
   },
   {
     "file": "kai_str.c",
@@ -21662,7 +21662,7 @@
     "label": "message14",
     "id": "14",
     "text": "僕はノージ。[n]おもちゃの国からやって来た[n]留学生なんだ。よろしくね",
-    "translation": "我是诺奇。[n]从玩具之国来的留学生。[n]请多指教呀"
+    "translation": ""
   },
   {
     "file": "kai_str.c",
@@ -21774,21 +21774,21 @@
     "label": "message30",
     "id": "30",
     "text": "王様から聞いたよ。[n]トウキョウって所に[n]帰りたいんだってね",
-    "translation": "我从国王那里听说了。[n]你是不是想回到[n]东京那个地方呀？"
+    "translation": ""
   },
   {
     "file": "kai_str.c",
     "label": "message31",
     "id": "31",
     "text": "君もボクと同じで[n]遠い世界から来たんだ…[n]仲良くしようね",
-    "translation": "原来你和我一样[n]都是从遥远的世界来的…[n]我们做好朋友吧"
+    "translation": ""
   },
   {
     "file": "kai_str.c",
     "label": "message32",
     "id": "32",
     "text": "それまで僕のおもちゃ[n]かしてあげる",
-    "translation": "那在那之前，我的玩具[n]先借给你玩吧"
+    "translation": ""
   },
   {
     "file": "kai_str.c",
@@ -21816,21 +21816,21 @@
     "label": "message36",
     "id": "36",
     "text": "・・・眠れないから[n]散歩してたんだよ[p]それじゃ",
-    "translation": "・・・老夫是睡不着[n]出来散散步的[p]那老夫先走啦"
+    "translation": ""
   },
   {
     "file": "kai_str.c",
     "label": "message37",
     "id": "37",
     "text": "あっ！",
-    "translation": "啊！"
+    "translation": ""
   },
   {
     "file": "kai_str.c",
     "label": "message38",
     "id": "38",
     "text": "なに、これ？",
-    "translation": "这是什么？"
+    "translation": ""
   },
   {
     "file": "kai_str.c",
@@ -22607,7 +22607,7 @@
     "label": "message06",
     "id": "6",
     "text": "‥‥うう[n]‥‥退屈だぁ[p]死にそうだぁ",
-    "translation": "‥嗯[n]‥好无聊啊[p]无聊到要死了"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
@@ -22635,14 +22635,14 @@
     "label": "message10",
     "id": "10",
     "text": "これからワンダの店に行くのだ[p]私にはあそこが[n]憩いの場所なんだよ",
-    "translation": "我之后要去旺达的店里坐坐[p]那里比较适合我休息休息"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message11",
     "id": "11",
     "text": "明日があるので[n]私は眠ることにします[n]それでは…",
-    "translation": "明天还有事要做[n]我得先睡觉了[n]那么…"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
@@ -22761,14 +22761,14 @@
     "label": "message28",
     "id": "28",
     "text": "王様から聞いたよ。[n]トウキョウって所に[n]帰りたいんだってね",
-    "translation": "我从国王那里听说了。[n]你是不是想回到[n]东京那个地方呀？"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message29",
     "id": "29",
     "text": "君もボクと同じで[n]遠い世界から来たんだ…[n]仲良くしようね",
-    "translation": "原来你和我一样[n]都是从遥远的世界来的…[n]我们做好朋友吧"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
@@ -22866,14 +22866,14 @@
     "label": "message43",
     "id": "43",
     "text": "あっ！",
-    "translation": "啊！"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message44",
     "id": "44",
     "text": "なに、これ？",
-    "translation": "这是什么？"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
@@ -22887,42 +22887,42 @@
     "label": "message46",
     "id": "46",
     "text": "なんだ？",
-    "translation": "怎么了？"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message47",
     "id": "47",
     "text": "‥‥‥‥‥",
-    "translation": "‥‥‥‥‥"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message48",
     "id": "48",
     "text": "城の内部事情については[n]話せん決まりだ",
-    "translation": "关于城堡内部的事情[n]按规矩是不能说的"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message49",
     "id": "49",
     "text": "城の内部事情については[n]話せん決まりだ",
-    "translation": "关于城堡内部的事情[n]按规矩是不能说的"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message50",
     "id": "50",
     "text": "毎朝、私が起こさないと[n]仕事に出てこないのだ[p]困ったものだ",
-    "translation": "每天早上，我不去叫醒他的话[n]他就不来上班[p]真让人头疼"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message51",
     "id": "51",
     "text": "この前、シリをなぜたら[n]平手で一発やられました‥[p]さすがワンダの娘だ[n]そう思わないか？",
-    "translation": "上次，我摸了摸希莉的头[n]就挨了一巴掌‥[p]不愧是旺达的女儿[n]你不这么觉得吗？"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
@@ -22936,7 +22936,7 @@
     "label": "message53",
     "id": "53",
     "text": "まあ、人それぞれ[n]色々な生き方が[n]あるという事だな[p]噴水のそばで寝るのも[n]いいんじゃないのか？[p]俺はベッドで寝るけどな",
-    "translation": "所以，就是说[n]每个人[n]都有各自的活法啊[p]在喷泉旁边睡觉[n]不也挺好吗？[p]我虽然是在床上睡啦"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
@@ -22950,21 +22950,21 @@
     "label": "message55",
     "id": "55",
     "text": "‥‥‥‥‥",
-    "translation": "‥‥‥‥‥"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message56",
     "id": "56",
     "text": "昔は飲み友達だったんだが‥[n]最近は一緒に飲まなくなったよ[p]ワンダが言うには、[n]毎週、山びこの日に[n]飲みに来てるという話だ‥",
-    "translation": "以前是酒友来着‥[n]最近不一起喝了[p]听旺达说，[n]他每周山响之日[n]都会来喝酒‥"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message57",
     "id": "57",
     "text": "昔は飲み友達だったんだが‥[n]最近は一緒に飲まなくなったよ[p]ワンダが言うには、[n]毎週、山びこの日に[n]飲みに来てるという話だ‥",
-    "translation": "以前是酒友来着‥[n]最近不一起喝了[p]听旺达说，[n]他每周山响之日[n]都会来喝酒‥"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
@@ -22978,49 +22978,49 @@
     "label": "message59",
     "id": "59",
     "text": "‥ああ、そうだ[p]私のカードもあげとこう",
-    "translation": "‥啊，对了[p]我的名片也给你一张吧"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message60",
     "id": "60",
     "text": "‥え‥あ、‥その[n]‥‥‥‥‥‥[p]城の内部事情については[n]話せない決まりです‥",
-    "translation": "‥诶‥啊‥那个[n]‥‥‥‥‥‥[p]关于城堡内部的事情[n]按规矩是不能说的‥"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message61",
     "id": "61",
     "text": "城の内部事情については[n]話せない決まりです‥",
-    "translation": "关于城堡内部的事情[n]按规矩是不能说的‥"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message62",
     "id": "62",
     "text": "城の内部事情については[n]話せない決まりです‥",
-    "translation": "关于城堡内部的事情[n]按规矩是不能说的‥"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message63",
     "id": "63",
     "text": "‥‥なんですか？",
-    "translation": "‥‥怎么了？"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message64",
     "id": "64",
     "text": "さて‥知らないカードですね‥[n]どなたでしょうか？",
-    "translation": "这个名片我也不认识呢‥[n]到底是哪位呢？"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message65",
     "id": "65",
     "text": "さて‥知らないカードですね‥[n]どなたでしょうか？",
-    "translation": "这个名片我也不认识呢‥[n]到底是哪位呢？"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
@@ -23041,7 +23041,7 @@
     "label": "message68",
     "id": "68",
     "text": "‥‥‥‥‥‥",
-    "translation": "‥‥‥‥‥‥"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
@@ -23076,7 +23076,7 @@
     "label": "message73",
     "id": "73",
     "text": "‥ああ、そうだ[p]ワタシのカードも[n]もらってくれます？",
-    "translation": "‥啊，对了[p]我的名片[n]也给你一张吧"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
@@ -24658,49 +24658,49 @@
     "label": "message00",
     "id": "0",
     "text": "わしの名は[n]フローレンス",
-    "translation": "我叫佛罗伦斯"
+    "translation": ""
   },
   {
     "file": "kin1_str.c",
     "label": "message01",
     "id": "1",
     "text": "星の世界から[n]戻ってきたばかりじゃ",
-    "translation": "才刚从[n]群星的世界归来"
+    "translation": ""
   },
   {
     "file": "kin1_str.c",
     "label": "message02",
     "id": "2",
     "text": "バーマ…[n]ストンテ…、カ…カクンテ…",
-    "translation": "巴玛…[n]斯通特…卡…卡昆特…"
+    "translation": ""
   },
   {
     "file": "kin1_str.c",
     "label": "message03",
     "id": "3",
     "text": "デ　カクンテ！！",
-    "translation": "大　大卡昆特！！"
+    "translation": ""
   },
   {
     "file": "kin1_str.c",
     "label": "message04",
     "id": "4",
     "text": "バーマ！バーマ！[n]カクンテ！カクンテ！",
-    "translation": "巴玛！巴玛！[n]卡昆特！卡昆特！"
+    "translation": ""
   },
   {
     "file": "kin1_str.c",
     "label": "message05",
     "id": "5",
     "text": "わしの名は[n]フローレンス",
-    "translation": "我叫佛罗伦斯"
+    "translation": ""
   },
   {
     "file": "kin1_str.c",
     "label": "message06",
     "id": "6",
     "text": "おやおや、まだ[n]カクンテ人が倒れとるな…",
-    "translation": "哎呀呀，还有[n]卡昆特人倒在这儿呢…"
+    "translation": ""
   },
   {
     "file": "kin1_str.c",
@@ -24714,35 +24714,35 @@
     "label": "message08",
     "id": "8",
     "text": "わざわざ届けてくれたのか？",
-    "translation": "是特意为我送过来的吗？"
+    "translation": ""
   },
   {
     "file": "kin1_str.c",
     "label": "message09",
     "id": "9",
     "text": "何も言わんでいい[n]わかっとるよ",
-    "translation": "不用说[n]我明白的"
+    "translation": ""
   },
   {
     "file": "kin1_str.c",
     "label": "message10",
     "id": "10",
     "text": "本当に大事な物が分かった時には[n]すでに遅かったという事か…",
-    "translation": "人总是在为时已晚之时[n]才认清真正珍视之物吗…"
+    "translation": ""
   },
   {
     "file": "kin1_str.c",
     "label": "message11",
     "id": "11",
     "text": "人生にはよくある話じゃな…[p]ワンダにはワンダの人生があり[n]ワシにはワシの人生がある[p]たしかに指輪は受け取った[p]グッバイ　マイ　ラヴァーじゃ[p]涙の数だけ人は大きくなるんじゃ[p]人生、七転び八起きじゃ[p]恋に終わりはつきものじゃ[p]うう[p]ワンダああ",
-    "translation": "这在人生里也是常有的事啊…[p]旺达有旺达的人生[n]我有我的旅程[p]戒指我就收下了[p]再见，我的Ｌｏｖｅｒ[p]人总是要流过眼泪[n]才能真正成长啊[p]人生本就是七跌八起[p]爱情也终究会有落幕的一天[p]唉[p]旺达啊"
+    "translation": ""
   },
   {
     "file": "kin1_str.c",
     "label": "message12",
     "id": "12",
     "text": "そうそう[n]それを研究しとるんじゃ[p]オマエは食うてみたか？[p]うまいぞ",
-    "translation": "对对[n]我正在研究这个呢[p]你要不要尝尝看？[p]味道很不错哦"
+    "translation": ""
   },
   {
     "file": "kin1_str.c",
@@ -24770,217 +24770,217 @@
     "label": "message02",
     "id": "2",
     "text": "ムシャ、ムシャ、ムシャ、",
-    "translation": "ムシャ、ムシャ、ムシャ、"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message03",
     "id": "3",
     "text": "カクンテ！",
-    "translation": "卡昆特！"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message04",
     "id": "4",
     "text": "カクンテ！カクンテ！",
-    "translation": "卡昆特！卡昆特！"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message05",
     "id": "5",
     "text": "カクンテ　コクンテ",
-    "translation": "卡昆特　库昆特"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message06",
     "id": "6",
     "text": "ドマーナ　ポッコッポッコ[n]ポンテポンテ　カクンテ！",
-    "translation": "哆玛娜　啵叩叩啵叩[n]嘭忒嘭忒　卡昆特！"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message07",
     "id": "7",
     "text": "オマエ　カクンテ　タスケタ[n]オマエ　イイコトシタ　オモウ",
-    "translation": "你　是卡昆特　救了我们[n]你　做了件好事　我们觉得"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message08",
     "id": "8",
     "text": "スポーレ　カクンテ[n]カポーレ　カクンテ",
-    "translation": "斯波莱　卡昆特[n]卡波莱　卡昆特"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message09",
     "id": "9",
     "text": "ガシャンガシャン　音ナル[n]デカクンテ　キタ",
-    "translation": "咔嚓咔嚓　有响声[n]大卡昆特　来了"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message10",
     "id": "10",
     "text": "ユビカラ　カミナリ　デタ[n]ソレキリ　トットテルリ[n]ウゴカナクナッタ",
-    "translation": "指尖出现　闪电[n]就一瞬间[n]托托特鲁　不动了"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message11",
     "id": "11",
     "text": "オマエタチノ　コトバ[n]スコシ　オボエタ",
-    "translation": "你们的　语言[n]我稍微　记住了一点"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message12",
     "id": "12",
     "text": "オマエモ　スコシ[n]カクンテノ　コトバ[n]オボエル　イイ　オモウ",
-    "translation": "我觉得　你也可以[n]记一点[n]卡昆特的　语言"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message13",
     "id": "13",
     "text": "カクンテ　友達イウ意味　[n]オマエ　カクンテ",
-    "translation": "卡昆特　是朋友的意思[n]你　就是卡昆特"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message14",
     "id": "14",
     "text": "デカクンテ　カタナ[n]フリマワス[n]アブナイ　オモウ",
-    "translation": "大卡昆特　拿着刀[n]挥舞挥舞[n]我觉得　太危险了"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message15",
     "id": "15",
     "text": "トットテルリ[n]ウゴカナクナッタ…[n]トテモ　カナシイコト",
-    "translation": "托托特鲁[n]动弹不得了…[n]真是件　难过事情"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message16",
     "id": "16",
     "text": "スートラバーマ　トナ　ソンホ[n]クルンテバーマ　トナ　カンタ",
-    "translation": "苏特拉巴玛　多纳　松霍[n]库伦泰巴玛　多纳　坎塔"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message17",
     "id": "17",
     "text": "コクンテバーマ　トナ　ポンタ[n]ルリンパバーマ　トナ　モンタ[n]パランカバーマ　トナ　タンパ",
-    "translation": "库昆特巴玛　多纳　蓬塔[n]卢林帕巴玛　多纳　蒙塔[n]帕兰卡巴玛　多纳　坦帕"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message18",
     "id": "18",
     "text": "ドマンサ　トットテルリ[n]ポイポイチャクンテ[n]ホメ　バーマ",
-    "translation": "哆曼萨　托托特鲁[n]啵咿啵咿恰昆特[n]霍梅　巴玛"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message19",
     "id": "19",
     "text": "スートラ　コクンテ　[n]クルンテ　ルリンパ　[n]パランカ　テロー　　",
-    "translation": "苏特拉　库昆特　[n]库伦泰　卢林帕　[n]帕兰卡　太罗　　"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message20",
     "id": "20",
     "text": "ポイポイチャクンテ…[n]トットテルリ…",
-    "translation": "啵咿啵咿恰昆特…[n]托托特鲁…"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message21",
     "id": "21",
     "text": "オマエ　イッショニ[n]復活ノ儀式　スルカ？",
-    "translation": "你　要不要和我们一起[n]举行　复活的仪式？"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message22",
     "id": "22",
     "text": "カクンテ？",
-    "translation": "卡昆特？"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message23",
     "id": "23",
     "text": "カクンテ！",
-    "translation": "卡昆特！"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message24",
     "id": "24",
     "text": "デカクンテ…",
-    "translation": "大卡昆特…"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message25",
     "id": "25",
     "text": "カクンテ　カクンテ　",
-    "translation": "卡昆特　卡昆特"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message26",
     "id": "26",
     "text": "ポイポイ　チャクンテ[n]トットテールリ",
-    "translation": "啵咿啵咿　恰昆特[n]托托特～鲁"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message27",
     "id": "27",
     "text": "テールリ　テールリ",
-    "translation": "特～鲁　特～鲁"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message28",
     "id": "28",
     "text": "バーマ",
-    "translation": "巴玛"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message29",
     "id": "29",
     "text": "ストートラ",
-    "translation": "斯托特拉"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message30",
     "id": "30",
     "text": "コクンテ",
-    "translation": "库昆特"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message31",
     "id": "31",
     "text": "クルンテ",
-    "translation": "库伦特"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message32",
     "id": "32",
     "text": "ルリンパ",
-    "translation": "卢林帕"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
@@ -24994,14 +24994,14 @@
     "label": "message34",
     "id": "34",
     "text": "トットテルリ　マダ　ダメ[n]ココロ　バラバラ[n]散ッテシマッタ",
-    "translation": "托托特鲁　还不行[n]心　碎了碎了[n]散落一地了"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message35",
     "id": "35",
     "text": "オマエ　カクンテ[n]オマエ　アツメル[n]カクンテ？",
-    "translation": "你　卡昆特[n]你来　把碎片收集起来[n]卡昆特？"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
@@ -25015,28 +25015,28 @@
     "label": "message37",
     "id": "37",
     "text": "コレデ　イイ[n]トットテルリ　ココロ[n]ミンナアツマッタ",
-    "translation": "这样就　好啦[n]托托特鲁的　心[n]全部都　集齐了"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message38",
     "id": "38",
     "text": "ウンチャラ　ケッチャラ",
-    "translation": "唔锵啦　咔锵啦"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message39",
     "id": "39",
     "text": "ウー　ヤー　サー",
-    "translation": "呜ー　呀ー　萨ー"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message40",
     "id": "40",
     "text": "トットテルリ[n]神様ノ国ニ[n]帰ッテシマッタ…",
-    "translation": "托托特鲁[n]回到了[n]神明的国度…"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
@@ -25057,21 +25057,21 @@
     "label": "message43",
     "id": "43",
     "text": "オマエ　キライ！[n]オマエ　デカクンテ！",
-    "translation": "你　讨厌！[n]你　大卡昆特！"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message44",
     "id": "44",
     "text": "オマエ　イイヤツ！",
-    "translation": "你　好人！"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message45",
     "id": "45",
     "text": "ハヤク　アツメテコイ！",
-    "translation": "快点　碎片收集过来！"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
@@ -25085,322 +25085,322 @@
     "label": "message47",
     "id": "47",
     "text": "オマエ　イイコト[n]シタ　オモウ",
-    "translation": "你　做了好事[n]我　觉得"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message48",
     "id": "48",
     "text": "ダカラ　カクンテノ　[n]ヒミツノバショ　オシエテヤル",
-    "translation": "所以[n]卡昆特的　秘密基地[n]告诉你"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message49",
     "id": "49",
     "text": "アリガタク　オモエ",
-    "translation": "谢谢我们吧"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message50",
     "id": "50",
     "text": "コッチコイ！",
-    "translation": "这边来！"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message51",
     "id": "51",
     "text": "ウンチャラ[n]ケッチャラ",
-    "translation": "唔锵啦[n]咔锵啦"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message52",
     "id": "52",
     "text": "クカーッ！",
-    "translation": "咕咔ー！"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message53",
     "id": "53",
     "text": "カミサマ　オムカエキタ[n]ソラノ国ニ　カエッテシマッタ[n]トテモ　カナシイ　コト",
-    "translation": "神明　来接它了[n]它回到了　天空的国度[n]真是件　难过事"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message54",
     "id": "54",
     "text": "クーカク！",
-    "translation": "咕咔咕！"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message55",
     "id": "55",
     "text": "クーカク！",
-    "translation": "咕咔咕！"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message56",
     "id": "56",
     "text": "クーカク！",
-    "translation": "咕咔咕！"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message57",
     "id": "57",
     "text": "クーカク！",
-    "translation": "咕咔咕！"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message58",
     "id": "58",
     "text": "クーカク！",
-    "translation": "咕咔咕！"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message59",
     "id": "59",
     "text": "オドロイタ　コト　カクンテ語デ[n]クーカク　イウ",
-    "translation": "卡昆特语里[n]吓了一跳[n]就叫做　咕咔咕"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message60",
     "id": "60",
     "text": "この幻想キノコの森は[n]全ての次元とつながる[n]多次元空間じゃ",
-    "translation": "这片幻想蘑菇森林[n]是连接着所有次元的[n]多元空间"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message61",
     "id": "61",
     "text": "カクンテ人は[n]キノコから出る胞子を食って[n]生きとる",
-    "translation": "卡昆特人[n]一直是靠吃蘑菇散发的孢子[n]延续至今"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message62",
     "id": "62",
     "text": "知っとるか？",
-    "translation": "你知道吗？"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message63",
     "id": "63",
     "text": "臆病な奴らだが[n]なかなか学ぶべき事も多い",
-    "translation": "这群家伙虽然胆小[n]但身上值得学习的地方也不少"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message64",
     "id": "64",
     "text": "友達になりたいなら[n]親切にしてやる事だな",
-    "translation": "想和他们交朋友的话[n]就要好好善待他们啊"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message65",
     "id": "65",
     "text": "よかったな[n]おまえもカクンテの仲間として[n]認められたんじゃな",
-    "translation": "太好了啊[n]你也被它们认可[n]成为卡昆特的伙伴了"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message66",
     "id": "66",
     "text": "トットテルリがいなくなっても[n]カクンテ人達は[n]そんな悲しんでおらんよ",
-    "translation": "就算托托特鲁不在了[n]卡昆特人们[n]也不会一直沉浸在悲伤里"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message67",
     "id": "67",
     "text": "全ての場所は[n]六次元空間を超えた所で[n]つながっておるからな",
-    "translation": "因为所有的地方[n]都在超越六次元空间的层面上[n]相互连接着"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message68",
     "id": "68",
     "text": "オマエが別の世界から[n]来たという事はすぐに分かったぞ",
-    "translation": "我一眼就看出来[n]你是从别的世界来的"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message69",
     "id": "69",
     "text": "そんなに元の世界に帰りたいか？",
-    "translation": "你就这么想回到原来的世界吗？"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message70",
     "id": "70",
     "text": "灰色の雨がふる街…[n]鉄のカタマリが走る道…[n]水の流れない淀んだ世界…",
-    "translation": "下着灰色雨水的街道…[n]铁家伙轰隆驶过的道路…[n]水流停滞，毫无生机的世界…"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message71",
     "id": "71",
     "text": "絵のでる箱の前に座って[n]眠くなるまで遊ぶ…[n]",
-    "translation": "坐在会显示图画的箱子前[n]玩到犯困为止…[n]"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message72",
     "id": "72",
     "text": "……まあ[n]好きなように[n]生きればいいさ",
-    "translation": "……算了[n]各自有各自的活法[n]你愿意就行"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message73",
     "id": "73",
     "text": "オマエの住む三次元の世界は[n]時間の活力と空間の活力で[n]なりたっておる",
-    "translation": "你所居住的三维世界[n]是由时间的活力[n]和空间的活力构成的"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message74",
     "id": "74",
     "text": "変わろうとする力[n]変わりたくないという力[n]それぞれが争っとる世界じゃな",
-    "translation": "是一个渴望改变的力量[n]和抗拒改变的力量[n]一直在相互抗衡的世界"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message75",
     "id": "75",
     "text": "この世界にも[n]争いの好きな者はおるよ",
-    "translation": "就算是在这个世界[n]也有爱挑起纷争的家伙哦"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message76",
     "id": "76",
     "text": "愛とはなにかしっとるか？",
-    "translation": "你知道爱是什么吗？"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message77",
     "id": "77",
     "text": "それは、わしにも分からんよ[n]もし知っていたら教えておくれ",
-    "translation": "这件事，我也不知道[n]倒是你知道的话还请告诉我"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message78",
     "id": "78",
     "text": "ただ、こういう話をしとると[n]いつも酒場のワンダの事を[n]思い出すんじゃよ…",
-    "translation": "只是，每次聊起这个话题[n]我总会想起[n]酒馆里的旺达…"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message79",
     "id": "79",
     "text": "わしもおまえも[n]さまよっとる…",
-    "translation": "不管是我，还是你[n]都是在四处漂泊啊…"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message80",
     "id": "80",
     "text": "…愛を求めてさまよう[n]旅人じゃ[n]ガッハッハッハッハッハ",
-    "translation": "…都是为了追寻爱[n]而流浪的旅人啊[n]哈啊啊哈哈哈哈哈"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message81",
     "id": "81",
     "text": "わしの体は拡散するんじゃ[n]だから同じ所にとどまっておれん",
-    "translation": "我的身体正在慢慢消散[n]所以没办法一直待在同一个地方"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message82",
     "id": "82",
     "text": "わしは夢と現実のはざまで[n]泳いどる[n]これからもずっとじゃ…",
-    "translation": "我游弋在[n]梦境与现实的夹缝之间[n]今后也会一直这样…"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message83",
     "id": "83",
     "text": "現世に未練がないと言えば[n]嘘になるがな",
-    "translation": "要说我对现世毫无留恋[n]那肯定是谎话"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message84",
     "id": "84",
     "text": "ほれ、ここで耳をすましていれば[n]いろいろな世界から[n]歌が聞こえてくる",
-    "translation": "你听，只要在这里静下心来[n]就能听到[n]来自各个世界的歌声"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message85",
     "id": "85",
     "text": "どうじゃ？[n]聞こえるか？",
-    "translation": "怎么样？[n]听到了吗？"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message86",
     "id": "86",
     "text": "色々な物が[n]死んでは生まれ[n]生まれては死ぬ",
-    "translation": "世间万物[n]逝去又新生[n]新生又逝去"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message87",
     "id": "87",
     "text": "あちらで死ぬと[n]こちらで生まれるんじゃよ",
-    "translation": "在那边的世界逝去[n]就会在这边的世界新生"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message88",
     "id": "88",
     "text": "こちらで死ぬと[n]あちらで生まれるんじゃよ",
-    "translation": "在这边的世界逝去[n]就会在那边的世界新生"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message89",
     "id": "89",
     "text": "そして、わしは[n]あちらの世界とこちらの世界を[n]フラフラしとる",
-    "translation": "而我[n]就在那边的世界和这边的世界之间[n]四处游荡"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message90",
     "id": "90",
     "text": "あちらの世界？[n]空の上にあるんじゃ",
-    "translation": "那边的世界？[n]就在天空的彼方"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message91",
     "id": "91",
     "text": "美しい女王様がおったぞ[n]天の星々が舞い踊る[n]竜宮城じゃ…[p]帰りにみやげ物まで[n]くれおった[p]ほれ、これじゃ",
-    "translation": "那里有位美丽的女王陛下[n]在座繁星漫天飞舞的[n]龙宫城中…[p]临别时她还送了我伴手礼呢[p]你看，就是这个"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message92",
     "id": "92",
     "text": "彼女から頼まれたんじゃ[n]これをお前にくれてやれとな",
-    "translation": "她托我[n]把这个东西转交给你"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
@@ -25414,56 +25414,56 @@
     "label": "message94",
     "id": "94",
     "text": "わざわざ届けてくれたのか？",
-    "translation": "是特意为我送过来的吗？"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message95",
     "id": "95",
     "text": "何も言わんでいい[n]わかっとるよ",
-    "translation": "不用说[n]我明白的"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message96",
     "id": "96",
     "text": "本当に大事な物が分かった時には[n]すでに遅かったという事か…",
-    "translation": "人总是在为时已晚之时[n]才认清真正珍视之物吗…"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message97",
     "id": "97",
     "text": "人生にはよくある話じゃな…[p]ワンダにはワンダの人生があり[n]ワシにはワシの人生がある[p]たしかに指輪は受け取った[p]グッバイ　マイ　ラヴァーじゃ[p]涙の数だけ人は大きくなるんじゃ[p]人生、七転び八起きじゃ[p]恋に終わりはつきものじゃ[p]うう[p]ワンダああ",
-    "translation": "这在人生里也是常有的事啊…[p]旺达有旺达的人生[n]我有我的旅程[p]戒指我就收下了[p]再见，我的Ｌｏｖｅｒ[p]人总是要流过眼泪[n]才能真正成长啊[p]人生本就是七跌八起[p]爱情也终究会有落幕的一天[p]唉[p]旺达啊"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message98",
     "id": "98",
     "text": "そうそう[n]それを研究しとるんじゃ[p]カクンテ人達は[n]そいつをバーマと言いよるわい[p]カクンテ人が病に倒れると[n]バーマを食うて癒すんじゃ[p]むろん、バーマとは[n]キノコの事じゃが「夢の浮き輪」[n]という意味もあるんじゃよ[p]なぜ「夢の浮き輪」が[n]カクンテ人を癒すのかは[n]謎じゃ…",
-    "translation": "对对[n]我正在研究这个呢[p]卡昆特人把这东西叫做巴玛[p]只要有族人病倒[n]吃了巴玛就能痊愈[p]当然啦，巴玛其实就是蘑菇[n]但它还有「梦之浮舟」的意思[p]至于为什么「梦之浮舟」[n]能治愈卡昆特人[n]至今还是个谜…"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message99",
     "id": "99",
     "text": "バーマ！",
-    "translation": "巴玛！"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message100",
     "id": "100",
     "text": "ニョハハハハハハハハハ",
-    "translation": "呜哈哈哈哈哈哈哈哈哈"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
     "label": "message101",
     "id": "101",
     "text": "‥おまえが扉を開けるんじゃろ？[n]彼女がそう言うとったよ",
-    "translation": "…开门的人应该就是你吧？[n]她是这么告诉我的"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
@@ -25498,21 +25498,21 @@
     "label": "message01",
     "id": "1",
     "text": "餌がありません",
-    "translation": "没有鱼饵"
+    "translation": ""
   },
   {
     "file": "kin4_str.c",
     "label": "message02",
     "id": "2",
     "text": "[ig]",
-    "translation": "[ig]"
+    "translation": ""
   },
   {
     "file": "kin4_str.c",
     "label": "message03",
     "id": "3",
     "text": "釣りをしますか？",
-    "translation": "要钓鱼吗？"
+    "translation": ""
   },
   {
     "file": "kin4_str.c",
@@ -25533,14 +25533,14 @@
     "label": "message06",
     "id": "6",
     "text": "サオがありません",
-    "translation": "没有钓竿"
+    "translation": ""
   },
   {
     "file": "kin5_str.c",
     "label": "message00",
     "id": "0",
     "text": "ニョロリ[n]救出するでチュ[n]チュピピピピピ",
-    "translation": "扭扭利[n]救出成功啾哔[n]啾哔哔哔哔ーー"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
@@ -25561,217 +25561,217 @@
     "label": "message02",
     "id": "2",
     "text": "ムシャ、ムシャ、ムシャ、",
-    "translation": "ムシャ、ムシャ、ムシャ、"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message03",
     "id": "3",
     "text": "カクンテ！",
-    "translation": "卡昆特！"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message04",
     "id": "4",
     "text": "カクンテ！カクンテ！",
-    "translation": "卡昆特！卡昆特！"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message05",
     "id": "5",
     "text": "カクンテ　コクンテ",
-    "translation": "卡昆特　库昆特"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message06",
     "id": "6",
     "text": "ドマーナ　ポッコッポッコ[n]ポンテポンテ　カクンテ！",
-    "translation": "哆玛娜　啵叩叩啵叩[n]嘭忒嘭忒　卡昆特！"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message07",
     "id": "7",
     "text": "オマエ　カクンテ　タスケタ[n]オマエ　イイコトシタ　オモウ",
-    "translation": "你　是卡昆特　救了我们[n]你　做了件好事　我们觉得"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message08",
     "id": "8",
     "text": "スポーレ　カクンテ[n]カポーレ　カクンテ",
-    "translation": "斯波莱　卡昆特[n]卡波莱　卡昆特"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message09",
     "id": "9",
     "text": "ガシャンガシャン　音ナル[n]デカクンテ　キタ",
-    "translation": "咔嚓咔嚓　有响声[n]大卡昆特　来了"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message10",
     "id": "10",
     "text": "ユビカラ　カミナリ　デタ[n]ソレキリ　トットテルリ[n]ウゴカナクナッタ",
-    "translation": "指尖出现　闪电[n]就一瞬间[n]托托特鲁　不动了"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message11",
     "id": "11",
     "text": "オマエタチノ　コトバ[n]スコシ　オボエタ",
-    "translation": "你们的　语言[n]我稍微　记住了一点"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message12",
     "id": "12",
     "text": "オマエモ　スコシ[n]カクンテノ　コトバ[n]オボエル　イイ　オモウ",
-    "translation": "我觉得　你也可以[n]记一点[n]卡昆特的　语言"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message13",
     "id": "13",
     "text": "カクンテ　友達イウ意味　[n]オマエ　カクンテ",
-    "translation": "卡昆特　是朋友的意思[n]你　就是卡昆特"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message14",
     "id": "14",
     "text": "デカクンテ　カタナ[n]フリマワス[n]アブナイ　オモウ",
-    "translation": "大卡昆特　拿着刀[n]挥舞挥舞[n]我觉得　太危险了"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message15",
     "id": "15",
     "text": "トットテルリ[n]ウゴカナクナッタ…[n]トテモ　カナシイコト",
-    "translation": "托托特鲁[n]动弹不得了…[n]真是件　难过事情"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message16",
     "id": "16",
     "text": "スートラバーマ　トナ　ソンホ[n]クルンテバーマ　トナ　カンタ",
-    "translation": "苏特拉巴玛　多纳　松霍[n]库伦泰巴玛　多纳　坎塔"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message17",
     "id": "17",
     "text": "コクンテバーマ　トナ　ポンタ[n]ルリンパバーマ　トナ　モンタ",
-    "translation": "库昆特巴玛　多纳　蓬塔[n]卢林帕巴玛　多纳　蒙塔"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message18",
     "id": "18",
     "text": "ドマンサ　トットテルリ[n]ポイポイチャクンテ[n]ホメ　バーマ",
-    "translation": "哆曼萨　托托特鲁[n]啵咿啵咿恰昆特[n]霍梅　巴玛"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message19",
     "id": "19",
     "text": "スートラ　コクンテ　[n]クルンテ　ルリンパ　[n]パランカ　テロテロ",
-    "translation": "苏特拉　库昆特[n]库伦泰　卢林帕[n]帕兰卡　太罗太罗"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message20",
     "id": "20",
     "text": "ポイポイチャクンテ…[n]トットテルリ…",
-    "translation": "啵咿啵咿恰昆特…[n]托托特鲁…"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message21",
     "id": "21",
     "text": "オマエ　イッショニ[n]復活ノ儀式　スルカ？",
-    "translation": "你　要不要和我们一起[n]举行　复活的仪式？"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message22",
     "id": "22",
     "text": "カクンテ？",
-    "translation": "卡昆特？"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message23",
     "id": "23",
     "text": "カクンテ！",
-    "translation": "卡昆特！"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message24",
     "id": "24",
     "text": "デカクンテ…",
-    "translation": "大卡昆特…"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message25",
     "id": "25",
     "text": "カクンテ　カクンテ　",
-    "translation": "卡昆特　卡昆特"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message26",
     "id": "26",
     "text": "ポイポイ　チャクンテ[n]トットテールリ",
-    "translation": "啵咿啵咿　恰昆特[n]托托特～鲁"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message27",
     "id": "27",
     "text": "テールリ　テールリ",
-    "translation": "特～鲁　特～鲁"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message28",
     "id": "28",
     "text": "バーマ",
-    "translation": "巴玛"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message29",
     "id": "29",
     "text": "ストートラ",
-    "translation": "斯托特拉"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message30",
     "id": "30",
     "text": "コクンテ",
-    "translation": "库昆特"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message31",
     "id": "31",
     "text": "クルンテ",
-    "translation": "库伦特"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message32",
     "id": "32",
     "text": "ルリンパ",
-    "translation": "卢林帕"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
@@ -25785,14 +25785,14 @@
     "label": "message34",
     "id": "34",
     "text": "トットテルリ　マダ　ダメ[n]ココロ　バラバラ[n]散ッテシマッタ",
-    "translation": "托托特鲁　还不行[n]心　碎了碎了[n]散落一地了"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message35",
     "id": "35",
     "text": "オマエ　カクンテ[n]オマエ　アツメル[n]カクンテ？",
-    "translation": "你　卡昆特[n]你来　把碎片收集起来[n]卡昆特？"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
@@ -25806,28 +25806,28 @@
     "label": "message37",
     "id": "37",
     "text": "コレデ　イイ[n]トットテルリ　ココロ[n]ミンナアツマッタ",
-    "translation": "这样就　好啦[n]托托特鲁的　心[n]全部都　集齐了"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message38",
     "id": "38",
     "text": "ウンチャラ　ケッチャラ",
-    "translation": "唔锵啦　咔锵啦"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message39",
     "id": "39",
     "text": "ウー　ヤー　サー",
-    "translation": "呜ー　呀ー　萨ー"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message40",
     "id": "40",
     "text": "トットテルリ[n]神様ノ国ニ[n]帰ッテシマッタ…",
-    "translation": "托托特鲁[n]回到了[n]神明的国度…"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
@@ -25848,21 +25848,21 @@
     "label": "message43",
     "id": "43",
     "text": "オマエ　キライ！[n]オマエ　デカクンテ！",
-    "translation": "你　讨厌！[n]你　大卡昆特！"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message44",
     "id": "44",
     "text": "オマエ　イイヤツ！",
-    "translation": "你　好人！"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message45",
     "id": "45",
     "text": "ハヤク　アツメテコイ！",
-    "translation": "快点　碎片收集过来！"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
@@ -25876,322 +25876,322 @@
     "label": "message47",
     "id": "47",
     "text": "オマエ　イイコト[n]シタ　オモウ",
-    "translation": "你　做了好事[n]我　觉得"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message48",
     "id": "48",
     "text": "ダカラ　カクンテノ　[n]ヒミツノバショ　オシエテヤル",
-    "translation": "所以[n]卡昆特的　秘密基地[n]告诉你"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message49",
     "id": "49",
     "text": "アリガタク　オモエ",
-    "translation": "谢谢我们吧"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message50",
     "id": "50",
     "text": "コッチコイ！",
-    "translation": "这边来！"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message51",
     "id": "51",
     "text": "ウンチャラ[n]ケッチャラ",
-    "translation": "唔锵啦[n]咔锵啦"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message52",
     "id": "52",
     "text": "クカーッ！",
-    "translation": "咕咔ー！"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message53",
     "id": "53",
     "text": "カミサマ　オムカエキタ[n]ソラノ国ニ　カエッテシマッタ[n]トテモ　カナシイ　コト",
-    "translation": "神明　来接它了[n]它回到了　天空的国度[n]真是件　难过事"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message54",
     "id": "54",
     "text": "クーカク！",
-    "translation": "咕咔咕！"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message55",
     "id": "55",
     "text": "クーカク！",
-    "translation": "咕咔咕！"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message56",
     "id": "56",
     "text": "クーカク！",
-    "translation": "咕咔咕！"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message57",
     "id": "57",
     "text": "クーカク！",
-    "translation": "咕咔咕！"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message58",
     "id": "58",
     "text": "クーカク！",
-    "translation": "咕咔咕！"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message59",
     "id": "59",
     "text": "オドロイタ　コト　カクンテ語デ[n]クーカク　イウ",
-    "translation": "卡昆特语里[n]吓了一跳[n]就叫做　咕咔咕"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message60",
     "id": "60",
     "text": "この幻想キノコの森は[n]全ての次元とつながる[n]多次元空間じゃ",
-    "translation": "这片幻想蘑菇森林[n]是连接着所有次元的[n]多元空间"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message61",
     "id": "61",
     "text": "カクンテ人は[n]キノコから出る胞子を食って[n]生きとる",
-    "translation": "卡昆特人[n]一直是靠吃蘑菇散发的孢子[n]延续至今"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message62",
     "id": "62",
     "text": "知っとるか？",
-    "translation": "你知道吗？"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message63",
     "id": "63",
     "text": "臆病な奴らだが[n]なかなか学ぶべき事も多い",
-    "translation": "这群家伙虽然胆小[n]但身上值得学习的地方也不少"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message64",
     "id": "64",
     "text": "友達になりたいなら[n]親切にしてやる事だな[n]ガッハッハ",
-    "translation": "想和他们交朋友的话[n]就要好好善待他们啊[n]啊哈哈哈"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message65",
     "id": "65",
     "text": "よかったな[n]おまえもカクンテの仲間として[n]認められたんじゃな",
-    "translation": "太好了啊[n]你也被它们认可[n]成为卡昆特的伙伴了"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message66",
     "id": "66",
     "text": "トットテルリがいなくなっても[n]カクンテ人達は[n]そんな悲しんでおらんよ",
-    "translation": "就算托托特鲁不在了[n]卡昆特人们[n]也不会一直沉浸在悲伤里"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message67",
     "id": "67",
     "text": "全ての場所は[n]六次元空間を超えた所で[n]つながっておるからな",
-    "translation": "因为所有的地方[n]都在超越六次元空间的层面上[n]相互连接着"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message68",
     "id": "68",
     "text": "オマエが別の世界から[n]来たという事はすぐに分かったぞ",
-    "translation": "我一眼就看出来[n]你是从别的世界来的"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message69",
     "id": "69",
     "text": "そんなに元の世界に帰りたいか？",
-    "translation": "你就这么想回到原来的世界吗？"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message70",
     "id": "70",
     "text": "灰色の雨がふる街…[n]鉄のカタマリが走る道…[n]水の流れない淀んだ世界…",
-    "translation": "下着灰色雨水的街道…[n]铁家伙轰隆驶过的道路…[n]水流停滞，毫无生机的世界…"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message71",
     "id": "71",
     "text": "絵のでる箱の前に座って[n]眠くなるまで遊ぶ…[n]",
-    "translation": "坐在会显示图画的箱子前[n]玩到犯困为止…[n]"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message72",
     "id": "72",
     "text": "……まあ[n]好きなように[n]生きればいいさ",
-    "translation": "……算了[n]各自有各自的活法[n]你愿意就行"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message73",
     "id": "73",
     "text": "オマエの住む三次元の世界は[n]時間の活力と空間の活力で[n]なりたっておる",
-    "translation": "你所居住的三维世界[n]是由时间的活力[n]和空间的活力构成的"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message74",
     "id": "74",
     "text": "変わろうとする力[n]変わりたくないという力[n]それぞれが争っとる世界じゃな",
-    "translation": "是一个渴望改变的力量[n]和抗拒改变的力量[n]一直在相互抗衡的世界"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message75",
     "id": "75",
     "text": "この世界にも[n]争いの好きな者はおるよ",
-    "translation": "就算是在这个世界[n]也有爱挑起纷争的家伙哦"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message76",
     "id": "76",
     "text": "愛とはなにかしっとるか？",
-    "translation": "你知道爱是什么吗？"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message77",
     "id": "77",
     "text": "それは、わしにも分からんよ[n]もし知っていたら教えておくれ",
-    "translation": "这件事，我也不知道[n]倒是你知道的话还请告诉我"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message78",
     "id": "78",
     "text": "ただ、こういう話をしとると[n]いつも酒場のワンダの事を[n]思い出すんじゃよ…",
-    "translation": "只是，每次聊起这个话题[n]我总会想起[n]酒馆里的旺达…"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message79",
     "id": "79",
     "text": "わしもおまえも[n]さまよっとる…",
-    "translation": "不管是我，还是你[n]都是在四处漂泊啊…"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message80",
     "id": "80",
     "text": "…愛を求めてさまよう[n]旅人じゃ[n]ガッハッハッハッハッハ",
-    "translation": "…都是为了追寻爱[n]而流浪的旅人啊[n]哈啊啊哈哈哈哈哈"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message81",
     "id": "81",
     "text": "わしの体は拡散するんじゃ[n]だから同じ所にとどまっておれん",
-    "translation": "我的身体正在慢慢消散[n]所以没办法一直待在同一个地方"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message82",
     "id": "82",
     "text": "わしは夢と現実のはざまで[n]泳いどる[n]これからもずっとじゃ…",
-    "translation": "我游弋在[n]梦境与现实的夹缝之间[n]今后也会一直这样…"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message83",
     "id": "83",
     "text": "現世に未練がないと言えば[n]嘘になるがな",
-    "translation": "要说我对现世毫无留恋[n]那肯定是谎话"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message84",
     "id": "84",
     "text": "ほれ、ここで耳をすましていれば[n]いろいろな世界から[n]歌が聞こえてくる",
-    "translation": "你听，只要在这里静下心来[n]就能听到[n]来自各个世界的歌声"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message85",
     "id": "85",
     "text": "どうじゃ？[n]聞こえるか？",
-    "translation": "怎么样？[n]听到了吗？"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message86",
     "id": "86",
     "text": "色々な物が[n]死んでは生まれ[n]生まれては死ぬ",
-    "translation": "世间万物[n]逝去又新生[n]新生又逝去"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message87",
     "id": "87",
     "text": "あちらで死ぬと[n]こちらで生まれるんじゃよ",
-    "translation": "在那边的世界逝去[n]就会在这边的世界新生"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message88",
     "id": "88",
     "text": "こちらで死ぬと[n]あちらで生まれるんじゃよ",
-    "translation": "在这边的世界逝去[n]就会在那边的世界新生"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message89",
     "id": "89",
     "text": "そして、わしは[n]あちらの世界とこちらの世界を[n]フラフラしとる",
-    "translation": "而我[n]就在那边的世界和这边的世界之间[n]四处游荡"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message90",
     "id": "90",
     "text": "あちらの世界？[n]空の上にあるんじゃ",
-    "translation": "那边的世界？[n]就在天空的彼方"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message91",
     "id": "91",
     "text": "美しい女王様がおったぞ",
-    "translation": "那里的女王陛下可漂亮了"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message92",
     "id": "92",
     "text": "モースト　ビューチフル[n]イン　マイ　ライフじゃった",
-    "translation": "是我这辈子见过最美的…"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
@@ -26205,35 +26205,35 @@
     "label": "message94",
     "id": "94",
     "text": "わざわざ届けてくれたのか？",
-    "translation": "是特意为我送过来的吗？"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message95",
     "id": "95",
     "text": "何も言わんでいい[n]わかっとるよ",
-    "translation": "不用说[n]我明白的"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message96",
     "id": "96",
     "text": "本当に大事な物が[n]何か分かった時には[n]すでに遅かったと言う事か…",
-    "translation": "人总是在[n]为时已晚之时[n]才认清真正珍视之物吗…"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message97",
     "id": "97",
     "text": "人生にはよくある話じゃな…",
-    "translation": "这在人生里也是常有的事啊…"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
     "label": "message98",
     "id": "98",
     "text": "トットテルリ[n]救出するでチュ[n]チュピピピピピ",
-    "translation": "托托特鲁[n]救出成功啾哔[n]啾哔哔哔哔ーー"
+    "translation": ""
   },
   {
     "file": "box1_str.c",
