@@ -9181,1015 +9181,1015 @@
     "label": "message00",
     "id": "0",
     "text": "はじめまして。[p]ワタシは[n]この店でアルバイトしている[n]クリスよ。[p]近いうちに[n]アイドル歌手として[n]デビューする予定なの。",
-    "translation": "初次见面～[p]我是[n]在这家店打工的[n]克莉丝哟。[p]很快就准备[n]要以偶像歌手的身份[n]出道啦。"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message01",
     "id": "1",
     "text": "だから応援してね。",
-    "translation": "请一定要支持我哦。"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message02",
     "id": "2",
     "text": "あら[m]さん[n]お店が開いててよかったですね",
-    "translation": "呀，[m]先生[n]幸好店开着呢"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message03",
     "id": "3",
     "text": "何か食べますか？",
-    "translation": "要来点什么吃的吗？"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message04",
     "id": "4",
     "text": "ところでお客さん[n]なんて名前？[n]クリスに教えて",
-    "translation": "对了客人[n]你叫什么名字呀？[n]告诉克莉丝嘛"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message05",
     "id": "5",
     "text": "もう！[n]いじわるしないで[n]名前を教えて",
-    "translation": "讨厌啦！[n]别捉弄人了[n]告诉我名字吧"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message06",
     "id": "6",
     "text": "[m]さんね。よろしく。",
-    "translation": "是[m]先生呀。请多指教。"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message07",
     "id": "7",
     "text": "それにしても[n][m]さんは[n]運がいいわ",
-    "translation": "不过说真的[n][m]先生[n]运气真好呢"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message08",
     "id": "8",
     "text": "オーナーのケンジさんがね[p]いい食材がないときと[n]納得できるファオン・ド・ボーが[n]できない日はお店を開けないの",
-    "translation": "店主的健司先生[p]没有好食材的时候[n]或者做不出满意的鹅肝料理时[n]就不会开店营业的"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message09",
     "id": "9",
     "text": "お店の外にね[n]大きな骨がぶら下がっていれば[n]開いているっていう目印よ",
-    "translation": "店外面[n]只有挂着一根大骨头时[n]才说明正在营业哟"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message10",
     "id": "10",
     "text": "ちょくちょく[n]足を運んでもらえれば[n]たまには開いてるからよろしくね",
-    "translation": "要是你常来光顾的话[n]偶尔能遇上开店呢[n]还请多多关照了"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message11",
     "id": "11",
     "text": "話しが長くなっちゃたけど[n]最後にもう１つ",
-    "translation": "虽然说的有点太多了[n]但最后还有一件事"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message12",
     "id": "12",
     "text": "この前からね[n]食前に聞き酒サービスしているの[p]これは食材が聞いていた[n]音が聞こえる不思議なお酒よ",
-    "translation": "从之前开始[n]我们就提供餐前品酒服务哟[p]这是一种能听到[n]食材心声的神奇美酒"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message13",
     "id": "13",
     "text": "さて何にしましょう？",
-    "translation": "那么要来点什么呀？"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message14",
     "id": "14",
     "text": "たまには開いてるから[n]また来てみてね",
-    "translation": "我们偶尔会开店的[n]欢迎下次再来呀"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message15",
     "id": "15",
     "text": "あっ！？　いらっしゃいませ[p]お食事ですか？",
-    "translation": "呀！？　欢迎光临[p]是来吃饭的吗？"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message16",
     "id": "16",
     "text": "いらっしゃいませ[p]クリス　バイト復活したんだ[n]これからもヨロシクね[p]ところで今日は[n]お食事ですか？",
-    "translation": "欢迎光临呀[p]克莉丝我打工复出啦[n]以后也请多多关照哟[p]对了今天[n]是来吃饭的吗？"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message17",
     "id": "17",
     "text": "あら残念だわ",
-    "translation": "呀真可惜呢"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message18",
     "id": "18",
     "text": "この席へどうぞ",
-    "translation": "请到这边座位来坐"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message19",
     "id": "19",
     "text": "こんにちは",
-    "translation": "你好呀"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message20",
     "id": "20",
     "text": "えっ！？[n][m]さんって[n]勇気ありますね[p]ちょっとお待ちください",
-    "translation": "诶！？[n][m]先生[n]你真有勇气呀[p]请稍等一下"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message21",
     "id": "21",
     "text": "えっ！？[n][m]さんって[n]勇気ありますね[p]ちょっとお待ちください",
-    "translation": "诶！？[n][m]先生[n]你真有勇气呀[p]请稍等一下"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message22",
     "id": "22",
     "text": "えっ！？[n][m]さんって[n]勇気ありますね[p]ちょっとお待ちください",
-    "translation": "诶！？[n][m]先生[n]你真有勇气呀[p]请稍等一下"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message23",
     "id": "23",
     "text": "もうっ！[p]でもいいわ[n]また来てくださいね",
-    "translation": "真是的！[p]不过没关系的[n]欢迎下次再来"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message24",
     "id": "24",
     "text": "オーダーはいりま～す[n]砂サボテンのサラダ[n]おねがいしま～す",
-    "translation": "点单咯～[n]仙人掌沙拉一份～"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message25",
     "id": "25",
     "text": "オーダーはいりま～す[n]キリキリソテー[n]おねがいしま～す",
-    "translation": "点单咯～[n]唧唧虫煎肉一份～"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message26",
     "id": "26",
     "text": "オーダーはいりま～す[n]黒キャビア[n]おねがいしま～す",
-    "translation": "点单咯～[n]黑鱼子酱一份～"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message27",
     "id": "27",
     "text": "はい[n]おまちどうさま[n]冷めないうちにどうぞ",
-    "translation": "来啦[n]久等啦[n]还请趁热尝尝"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message28",
     "id": "28",
     "text": "はい[n]おまちどうさま[n]どうぞ食べてください",
-    "translation": "来啦[n]久等啦[n]请慢慢吃呀"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message29",
     "id": "29",
     "text": "はい[n]おまちどうさま[n]サラダはカラダにいいですよ",
-    "translation": "来啦[n]久等啦[n]沙拉对身体很好哟"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message30",
     "id": "30",
     "text": "ケンジさんは[n]１日に１人しかお客を入れないの[p]だから今日はもうおしまいよ[n]また来てね",
-    "translation": "健司先生[n]一天只接待一位客人呢[p]所以今天已经满啦[n]欢迎下次再来呀"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message31",
     "id": "31",
     "text": "それじゃぁ[n]また来てくださいね",
-    "translation": "那么[n]下次一定要来哦"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message32",
     "id": "32",
     "text": "それじゃお席へ",
-    "translation": "那么，这边请入座"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message33",
     "id": "33",
     "text": "どうぞ召し上がってください",
-    "translation": "请尽情享用"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message34",
     "id": "34",
     "text": "なに言ってんのよ[n]あんたモウロクしてんの？[p]わたしはクリス[n]アイドルデビューするまで[n]ここでバイトしてんの",
-    "translation": "你在说什么啊[n]你糊涂啦？[p]我是克莉丝呀[n]在偶像出道之前[n]都会在这里打工的"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message35",
     "id": "35",
     "text": "それにサラダを食べているのは[n]お客さんの[m]さん[p]わかったッ…？",
-    "translation": "而且正在吃沙拉的[n]就是客人[m]您自己呀[p]还好吗…？"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message36",
     "id": "36",
     "text": "もう！[p]変な人ばっかりで[n]クリス　悲しくなっちゃう…[p]スカウトの人なんて[n]ぜんぜん来ないし！！",
-    "translation": "讨厌啦！[p]怎么净是些奇怪的人[n]克莉丝都要伤心死了…[p]星探什么的[n]根本就不来这里嘛！！"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message37",
     "id": "37",
     "text": "[m]さんも[n]いつまで食べてるの！[p]もう下げますよ",
-    "translation": "[m]先生[n]你要吃到什么时候呀！[p]我要收盘子咯"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message38",
     "id": "38",
     "text": "ごめんなさい[n]今日は材料がなくて[n]作れないんですって",
-    "translation": "对不起呀[n]今天没有材料了[n]做不了呢"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message39",
     "id": "39",
     "text": "[m]です",
-    "translation": "[m]"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message40",
     "id": "40",
     "text": "・・・",
-    "translation": "・・・"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message41",
     "id": "41",
     "text": "砂サボテンのサラダ　１００ネカ",
-    "translation": "仙人掌沙拉　１００才贝"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message42",
     "id": "42",
     "text": "キリキリソテー　　　３００ネカ",
-    "translation": "唧唧虫煎肉　　　３００才贝"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message43",
     "id": "43",
     "text": "黒キャビア　　　　　　　時ネカ",
-    "translation": "黑鱼子酱　　　　　　　限时才贝"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message44",
     "id": "44",
     "text": "やっぱりいらない",
-    "translation": "果然还是不要了"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message45",
     "id": "45",
     "text": "食べる",
-    "translation": "要吃"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message46",
     "id": "46",
     "text": "いらない",
-    "translation": "不要"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message47",
     "id": "47",
     "text": "そうです",
-    "translation": "是的"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message48",
     "id": "48",
     "text": "ちがいます",
-    "translation": "不是"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message49",
     "id": "49",
     "text": "はいよ",
-    "translation": "给你"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message50",
     "id": "50",
     "text": "はいさ",
-    "translation": "拿好"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message51",
     "id": "51",
     "text": "ほいさ",
-    "translation": "来啦"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message52",
     "id": "52",
     "text": "できたよ",
-    "translation": "做好啦"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message53",
     "id": "53",
     "text": "そのサラダは[n]砂サボテンを使っています",
-    "translation": "这款沙拉[n]用的可是沙漠仙人掌哟"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message54",
     "id": "54",
     "text": "どうです[n]サボテンなのに[n]キノコの様な味がするでしょう？",
-    "translation": "怎么样呀[n]明明是仙人掌[n]是不是却有蘑菇一样的味道？"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message55",
     "id": "55",
     "text": "あっ！　そういえば…[p]キノコで思い出したんですが[n]ちょっと不思議な話しを[n]聞いてください[p]食べながらで結構ですよ",
-    "translation": "啊！　对了…[p]说到蘑菇，我想起一件事[n]有个有点奇怪的故事[n]想讲给你听[p]边吃边听也没关系哟"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message56",
     "id": "56",
     "text": "少し前のことです…[p]あれはたしか[n]冷たい雨が降った[n]次の日でした[p]ワタシは珍しい食材を求めて[n]キノコの森に行ったのです",
-    "translation": "是不久前的事啦…[p]记得那天[n]下过一场冷雨[n]第二天[p]我为了寻找稀有的食材[n]去了蘑菇森林"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message57",
     "id": "57",
     "text": "そのソテーには[n]キリキリ虫を使っています[p]なんでもこれを食べると[n]魚釣りの調子が上がるそうで[p]ガマカツさんという[n]釣り師の方の[n]お気に入りのメニューです",
-    "translation": "这款煎肉[n]用的可是唧唧虫哟[p]听说吃了这个[n]钓鱼的运气会变好呢[p]是一位叫蒲克的[n]钓鱼师傅[n]超爱的菜品哟"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message58",
     "id": "58",
     "text": "これは[n]フローレンスさんから[n]アドバイスを頂いた料理です[p]黒キャビアと呼ばれる[n]あるモノを[n]軽く火であぶりました",
-    "translation": "这道菜[n]我是听了佛罗伦斯先生的建议做的[p]把一种叫做[n]黑鱼子酱的东西[n]稍微烤了一下"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message59",
     "id": "59",
     "text": "目の前で消えてしまった[n]フローレンスさん[p]あれ以来　行方不明ですが[n]いったいどこへ[n]行ってしまったのでしょう",
-    "translation": "但佛罗伦斯先生[n]之后便在我的眼前消失了[p]从那以后他便下落不明[n]到底是去了哪里呢"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message60",
     "id": "60",
     "text": "んっ！？",
-    "translation": "嗯！？"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message61",
     "id": "61",
     "text": "フッ　フローレンスさん！[p]いっ　いったい[n]どこに行ってたんですか？[p]キノコの森で消えてしまってから[n]ずいぶん探したんですよ…",
-    "translation": "呼　佛罗伦斯先生！[p]你、你到底[n]去了哪里呀？[p]自从在蘑菇森林消失以后[n]我找了你好久好久…"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message62",
     "id": "62",
     "text": "あっ[m]さん[n]勇者さんを起こすとうるさいから[n]静かにお願いしますね",
-    "translation": "啊，[m]先生[n]吵醒勇者先生就麻烦了[n]请小声一点"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message63",
     "id": "63",
     "text": "なんでも[n]竜の城が[n]見つからないとかで…",
-    "translation": "好像他是[n]找不到龙之城什么的…"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message64",
     "id": "64",
     "text": "荒れちゃって大変なんですよ",
-    "translation": "闹得可凶了，真没办法呀"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message65",
     "id": "65",
     "text": "クリスは[n]勇者に抱き着かれて[n]アルバイト辞めちゃうし[p]お客さんは寄り付かないしで[n]迷惑もいいとこです",
-    "translation": "克莉丝我[n]被勇者缠着不放[n]差点就辞掉打工了[p]客人也不敢来了[n]真是麻烦透顶呀"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message66",
     "id": "66",
     "text": "早いとこ竜の城が[n]見つかってくれると[n]いいんですが…",
-    "translation": "真希望他能快点[n]找到龙之城呀…"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message67",
     "id": "67",
     "text": "や…　やめてください…[n]起こすと暴れるんですから",
-    "translation": "请…　请别这样…[n]吵醒他可就遭了"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message68",
     "id": "68",
     "text": "ほんとうに[n]やめてくださいってば…",
-    "translation": "真的[n]请你不要这样…"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message69",
     "id": "69",
     "text": "知りませんよ[n]どうなっても…",
-    "translation": "会发生什么[n]我可不知道哦…"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message70",
     "id": "70",
     "text": "あ～あ…",
-    "translation": "啊～啊…"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message71",
     "id": "71",
     "text": "勇者がいなくなって[n]やっと[n]もとの平穏が戻りました[p]誰かにお礼を言いたくて…[n]ありがとう…",
-    "translation": "勇者终于走了[n]终于[n]一切恢复原来的平静了[p]真想对老天说声谢谢啊…[n]谢谢你…"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message72",
     "id": "72",
     "text": "いらっしゃいませ",
-    "translation": "欢迎光临"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message73",
     "id": "73",
     "text": "いらっしゃい[n]地味な店ですが[n]味の方は保証しますよ…",
-    "translation": "欢迎呀[n]虽然是家不起眼的小店[n]但味道绝对有保障哟…"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message74",
     "id": "74",
     "text": "なんすかそれ？",
-    "translation": "那是什么呀？"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message75",
     "id": "75",
     "text": "そんなのこっちが聞きたいわい[p]しかしずいぶん長くて[n]夢みたいなトリップじゃった",
-    "translation": "这话该我们问你才对[p]不过这趟旅程[n]真是又长又像做梦一样"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message76",
     "id": "76",
     "text": "ついさっきまで[n]ワシの噂話をしていたろう[p]それが聞こえたんで[n]音のする方へ歩いたら[n]ここに出たってわけじゃよ",
-    "translation": "刚才你们[n]不是在聊我的传闻吗[p]我听到了[n]顺着声音走过来[n]就到这儿了"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message77",
     "id": "77",
     "text": "ところで[n]あんた誰じゃ？[p]奥のあんたも…[p]ケンジの嫁さんか？",
-    "translation": "对了[n]你是谁呀？[p]里面那位是…[p]健司的老婆？"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message78",
     "id": "78",
     "text": "わっはっはっ…[n]元気のいいオナゴじゃな[p]ところでケンジよ[n]ワシはキノコの森へ戻るぞ[p]キノコを見つけて[n]もう一度トリップするんじゃ",
-    "translation": "哇哈哈哈…[n]真是个有活力的小姑娘呀[p]对了健司呀[n]我要回蘑菇森林了[p]等找到蘑菇了[n]再去旅行一趟"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message79",
     "id": "79",
     "text": "さらばじゃ",
-    "translation": "再见了"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message80",
     "id": "80",
     "text": "ごめんなさい[n]お金が足りないみたい[p]また来てくださいね",
-    "translation": "对不起呀[n]好像钱不够呢[p]下次再来呀"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message81",
     "id": "81",
     "text": "ちょっと前まで[n]勇者が飲んだくれてて[n]それは大変だったんです…",
-    "translation": "不久前呀[n]勇者在这里喝得酩酊大醉[n]真是折腾死我了…"
+    "translation": ""
   },
   {
     "file": "cyun_str.c",
     "label": "message82",
     "id": "82",
     "text": "すいません…[n]クリスがいないんで[n]今日は休みです",
-    "translation": "不好意思…[n]克莉丝不在[n]今天休息"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message00",
     "id": "0",
     "text": "はじめまして。[p]ワタシは[n]この店でアルバイトしている[n]クリスよ。[p]近いうちに[n]アイドル歌手として[n]デビューする予定なの。",
-    "translation": "初次见面～[p]我是[n]在这家店打工的[n]克莉丝哟。[p]很快就准备[n]要以偶像歌手的身份[n]出道啦。"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message01",
     "id": "1",
     "text": "だから応援してね。",
-    "translation": "请一定要支持我哦。"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message02",
     "id": "2",
     "text": "ところであなたお客さんでしょ[n]なんて名前なの？",
-    "translation": "对了，你是客人吧[n]你叫什么名字呀？"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message03",
     "id": "3",
     "text": "もう！[n]いじわるしないで[n]名前を教えて",
-    "translation": "讨厌啦！[n]别捉弄人了[n]告诉我名字吧"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message04",
     "id": "4",
     "text": "[m]さんね。よろしく。",
-    "translation": "是[m]先生呀。请多指教。"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message05",
     "id": "5",
     "text": "ところでお店なんだけど[n]今日はお休みよ。[p]今日はっていうより[n]今日もお休み何だけど…",
-    "translation": "对了关于店的话[n]今天暂时是休息哦。[p]与其说是暂时[n]不如说今天不出意外的是休息…"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message06",
     "id": "6",
     "text": "オーナーのケンジさんがね[p]いい食材がないときと[n]納得できるファオン・ド・ボーが[n]できない日はお店を開けないの",
-    "translation": "店主的健司先生[p]没有好食材的时候[n]或者做不出满意的鹅肝料理时[n]就不会开店营业的"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message07",
     "id": "7",
     "text": "ほらここ…",
-    "translation": "你看这里…"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message08",
     "id": "8",
     "text": "ここにね[n]大きな骨がぶら下がっていれば[n]お店が開いているっていう目印よ",
-    "translation": "这里[n]只有挂着一根大骨头时[n]才说明正在营业哟"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message09",
     "id": "9",
     "text": "たまには開いてるから[n]また来てみてね",
-    "translation": "我们偶尔会开店的[n]欢迎下次再来呀"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message10",
     "id": "10",
     "text": "たまには開いてるから[n]また来てみてね",
-    "translation": "我们偶尔会开店的[n]欢迎下次再来呀"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message11",
     "id": "11",
     "text": "あっ[m]さん！[n]ちょっと聞いてくれる？",
-    "translation": "呀[m]先生！[n]能听我说两句吗？"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message12",
     "id": "12",
     "text": "ケンジさんには悪いんだけど[n]クリスバイトやめちゃった…",
-    "translation": "虽然对不起健司先生[n]但克莉丝我辞职啦…"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message13",
     "id": "13",
     "text": "だって変なお客さんばっかりで[n]スカウトの人なんか[n]ぜんぜん来ないんだもん",
-    "translation": "因为这里净是些奇怪的客人[n]而且星探什么的[n]根本就不来这里嘛"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message14",
     "id": "14",
     "text": "それに勇者がサイテーでね[n]お酒飲むし[n]暴れるし…　抱きつくし…[p]思い出しただけでも[n]アタマきちゃう！！",
-    "translation": "而且勇那个者超级讨厌的[n]又喝酒[n]又大闹…　还抱着我不放…[p]光是想想[n]就头疼死啦！！"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message15",
     "id": "15",
     "text": "だから貯金を全部使って[n]自分でＭＤプレスしたんだ[n]インディーズアイドルってやつ…[p]あとは衣装さえそろえば[n]ファンの集いが[n]できるのに…",
-    "translation": "所以我把积蓄全花光了[n]自己压制了一张ＭＤ[n]就像那种独立偶像一样…[p]要是能凑齐演出服[n]举办粉丝见面会就好了…"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message16",
     "id": "16",
     "text": "どうして！？[n]少しくらい[n]クリスの話しを聞いてよ",
-    "translation": "为什么呀！？[n]就不能[n]听听克莉丝的话嘛"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message17",
     "id": "17",
     "text": "なにそれ？[n]クリスわか～んない",
-    "translation": "那是什么呀？[n]克莉丝不懂哦～"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message18",
     "id": "18",
     "text": "きゃ～っ！[p]フリフリしてて[n]かわいい服！！[n]まるで妖精みたいね[p]これでファンの集いができるわ[n][m]さんだ～い好き",
-    "translation": "呀～！[p]轻飘飘的[n]好可爱的衣服！！[n]简直像小精灵一样呢[p]这样就能举办粉丝见面会啦[n]最爱[m]先生了～"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message19",
     "id": "19",
     "text": "さぁ！[n]ファンの集いをしなくっちゃ[p]着替えるから[n]ちょっとまってね",
-    "translation": "好啦！[n]得赶紧举办粉丝见面会啦[p]我去换衣服[n]等我一下呀"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message20",
     "id": "20",
     "text": "さぁ！[n]ファンの集いをはじめるわよ[p]クリスにゲームで勝てば[n]デビューＭＤをプレゼント！！",
-    "translation": "好啦！[n]粉丝见面会现在开始哟[p]要是能在游戏里赢了克莉丝[n]就赠送出道的ＭＤ哟！！"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message21",
     "id": "21",
     "text": "ゲームにチャレンジする？",
-    "translation": "要挑战游戏吗？"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message22",
     "id": "22",
     "text": "ルールはかんたん[p]クリスと[n]「あっちむいてホイ」して[n]先に３勝したらＭＤプレゼントよ[p]さぁ　レッツチャレンジ！！",
-    "translation": "规则超简单的[p]和克莉丝[n]玩「看这边」[n]先赢３局的话，就送ＭＤ哟[p]好啦　快来挑战吧！！"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message23",
     "id": "23",
     "text": "どうして？[n]チャレンジして[n]ほしかったのになぁ",
-    "translation": "为什么呀？[n]人家还想让你[n]挑战呢"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message24",
     "id": "24",
     "text": "じゃんけん",
-    "translation": "石头剪刀布"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message25",
     "id": "25",
     "text": "けん",
-    "translation": "剪刀"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message26",
     "id": "26",
     "text": "ぽい",
-    "translation": "布"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message27",
     "id": "27",
     "text": "しょ",
-    "translation": "石头"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message28",
     "id": "28",
     "text": "あいこで",
-    "translation": "平局啦"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message29",
     "id": "29",
     "text": "あっちむいて",
-    "translation": "看这边～"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message30",
     "id": "30",
     "text": "じゃんけんかったわ",
-    "translation": "是我赢啦"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message31",
     "id": "31",
     "text": "じゃんけんまけちゃった",
-    "translation": "输掉了"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message32",
     "id": "32",
     "text": "やったね　勝った！！",
-    "translation": "太棒啦　我赢啦！！"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message33",
     "id": "33",
     "text": "え～ん　負けちゃった…",
-    "translation": "呜～　输啦…"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message34",
     "id": "34",
     "text": "もういっかい！",
-    "translation": "再来一次！"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message35",
     "id": "35",
     "text": "ほい",
-    "translation": "好"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message36",
     "id": "36",
     "text": "[m]です",
-    "translation": "[m]先生"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message37",
     "id": "37",
     "text": "・・・",
-    "translation": "・・・"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message38",
     "id": "38",
     "text": "いいよ",
-    "translation": "好"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message39",
     "id": "39",
     "text": "やだよ",
-    "translation": "不要"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message40",
     "id": "40",
     "text": "する",
-    "translation": "要"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message41",
     "id": "41",
     "text": "しない",
-    "translation": "不要"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message42",
     "id": "42",
     "text": "ぐー",
-    "translation": "石头"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message43",
     "id": "43",
     "text": "ちょき",
-    "translation": "剪刀"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message44",
     "id": "44",
     "text": "ぱー",
-    "translation": "布"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message45",
     "id": "45",
     "text": "ぽい",
-    "translation": "布"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message46",
     "id": "46",
     "text": "しょ",
-    "translation": "石头"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message47",
     "id": "47",
     "text": "ともＰ上向け",
-    "translation": "双手向上"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message48",
     "id": "48",
     "text": "ともＰ下向け",
-    "translation": "双手向下"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message49",
     "id": "49",
     "text": "ともＰ左向け",
-    "translation": "双手向左"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message50",
     "id": "50",
     "text": "ともＰ右向け",
-    "translation": "双手向右"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message51",
     "id": "51",
     "text": "ともＰが上向いた",
-    "translation": "双手朝上了"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message52",
     "id": "52",
     "text": "ともＰが下向いた",
-    "translation": "双手朝下了"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message53",
     "id": "53",
     "text": "ともＰが左向いた",
-    "translation": "双手朝左了"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message54",
     "id": "54",
     "text": "ともＰが右向いた",
-    "translation": "双手朝右了"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message55",
     "id": "55",
     "text": "[v]勝[v2]敗よ！[n]もっとチャレンジする？",
-    "translation": "现在是[v]胜[v2]败哟！[n]还要再来挑战吗？"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message56",
     "id": "56",
     "text": "ＭＤ上げたかったのに[n]残念でした！[n]クリスの勝ちで～す[p]またチャレンジしてね…",
-    "translation": "本来想送出份ＭＤ的[n]真可惜呀！[n]是克莉丝赢啦～[p]下次再来挑战哦…"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message57",
     "id": "57",
     "text": "おめでとうございま～す[n]クリスのデビューシングル[n]「ケラマーゴ」をプレゼント！！[p]まいにち聞いてね",
-    "translation": "恭喜你～[n]赠送给你克莉丝的出道单曲[n]「ケラマーゴ」（芝麻开门）！！[p]记得每天都要听哦"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message58",
     "id": "58",
     "text": "さぁ　がんばろう！！",
-    "translation": "好啦　加油吧！！"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message59",
     "id": "59",
     "text": "スピ…　スピ…　スピ…",
-    "translation": "嘶…　嘶…　嘶…"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message60",
     "id": "60",
     "text": "[n]～つれづれ新聞　号外！～",
-    "translation": "[n]～闲趣新闻　号外！～"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message61",
     "id": "61",
     "text": "たずね人[n]勇者[y][p][L]竜の城へ向かっていると[n][L]思われていた勇者は消息不明。[p][L]勇者を探せ[n][L]勇者を探せ[n][L]勇者を探せ",
-    "translation": "寻人启事[n]勇者[y][p][L]本应前往龙之城的勇者，[n][L]如今下落不明。[p][L]请寻找勇者[n][L]请寻找勇者[n][L]请寻找勇者"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
@@ -10203,21 +10203,21 @@
     "label": "message63",
     "id": "63",
     "text": "ゴミ箱",
-    "translation": "垃圾箱"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message64",
     "id": "64",
     "text": "タオの好物ＧＥＴ！",
-    "translation": "获得了多奥喜欢的玩具！"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
     "label": "message65",
     "id": "65",
     "text": "クリスを応援してね！",
-    "translation": "一定要应援克莉丝哦！"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
