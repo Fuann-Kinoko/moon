@@ -74,7 +74,7 @@
     "label": "message10",
     "id": "10",
     "text": "黄昏キャニオンの男[n]彼の正体は‥",
-    "translation": "黄昏峡谷的那个男人[n]他的真身是‥"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -130,7 +130,7 @@
     "label": "message18",
     "id": "18",
     "text": "玉屋平吉のハートに[n]火がつきましたよ",
-    "translation": "成功重新点燃了[n]玉屋平吉的心"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -284,7 +284,7 @@
     "label": "message40",
     "id": "40",
     "text": "ケンジが商売を再開しました",
-    "translation": "健司的生意再次开张了"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -298,7 +298,7 @@
     "label": "message42",
     "id": "42",
     "text": "モンスターライブを見ました",
-    "translation": "看完了怪物的Ｌｉｖｅ"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -326,7 +326,7 @@
     "label": "message46",
     "id": "46",
     "text": "キュリオの掘り出し物を[n]買っちゃいました",
-    "translation": "终于买了[n]柯里奥店里的捡漏品"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -340,7 +340,7 @@
     "label": "message48",
     "id": "48",
     "text": "ヨシダが再びやる気を出しました[n]これもフクロウ先生のおかげです",
-    "translation": "多亏了猫头鹰老师[n]吉田重新打起精神了"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -2524,14 +2524,14 @@
     "label": "message11",
     "id": "11",
     "text": "クリスチャン[n]ＭＤデビューマダカナ",
-    "translation": "克莉丝酱，，，[n]还没有ＭＤ出道吗，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message12",
     "id": "12",
     "text": "オバケノ記憶[n]食ベ物持ッテ[n]イザ絵ノ中ヘー！",
-    "translation": "幽灵的记忆，，，[n]带着食物过去，，，[n]潜入绘画之中！"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
@@ -2566,14 +2566,14 @@
     "label": "message17",
     "id": "17",
     "text": "ガマカツノ釣リコンテスト[n]ガンバッテイッパイ釣レ",
-    "translation": "蒲克的钓鱼大赛，，，[n]加把劲多钓点，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message18",
     "id": "18",
     "text": "[n]玉屋ノ魂ニ火ヲツケテ‥",
-    "translation": "[n]让玉屋之魂重新燃起，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
@@ -2587,21 +2587,21 @@
     "label": "message20",
     "id": "20",
     "text": "マンガ家ハ[n]マンガ描イテコソ[n]マンガ家ナノダ",
-    "translation": "漫画家，，，[n]就得画漫画，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message21",
     "id": "21",
     "text": "風車庵ノオジイチャン[n]何カ趣味ガアルノデハ？",
-    "translation": "风车庵那个老头，，，[n]好像有什么爱好来着，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message22",
     "id": "22",
     "text": "アダーだからありえない",
-    "translation": "阿达就别想猜透了"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
@@ -2622,7 +2622,7 @@
     "label": "message25",
     "id": "25",
     "text": "ロケット完成シタラ[n]宇宙デ会エルカモ‥",
-    "translation": "火箭完成之后，，，[n]在宇宙说不定能遇上，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
@@ -2664,7 +2664,7 @@
     "label": "message31",
     "id": "31",
     "text": "釣リコンテスト知ッテル？[n][z8]ノ日ニヤッテル",
-    "translation": "知道钓鱼大赛吗，，，[n]都在[z8]之日举办，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
@@ -2699,49 +2699,49 @@
     "label": "message36",
     "id": "36",
     "text": "[n]花粉プンプンプン",
-    "translation": "[n]传授花粉，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message37",
     "id": "37",
     "text": "[n]ジンギスカン！",
-    "translation": "[n]成吉思汗！"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message38",
     "id": "38",
     "text": "ゲームステーション[n]欲シイ人イナイカナ",
-    "translation": "Ｇａｍｅｓｔａｔｉｏｎ，，，[n]有个人对这东西感兴趣，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message39",
     "id": "39",
     "text": "チッチャイ字ハ[n]拡大シナイト読メナイヨ",
-    "translation": "小的看不清的字，，，[n]用放大镜来读吧，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message40",
     "id": "40",
     "text": "山猫軒ハ[n]チャント営業シテマスカネ？",
-    "translation": "山猫轩那地方，，，[n]有在正常营业吗，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message41",
     "id": "41",
     "text": "クリスチャンノライブ[n]見タイナー[n]衣装カワイインダロナー",
-    "translation": "克莉丝的Ｌｉｖｅ，，，[n]真想看啊，，，[n]服装肯定很好看吧，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message42",
     "id": "42",
     "text": "動物バンドノライブ[n]見テミタイモノデスナー[n]メンバーガ　ソロワナイトネ",
-    "translation": "动物乐队的Ｌｉｖｅ，，，[n]还真想去看一场，，，[n]不过得先集齐成员才行，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
@@ -2762,7 +2762,7 @@
     "label": "message45",
     "id": "45",
     "text": "腕ニ自信アル職人ダッテ[n]挫折スル事ガアル",
-    "translation": "就算是自信的职人，，，[n]背地里也有些挫折，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
@@ -8544,7 +8544,7 @@
     "label": "message00",
     "id": "0",
     "text": "なんだい、それ？",
-    "translation": "那是什么？"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
@@ -8642,7 +8642,7 @@
     "label": "message14",
     "id": "14",
     "text": "うちのパンは人気があるんで[n]すぐ売り切れるんですよ。",
-    "translation": "我们家的面包还是挺受欢迎的[n]很快就卖光了。"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
@@ -8656,7 +8656,7 @@
     "label": "message16",
     "id": "16",
     "text": "こ、こんにちわ",
-    "translation": "早，早上好"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
@@ -8768,7 +8768,7 @@
     "label": "message32",
     "id": "32",
     "text": "モグモグモグモグモグモグモグモグモグモグモグモグモグモグ",
-    "translation": "嚼嚼嚼嚼嚼嚼嚼嚼嚼嚼嚼嚼"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
@@ -8789,7 +8789,7 @@
     "label": "message35",
     "id": "35",
     "text": "ようっ！[n]俺はホームレスのガセってんだ[n]よろしくな",
-    "translation": "哟！[n]老子叫伽世，是个流浪汉[n]请多关照"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
@@ -8803,28 +8803,28 @@
     "label": "message37",
     "id": "37",
     "text": "そりゃ、ちっとばかし[n]難しい質問じゃだぜ",
-    "translation": "那啥，你这问题[n]还真有点难住我了啊"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
     "label": "message38",
     "id": "38",
     "text": "そりゃ、ちっとばかし[n]難しい質問じゃだぜ",
-    "translation": "那啥，你这问题[n]还真有点难住我了啊"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
     "label": "message39",
     "id": "39",
     "text": "そりゃ、ちっとばかし[n]難しい質問じゃだぜ",
-    "translation": "那啥，你这问题[n]还真有点难住我了啊"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
     "label": "message40",
     "id": "40",
     "text": "そりゃ、ちっとばかし[n]難しい質問じゃだぜ",
-    "translation": "那啥，你这问题[n]还真有点难住我了啊"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
@@ -8838,77 +8838,77 @@
     "label": "message42",
     "id": "42",
     "text": "そりゃ、ちっとばかし[n]難しい質問じゃだぜ",
-    "translation": "那啥，你这问题[n]还真有点难住我了啊"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
     "label": "message43",
     "id": "43",
     "text": "そりゃ、ちっとばかし[n]難しい質問じゃだぜ",
-    "translation": "那啥，你这问题[n]还真有点难住我了啊"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
     "label": "message44",
     "id": "44",
     "text": "そりゃ、ちっとばかし[n]難しい質問じゃだぜ",
-    "translation": "那啥，你这问题[n]还真有点难住我了啊"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
     "label": "message45",
     "id": "45",
     "text": "そりゃ、ちっとばかし[n]難しい質問じゃだぜ",
-    "translation": "那啥，你这问题[n]还真有点难住我了啊"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
     "label": "message46",
     "id": "46",
     "text": "そりゃ、ちっとばかし[n]難しい質問じゃだぜ",
-    "translation": "那啥，你这问题[n]还真有点难住我了啊"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
     "label": "message47",
     "id": "47",
     "text": "そりゃ、ちっとばかし[n]難しい質問じゃだぜ",
-    "translation": "那啥，你这问题[n]还真有点难住我了啊"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
     "label": "message48",
     "id": "48",
     "text": "そりゃ、ちっとばかし[n]難しい質問じゃだぜ",
-    "translation": "那啥，你这问题[n]还真有点难住我了啊"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
     "label": "message49",
     "id": "49",
     "text": "そりゃ、ちっとばかし[n]難しい質問じゃだぜ",
-    "translation": "那啥，你这问题[n]还真有点难住我了啊"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
     "label": "message50",
     "id": "50",
     "text": "そりゃ、ちっとばかし[n]難しい質問じゃだぜ",
-    "translation": "那啥，你这问题[n]还真有点难住我了啊"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
     "label": "message51",
     "id": "51",
     "text": "ようっ！[n]俺はホームレスのガセなのじゃ。",
-    "translation": "哟！[n]我就是流浪汉伽世。"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
     "label": "message52",
     "id": "52",
     "text": "ベイカーはよ[n]気は弱いけど[n]パン作りはうめえんだなのじゃ",
-    "translation": "贝卡那小子[n]胆子是小了点[n]但做起面包来可真不赖啊"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
@@ -8922,14 +8922,14 @@
     "label": "message54",
     "id": "54",
     "text": "早く悪い竜を倒せるといいわね",
-    "translation": "要是能早点打倒那条坏龙就好了呢"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
     "label": "message55",
     "id": "55",
     "text": "子供の頃はワンダとよく[n]お散歩したわ",
-    "translation": "小时候，我还常和旺达[n]一起散步呢"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
@@ -8943,7 +8943,7 @@
     "label": "message57",
     "id": "57",
     "text": "ノージくんはこの国に[n]勉強しに来たって言うけど[p]子供は遊ぶのが[n]勉強みたいなものよね",
-    "translation": "虽然诺奇君说他是来这个国家[n]学习的[p]但对孩子来说[n]玩耍不就是学习嘛"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
@@ -8957,7 +8957,7 @@
     "label": "message59",
     "id": "59",
     "text": "この町には鳥さんが[n]たくさんいるでしょ？[p]みんな王様の友達なのよ",
-    "translation": "这个镇子里有很多小鸟对吧？[p]它们可都是国王的朋友哦"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
@@ -8978,35 +8978,35 @@
     "label": "message62",
     "id": "62",
     "text": "え？私に？",
-    "translation": "哎？给我的？"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
     "label": "message63",
     "id": "63",
     "text": "これ、ほんと？[p]へ～[p]そっか～[p]うふふ[p]じゃあ、私のお返事も[n]彼に渡してくれる？",
-    "translation": "这个，是真的吗？[p]诶～[p]是这样啊～[p]呵呵[p]那么，能请你也把我的回信[n]交给他吗？"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
     "label": "message64",
     "id": "64",
     "text": "あら‥[y]！？[p] ‥じゃないわよねぇ[n]だって、[y]は[n]死んじゃったんだもんね‥[p]あ～驚いた",
-    "translation": "哎呀‥[y]！？[p] ‥不可能是他呢[n]因为[y][n]早就已经走了‥[p]呼～真是吓我一跳"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
     "label": "message65",
     "id": "65",
     "text": "私、フローラというの[n]公園で、花屋をやってるのよ",
-    "translation": "我叫做芙萝拉。[n]在公园那边经营着一家花店哦"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
     "label": "message66",
     "id": "66",
     "text": "このへんも[n]お花でいっぱいにしたいなぁ",
-    "translation": "真想这里[n]也充满鲜花呀"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
@@ -9041,7 +9041,7 @@
     "label": "message71",
     "id": "71",
     "text": "白い紙切れが入っていました",
-    "translation": "有一小片白纸"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
@@ -9055,7 +9055,7 @@
     "label": "message73",
     "id": "73",
     "text": "ところでよぉ[p]おめぇ[n]そんな紙切れもらって[n]嬉しいかぁ？[p]俺っちはよぉ、[n]気に入った奴にだけ[n]宝物を分けてやるのよぉ[p]薄っぺらな紙切れとは[n]一味違うぜぇ[p]ほらよ",
-    "translation": "话说回来啊[p]你[n]拿到那种纸片子[n]有啥可高兴的？[p]老子我呢[n]只有看得上眼的人[n]才分他点儿宝贝[p]跟那薄溜溜的纸片子[n]可不是一个路数[p]喏，拿着"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
@@ -9069,14 +9069,14 @@
     "label": "message75",
     "id": "75",
     "text": "ウイ～～～ッ",
-    "translation": "呜咿～～～"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
     "label": "message76",
     "id": "76",
     "text": "ヒックッ[n]ヒックッ[p]‥べつに泣いてなんか[n]いません‥[p]ヒックッ[n]ヒックッ",
-    "translation": "呜…[n]呜…[p]…我才没[n]哭呢…[p]呜…[n]呜…"
+    "translation": ""
   },
   {
     "file": "bars_str_cat_op.c",
@@ -9195,7 +9195,7 @@
     "label": "message02",
     "id": "2",
     "text": "あら[m]さん[n]お店が開いててよかったですね",
-    "translation": "啊，[m]先生[n]幸好店开着呢"
+    "translation": "呀，[m]先生[n]幸好店开着呢"
   },
   {
     "file": "cyun_str.c",
@@ -9216,7 +9216,7 @@
     "label": "message05",
     "id": "5",
     "text": "もう！[n]いじわるしないで[n]名前を教えて",
-    "translation": "真是的！[n]别捉弄人了[n]告诉我名字吧"
+    "translation": "讨厌啦！[n]别捉弄人了[n]告诉我名字吧"
   },
   {
     "file": "cyun_str.c",
@@ -9307,7 +9307,7 @@
     "label": "message18",
     "id": "18",
     "text": "この席へどうぞ",
-    "translation": "请到这边坐"
+    "translation": "请到这边座位来坐"
   },
   {
     "file": "cyun_str.c",
@@ -9370,21 +9370,21 @@
     "label": "message27",
     "id": "27",
     "text": "はい[n]おまちどうさま[n]冷めないうちにどうぞ",
-    "translation": "菜上来了[n]久等了[n]还请趁热尝尝"
+    "translation": "来啦[n]久等啦[n]还请趁热尝尝"
   },
   {
     "file": "cyun_str.c",
     "label": "message28",
     "id": "28",
     "text": "はい[n]おまちどうさま[n]どうぞ食べてください",
-    "translation": "菜上来了[n]久等了[n]请慢慢吃呀"
+    "translation": "来啦[n]久等啦[n]请慢慢吃呀"
   },
   {
     "file": "cyun_str.c",
     "label": "message29",
     "id": "29",
     "text": "はい[n]おまちどうさま[n]サラダはカラダにいいですよ",
-    "translation": "菜上来了[n]久等了[n]沙拉对身体很好哟"
+    "translation": "来啦[n]久等啦[n]沙拉对身体很好哟"
   },
   {
     "file": "cyun_str.c",
@@ -9419,21 +9419,21 @@
     "label": "message34",
     "id": "34",
     "text": "なに言ってんのよ[n]あんたモウロクしてんの？[p]わたしはクリス[n]アイドルデビューするまで[n]ここでバイトしてんの",
-    "translation": "你在说什么啊[n]你老糊涂啦？[p]我叫克莉丝[n]在偶像出道之前[n]都会在这里打工的"
+    "translation": "你在说什么啊[n]你糊涂啦？[p]我是克莉丝呀[n]在偶像出道之前[n]都会在这里打工的"
   },
   {
     "file": "cyun_str.c",
     "label": "message35",
     "id": "35",
     "text": "それにサラダを食べているのは[n]お客さんの[m]さん[p]わかったッ…？",
-    "translation": "而正在吃沙拉的那位[n]就是客人[m][p]搞清楚了吗…？"
+    "translation": "而且正在吃沙拉的[n]就是客人[m]您自己呀[p]还好吗…？"
   },
   {
     "file": "cyun_str.c",
     "label": "message36",
     "id": "36",
     "text": "もう！[p]変な人ばっかりで[n]クリス　悲しくなっちゃう…[p]スカウトの人なんて[n]ぜんぜん来ないし！！",
-    "translation": "真是的！[p]怎么净是些奇怪的人[n]克莉丝都要伤心死了…[p]星探什么的[n]根本就不来这里嘛！！"
+    "translation": "讨厌啦！[p]怎么净是些奇怪的人[n]克莉丝都要伤心死了…[p]星探什么的[n]根本就不来这里嘛！！"
   },
   {
     "file": "cyun_str.c",
@@ -9468,21 +9468,21 @@
     "label": "message41",
     "id": "41",
     "text": "砂サボテンのサラダ　１００ネカ",
-    "translation": "仙人掌沙拉　　　　　１００才贝"
+    "translation": "仙人掌沙拉　１００才贝"
   },
   {
     "file": "cyun_str.c",
     "label": "message42",
     "id": "42",
     "text": "キリキリソテー　　　３００ネカ",
-    "translation": "唧唧虫煎肉　　　　　３００才贝"
+    "translation": "唧唧虫煎肉　　　３００才贝"
   },
   {
     "file": "cyun_str.c",
     "label": "message43",
     "id": "43",
     "text": "黒キャビア　　　　　　　時ネカ",
-    "translation": "黑鱼子酱　　　　　　　限时提供"
+    "translation": "黑鱼子酱　　　　　　　限时才贝"
   },
   {
     "file": "cyun_str.c",
@@ -9524,7 +9524,7 @@
     "label": "message49",
     "id": "49",
     "text": "はいよ",
-    "translation": "好嘞"
+    "translation": "给你"
   },
   {
     "file": "cyun_str.c",
@@ -9552,28 +9552,28 @@
     "label": "message53",
     "id": "53",
     "text": "そのサラダは[n]砂サボテンを使っています",
-    "translation": "这款沙拉[n]用的素材可是沙漠仙人掌"
+    "translation": "这款沙拉[n]用的可是沙漠仙人掌哟"
   },
   {
     "file": "cyun_str.c",
     "label": "message54",
     "id": "54",
     "text": "どうです[n]サボテンなのに[n]キノコの様な味がするでしょう？",
-    "translation": "怎么样[n]是不是明明是仙人掌[n]却有蘑菇一样的味道？"
+    "translation": "怎么样呀[n]明明是仙人掌[n]是不是却有蘑菇一样的味道？"
   },
   {
     "file": "cyun_str.c",
     "label": "message55",
     "id": "55",
     "text": "あっ！　そういえば…[p]キノコで思い出したんですが[n]ちょっと不思議な話しを[n]聞いてください[p]食べながらで結構ですよ",
-    "translation": "啊！　对了…[p]说到蘑菇，我想起一件事[n]这件事说来也有点稀奇[p]边吃边听也没关系"
+    "translation": "啊！　对了…[p]说到蘑菇，我想起一件事[n]有个有点奇怪的故事[n]想讲给你听[p]边吃边听也没关系哟"
   },
   {
     "file": "cyun_str.c",
     "label": "message56",
     "id": "56",
     "text": "少し前のことです…[p]あれはたしか[n]冷たい雨が降った[n]次の日でした[p]ワタシは珍しい食材を求めて[n]キノコの森に行ったのです",
-    "translation": "是不久前的事…[p]记得那天[n]下过一场冷雨[n]第二天[p]我为了寻找稀有的食材[n]去了蘑菇森林"
+    "translation": "是不久前的事啦…[p]记得那天[n]下过一场冷雨[n]第二天[p]我为了寻找稀有的食材[n]去了蘑菇森林"
   },
   {
     "file": "cyun_str.c",
@@ -9594,7 +9594,7 @@
     "label": "message59",
     "id": "59",
     "text": "目の前で消えてしまった[n]フローレンスさん[p]あれ以来　行方不明ですが[n]いったいどこへ[n]行ってしまったのでしょう",
-    "translation": "佛罗伦斯先生[n]就这样在我的眼前消失了[p]自那以后他便下落不明[n]也不知道是去了哪里"
+    "translation": "但佛罗伦斯先生[n]之后便在我的眼前消失了[p]从那以后他便下落不明[n]到底是去了哪里呢"
   },
   {
     "file": "cyun_str.c",
@@ -9608,7 +9608,7 @@
     "label": "message61",
     "id": "61",
     "text": "フッ　フローレンスさん！[p]いっ　いったい[n]どこに行ってたんですか？[p]キノコの森で消えてしまってから[n]ずいぶん探したんですよ…",
-    "translation": "啊　佛罗伦斯先生！[p]你、你到底[n]去了哪里？[p]自从在蘑菇森林消失以后[n]我找了你好久…"
+    "translation": "呼　佛罗伦斯先生！[p]你、你到底[n]去了哪里呀？[p]自从在蘑菇森林消失以后[n]我找了你好久好久…"
   },
   {
     "file": "cyun_str.c",
@@ -9692,7 +9692,7 @@
     "label": "message73",
     "id": "73",
     "text": "いらっしゃい[n]地味な店ですが[n]味の方は保証しますよ…",
-    "translation": "欢迎[n]虽然是家不起眼的小店[n]但味道我是绝对有自信的…"
+    "translation": "欢迎呀[n]虽然是家不起眼的小店[n]但味道绝对有保障哟…"
   },
   {
     "file": "cyun_str.c",
@@ -9706,14 +9706,14 @@
     "label": "message75",
     "id": "75",
     "text": "そんなのこっちが聞きたいわい[p]しかしずいぶん長くて[n]夢みたいなトリップじゃった",
-    "translation": "这话该我问你才对[p]不过这趟旅程[n]真是又长又像做梦一样"
+    "translation": "这话该我们问你才对[p]不过这趟旅程[n]真是又长又像做梦一样"
   },
   {
     "file": "cyun_str.c",
     "label": "message76",
     "id": "76",
     "text": "ついさっきまで[n]ワシの噂話をしていたろう[p]それが聞こえたんで[n]音のする方へ歩いたら[n]ここに出たってわけじゃよ",
-    "translation": "刚才你们[n]不是在聊我的事情吗[p]我听到了[n]顺着声音走过来[n]就到这儿了"
+    "translation": "刚才你们[n]不是在聊我的传闻吗[p]我听到了[n]顺着声音走过来[n]就到这儿了"
   },
   {
     "file": "cyun_str.c",
@@ -9727,7 +9727,7 @@
     "label": "message78",
     "id": "78",
     "text": "わっはっはっ…[n]元気のいいオナゴじゃな[p]ところでケンジよ[n]ワシはキノコの森へ戻るぞ[p]キノコを見つけて[n]もう一度トリップするんじゃ",
-    "translation": "哇哈哈哈…[n]真是个有活力的小姑娘呀[p]对了健司[n]我要回蘑菇森林了[p]等找到蘑菇了[n]再去旅行一趟"
+    "translation": "哇哈哈哈…[n]真是个有活力的小姑娘呀[p]对了健司呀[n]我要回蘑菇森林了[p]等找到蘑菇了[n]再去旅行一趟"
   },
   {
     "file": "cyun_str.c",
@@ -9783,7 +9783,7 @@
     "label": "message03",
     "id": "3",
     "text": "もう！[n]いじわるしないで[n]名前を教えて",
-    "translation": "真是的！[n]别捉弄人了[n]告诉我名字吧"
+    "translation": "讨厌啦！[n]别捉弄人了[n]告诉我名字吧"
   },
   {
     "file": "cyus_str.c",
@@ -11036,7 +11036,7 @@
     "label": "message116",
     "id": "116",
     "text": "するとフローレンスさんが[n]キノコ鍋をつついていました[p]フローレンスさんというのは[n]キノコ好きの[n]かなりラフな方です",
-    "translation": "结果就看到佛罗伦斯先生[n]正用勺子搅着一锅蘑菇汤[p]这位先生[n]可是个十足的蘑菇爱好者[n]性格也十分随性"
+    "translation": "结果就看到佛罗伦斯先生[n]正用勺子搅着一锅蘑菇汤[p]这位先生[n]可是个十足的蘑菇爱好者[n]性格也随性得很"
   },
   {
     "file": "kin2_cyun_str.c",
@@ -11064,7 +11064,7 @@
     "label": "message120",
     "id": "120",
     "text": "はい",
-    "translation": "是的"
+    "translation": "是"
   },
   {
     "file": "kin2_cyun_str.c",
@@ -11386,14 +11386,14 @@
     "label": "message00",
     "id": "0",
     "text": "しっ　しずかに……。[n]幻の魚を追って[n]旅を続けているガマカツです",
-    "translation": "嘘　安静点……[n]我是追寻幻之鱼[n]而踏上旅途的垂钓者蒲克"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message01",
     "id": "1",
     "text": "君も釣りしに来たのかい？",
-    "translation": "你也是来钓鱼的吗？"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
@@ -11414,98 +11414,98 @@
     "label": "message04",
     "id": "4",
     "text": "なるほどね。[n]釣りはいいもんね",
-    "translation": "原来如此[n]钓鱼可是件美事呢"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message05",
     "id": "5",
     "text": "早く道具を持っておいで[n]このポイントはカナリいいから",
-    "translation": "赶紧拿上渔具过来[n]这个钓点可是相当不错的"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message06",
     "id": "6",
     "text": "なんだ残念だな。[n]釣り仲間が増えたと思ったのに…",
-    "translation": "哎呀真可惜[n]还以为能多个钓鱼伙伴呢…"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message07",
     "id": "7",
     "text": "でもね　ここはいいよ。[n]釣りをしなくても[n]景色が楽しめるから",
-    "translation": "不过 这块真的不错[n]就算不钓鱼[n]也能好好欣赏风景"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message08",
     "id": "8",
     "text": "夜になったら来てみるといい[n]夜空がすごくきれいだから",
-    "translation": "到了晚上可以来这儿瞧瞧[n]夜空会美得不像话"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message09",
     "id": "9",
     "text": "す～",
-    "translation": "咻～"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message10",
     "id": "10",
     "text": "すぴすぴ",
-    "translation": "咻噼咻噼"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message11",
     "id": "11",
     "text": "初めてなら教えてあげる。座ってごらん",
-    "translation": "要是新手的话我可以教你。来这坐"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message12",
     "id": "12",
     "text": "がんばってねー",
-    "translation": "加油哦ー"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message13",
     "id": "13",
     "text": "餌をつけてじっと待つんだ",
-    "translation": "放上鱼饵，耐心等待"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message14",
     "id": "14",
     "text": "浮きが全部沈んだら、タイミングよく竿をあげるんだ",
-    "translation": "浮漂完全沉水后，找准时机就能钓上来了"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message15",
     "id": "15",
     "text": "今だ！",
-    "translation": "就是现在！"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message16",
     "id": "16",
     "text": "うまいじゃん",
-    "translation": "真厉害啊"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message17",
     "id": "17",
     "text": "釣るの？",
-    "translation": "要钓吗？"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
@@ -11526,14 +11526,14 @@
     "label": "message20",
     "id": "20",
     "text": "釣りをしたいなら道具が必要だよ[p]城下町のキュリオの店に[n]僕が使っていた釣りセットが売ってるよ",
-    "translation": "想钓鱼的话得有渔具才行[p]城镇那边柯里奥的店里[n]还卖着我以前用过的[n]钓鱼套装呢"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message21",
     "id": "21",
     "text": "いやこんにちわ[p]釣りは自然への挑戦[n]眠れる狩猟魂がうずくよね[n]ところで、あなたも釣りに？",
-    "translation": "哎呀，你好[p]钓鱼可是对自然的挑战[n]能让男子汉的心潮澎湃[n]话说回来，你也是来钓鱼的？"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
@@ -11547,161 +11547,161 @@
     "label": "message23",
     "id": "23",
     "text": "ちがいます",
-    "translation": "不是的"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message24",
     "id": "24",
     "text": "キミいいね[p]僕は幻の魚を追っているガマカツ[n]この沼に幻の魚がいたらしいんだが[n]水が澱んでしまった…[p]可愛そうに、[n]幻の魚も死んでしまったのかな[p]まぁ、それはよしとして[n]釣りを教えてあげよう[n]さあさあ、腰掛けて釣り道具を使ってごらん",
-    "translation": "你这小子挺不错的嘛[p]我是追寻幻之鱼的蒲克[n]听说这片沼泽里[n]曾有幻之鱼栖息[n]可如今水都变浑浊了…[p]这些鱼真可怜啊[n]难道幻之鱼[n]也已经死掉了吗[p]先不提这个[n]我来教你钓鱼吧[n]来来来，坐下试试看用这些渔具"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message25",
     "id": "25",
     "text": "それは残念[n]またいつか…",
-    "translation": "真是遗憾啊[n]希望下次还有机会…"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message26",
     "id": "26",
     "text": "座れよ",
-    "translation": "快坐下吧"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message27",
     "id": "27",
     "text": "明日こそ…",
-    "translation": "明天一定要…"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message28",
     "id": "28",
     "text": "今日はもう寝るよ[n]明日も早いからね",
-    "translation": "今天该去睡觉啦[n]明天还得早起呢"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message29",
     "id": "29",
     "text": "まだだよ",
-    "translation": "还没好呢"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message30",
     "id": "30",
     "text": "まだまだ",
-    "translation": "还差得远呢"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message31",
     "id": "31",
     "text": "もう少し",
-    "translation": "再等一会儿"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message32",
     "id": "32",
     "text": "スジがいいね。[n]今度ここで釣りコンテストを[n]開くから出場してよ",
-    "translation": "你这性子真不错啊。[n]下次要在这里举办钓鱼大赛[n]记得来参加哦"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message33",
     "id": "33",
     "text": "もう少しだ",
-    "translation": "就差一点点"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message34",
     "id": "34",
     "text": "どうぞ[n]若者に釣りの楽しみを知ってもらいたいからね",
-    "translation": "请便吧[n]我只是希望年轻人也能体会到钓鱼的乐趣罢了"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message35",
     "id": "35",
     "text": "筋がいいぞ",
-    "translation": "你这小伙子真不错"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message36",
     "id": "36",
     "text": "ちょっとまって[n]もうすぐ準備がおわるから",
-    "translation": "稍等一下[n]马上就准备好啦"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message37",
     "id": "37",
     "text": "さぁ釣りコンテストだ[n]参加料は１００ネカだよ[n]参加するかい？",
-    "translation": "好了，钓鱼大赛准备好咯[n]报名费要１００才贝[n]你要不要参加？"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message38",
     "id": "38",
     "text": "それは残念[n]またいつか…",
-    "translation": "真是遗憾啊[n]希望下次还有机会…"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message39",
     "id": "39",
     "text": "おっいいね[n]それじゃ用意して",
-    "translation": "哦，不错嘛[n]那你赶紧准备好"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message40",
     "id": "40",
     "text": "３・２・１[p]スタート",
-    "translation": "３・２・１[p]开始！"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message41",
     "id": "41",
     "text": "終わり！",
-    "translation": "结束！"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message42",
     "id": "42",
     "text": "よく頑張ったね[n]釣果[v]匹で優勝です[n]おめでとう！",
-    "translation": "干得漂亮啊[n]钓获了[v]条鱼，是你赢了[n]恭喜你！"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message43",
     "id": "43",
     "text": "釣果[v]匹です[n]優勝には至らず…　残念だね",
-    "translation": "钓获了[v]条鱼[n]没能夺冠…　真是可惜"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message44",
     "id": "44",
     "text": "釣りをしたいなら道具が必要だよ[n]城下町のキュリオの店に[n]僕が使っていた釣りセットが売ってるよ",
-    "translation": "想钓鱼的话得有渔具才行[n]城镇那边柯里奥的店里[n]还卖着我以前用过的[n]钓鱼套装呢"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message45",
     "id": "45",
     "text": "ネカ、足りないよ[n]とっとと帰りな",
-    "translation": "你的才贝不够[n]还是赶紧回去吧"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
@@ -11729,140 +11729,140 @@
     "label": "message49",
     "id": "49",
     "text": "スタート",
-    "translation": "开始！"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message50",
     "id": "50",
     "text": "餌がなくなってるよ",
-    "translation": "鱼饵已经用完啦"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message51",
     "id": "51",
     "text": "おっいいね。[n]ところで、釣りの説明を聞くかい？",
-    "translation": "哦，不错嘛。[n]话说回来，要听听钓鱼的规则吗？"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message52",
     "id": "52",
     "text": "聞く",
-    "translation": "要听"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message53",
     "id": "53",
     "text": "聞かない",
-    "translation": "不听"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message54",
     "id": "54",
     "text": "釣りの説明だ。よく聞いてくれ[p]このコンテストは[n]時間制になっている[p]規定時間内に[n]一番多く釣った人が優勝だ[p]まずサオを降ろしたら[n]ウキをじっと見るんだ。",
-    "translation": "现在讲钓鱼规则。你仔细听好了[p]这场比赛是[n]限时制的[p]在规定时间内[n]钓获最多的人就能夺冠[p]将把鱼竿抛下去后[n]就要死死盯住浮漂了。"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message55",
     "id": "55",
     "text": "そしてウキが全部沈んだら[n]サオを上げる。",
-    "translation": "然后等浮漂完全沉下水后[n]就立刻扬起鱼竿。"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message56",
     "id": "56",
     "text": "魚がかかっていれば[n]あとはタイミングの問題。[n]うまくサオを上げれば釣れるよ",
-    "translation": "要是有鱼上钩的话[n]接下来就看时机了。[n]只要找准节奏扬竿就能钓上来"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message57",
     "id": "57",
     "text": "わかった？",
-    "translation": "明白了吗？"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message58",
     "id": "58",
     "text": "わかった",
-    "translation": "明白了"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message59",
     "id": "59",
     "text": "わからない",
-    "translation": "没明白"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message60",
     "id": "60",
     "text": "ウキが全部沈んだら[n]サオを上げる",
-    "translation": "浮漂完全沉水后[n]就扬起鱼竿"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message61",
     "id": "61",
     "text": "魚がかかっていればサオが[n]きしむからあとは[n]タイミングよく釣るんだ",
-    "translation": "有鱼上钩的话鱼竿会[n]发出咯吱声，接下来只要[n]找准时机就能钓上来了"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message62",
     "id": "62",
     "text": "今日はまだ、[n]沼の主が夢に出てこないんだ",
-    "translation": "今天，沼泽之主[n]仍然没有出现在我的梦中"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message63",
     "id": "63",
     "text": "おっ・・・[n]さっきまで沼の主の夢を見てたんだ",
-    "translation": "哦・・・[n]我梦见沼泽之主了，就在刚刚"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message64",
     "id": "64",
     "text": "助けてあげたいけど、どうしたらいいのか・・・",
-    "translation": "我很想帮它，可又不知道该怎么做[n][L]才好・・・"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message65",
     "id": "65",
     "text": "うわー おどろいた！",
-    "translation": "哇ー　吓我一跳！"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message66",
     "id": "66",
     "text": "ちょうどいま例の貝クジラの夢をみてたんです",
-    "translation": "我刚才正梦见那只传说中的贝鲸呢"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message67",
     "id": "67",
     "text": "助けて欲しいみたいだけど",
-    "translation": "它好像在向我求救"
+    "translation": ""
   },
   {
     "file": "doku_str.c",
     "label": "message68",
     "id": "68",
     "text": "どうすれば助けられるのだ",
-    "translation": "到底要怎么做才能帮到它呢"
+    "translation": ""
   },
   {
     "file": "drav_str.c",
@@ -18673,7 +18673,7 @@
     "label": "message11",
     "id": "11",
     "text": "わからないよ",
-    "translation": "我不懂"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
@@ -21053,14 +21053,14 @@
     "label": "message00",
     "id": "0",
     "text": "当バージョンは[n]ここまででございます[p][n]まわれ右！",
-    "translation": "当前版本[n]内容到此为止[p][n]请向右走！"
+    "translation": ""
   },
   {
     "file": "horo_str.c",
     "label": "message01",
     "id": "1",
     "text": "５００ネカ　ＧＥＴ！",
-    "translation": "获得了５００才贝！"
+    "translation": ""
   },
   {
     "file": "hor1_str.c",
@@ -22565,14 +22565,14 @@
     "label": "message00",
     "id": "0",
     "text": "コホン…[p]おはようじゃな",
-    "translation": "咳咳…[p]早上好"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message01",
     "id": "1",
     "text": "ぴ～ぴ～[n]ピヨピヨ　小鳥ちゃん[n]小鳥ちゃんはかわいいな♪",
-    "translation": "啾～啾～[n]叽叽喳喳　小鸟酱[n]鸟儿们真可爱呀♪"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
@@ -22586,21 +22586,21 @@
     "label": "message03",
     "id": "3",
     "text": "いつの時代でも[n]どんな世界でも[n]朝は気持ちがいいですな",
-    "translation": "无论哪个时代[n]无论哪个世界[n]早上的心情都这么舒畅呀"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message04",
     "id": "4",
     "text": "夜もふけました。[n]おやすみなさい",
-    "translation": "夜已经深了。[n]晚安"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message05",
     "id": "5",
     "text": "あの人には[n]ほとほと困りました",
-    "translation": "那个人真的[n]让我头疼透了"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
@@ -22614,14 +22614,14 @@
     "label": "message07",
     "id": "7",
     "text": "さて仕事も終ったことだし[n]ワンダの店に[n]飲みに行こうかな[p]ブツブツ…",
-    "translation": "那么工作也结束了[n]要不去旺达的店里[n]喝一杯吧[p]嘀咕嘀咕…"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message08",
     "id": "8",
     "text": "相棒のフレッドが夜更かしなんで[n]困っているんですよ[n]いったい何をやっているのやら",
-    "translation": "搭档弗雷德老是熬夜[n]真让人头疼[n]他到底在搞什么名堂啊"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
@@ -22831,7 +22831,7 @@
     "label": "message38",
     "id": "38",
     "text": "そうですよね。[n]みんな忘れている様ですが[n]昔は女王様がいたんですよ。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
@@ -22943,7 +22943,7 @@
     "label": "message54",
     "id": "54",
     "text": "ノージか‥[n]早くパパの所に帰れると[n]いいのだが‥",
-    "translation": "是诺奇啊‥[n]要是你能早点回到爸爸身边[n]就好了‥"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
@@ -23027,14 +23027,14 @@
     "label": "message66",
     "id": "66",
     "text": "‥あ、それ知ってます[n]公園のガセさんから[n]ワタシもいただきました[p]ところで、うちの王様は[n]とてもガセさんに[n]あこがれているんです[p]知ってました？",
-    "translation": "‥啊、这个我知道[n]我也从公园的伽世先生那里[n]拿到过呢[p]对了，你知道吗？[n]我们家国王，不知怎的[n]老是觉得伽世超帅的"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message67",
     "id": "67",
     "text": "イビリーはノージの事を[n]自分の息子の様に[n]思ってるんですよ",
-    "translation": "伊比利把诺奇[n]当成自己的亲儿子一样看待"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
@@ -23048,28 +23048,28 @@
     "label": "message69",
     "id": "69",
     "text": "ベーカーのパンでしょ？[n]お城の人間も食べてますよ",
-    "translation": "是贝克的面包吧？[n]城堡里的人也爱吃这个"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message70",
     "id": "70",
     "text": "ベーカーのパンでしょ？[n]お城の人間も食べてますよ",
-    "translation": "是贝克的面包吧？[n]城堡里的人也爱吃这个"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message71",
     "id": "71",
     "text": "ヘイガー博士ですか？[n]ワタシ、変人さんはちょっと[n]にがてです‥",
-    "translation": "这个是黑格博士吗？[n]我，有点不太擅长[n]和怪人打交道‥"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message72",
     "id": "72",
     "text": "彼が出かける夜だけが[n]チャンスなんです‥[p]ふふふ",
-    "translation": "只有他出门的夜晚[n]才是机会呀‥[p]嘻嘻嘻"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
@@ -23083,112 +23083,112 @@
     "label": "message74",
     "id": "74",
     "text": "勇者？知ってるよ[n]この国のヒーローだよね",
-    "translation": "勇者？我知道的呀[n]就是这个国家的英雄对吧"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message75",
     "id": "75",
     "text": "僕のパパも王様のオモチャ箱に[n]いそうろうしてたんだってさ",
-    "translation": "我爸爸说，他以前[n]也待在国王陛下的玩具箱里呢"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message76",
     "id": "76",
     "text": "大臣さんの部屋にある本って[n]とっても面白いんだよ[p]けど、あれって[n]ヘンテコな漫画だよね？[p]だって文字ばっかり[n]なんだもん！",
-    "translation": "大臣先生房间里的书[n]超有趣的[p]不过那些漫画[n]真的感觉好怪啊[p]通篇全是字[n]根本没有图画嘛！"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message77",
     "id": "77",
     "text": "フレッドでしょ？[n]おとなしい人だよね[p]けど、本当はね‥[p]‥あ、だめだめ！[n]秘密だった！[p]あ～危ない危ない",
-    "translation": "是弗雷德对吧？[n]他人超老实的[p]不过，其实‥[p]‥啊！不行不行！[n]这是秘密来着！[p]哎呀好险好险"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message78",
     "id": "78",
     "text": "‥フローラもワンダみたい[n]になるのかなぁ",
-    "translation": "‥不知道芙萝拉[n]以后会不会长得和旺达一样呢？"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message79",
     "id": "79",
     "text": "ふ～ん[n]それは誰のカード？",
-    "translation": "哦～[n]这是谁的名片呀？"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message80",
     "id": "80",
     "text": "うわ～[n]いいなあ～[n]僕も欲しいな～",
-    "translation": "哇～[n]真好啊～[n]我也好想要一张～"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message81",
     "id": "81",
     "text": "大事にしてね",
-    "translation": "要好好保管哦"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message82",
     "id": "82",
     "text": "‥あ、その人[n][y]って子の[n]おばあちゃんでしょ？[p][y]は事故で[n]死んじゃったって[n]大臣さんが言ってたよ",
-    "translation": "‥啊，这个人[n]是不是就是[n][y]的奶奶呀？[p]大臣先生说过[n][y]是因为[n]一场事故去世的来着"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message83",
     "id": "83",
     "text": "僕はパンを食べないんだ[n]だって僕はオモチャだからね",
-    "translation": "我不吃面包的啦[n]因为我只是个玩具啊"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message84",
     "id": "84",
     "text": "僕はパンを食べないんだ[n]だって僕はオモチャだからね",
-    "translation": "我不吃面包的啦[n]因为我只是个玩具啊"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message85",
     "id": "85",
     "text": "あ、それ知ってる[n]ヘイガーって人の[n]会員バッチでしょ？[p]たしか王様も持ってるよね",
-    "translation": "啊，这个我认识[n]是那个叫黑格的人[n]他的会员徽章对吧？[p]我记得国王陛下也有一枚呢"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message86",
     "id": "86",
     "text": "イビリーは努力家だよね[n]毎週毎週、練習してるんだ[p]パパが努力する人は[n]成長するって言ってた[p]…時々、見に行ってみるといいよ[n]イビリーも少しずつだけど[n]うまくなってるから",
-    "translation": "伊比利真努力啊[n]他每周每周都在坚持练习[p]爸爸说过[n]肯努力的人一定会进步的[p]…你有空的话，也可以去看看他哦[n]伊比利他[n]正一点点变得厉害起来呢"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message87",
     "id": "87",
     "text": "あれ！？[n]それは僕が落とした[n]大臣さんのマンガ本！！[p]そっか…反対側の[n]廊下に落ちてたんだ…[p]君もマンガ好き？[p]読み終わったら大臣に[n]返しといてよね",
-    "translation": "哎！？[n]这不是我弄丢的[n]那本大臣先生的漫画吗！！[p]原来，是掉在[n]走廊另一头了啊…[p]你也喜欢看漫画吗？[p]看完[n]记得帮我还给大臣哦"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message88",
     "id": "88",
     "text": "へ～、それがゲーステ？[n]めずらしいオモチャだね[p]約束を守ってくれてありがとう[p]こんど、また一緒に遊ぼうね",
-    "translation": "哇～原来这就是[n]Ｇａｍｅｓｔａｔｉｏｎ？[n]好稀有的玩具呀[p]谢谢你遵守和我的约定[p]下次我们再一起玩吧"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
     "label": "message89",
     "id": "89",
     "text": "…ゲーステ？[n]もちろん大事にしてるよ[p]だって、どんなオモチャにも[n]命があるからね[p]オモチャはね[n]やさしくしてあげると[n]よろこぶんだよ[p]しってた？",
-    "translation": "…你说Ｇａｍｅｓｔａｔｉｏｎ？[n]我当然在好好爱惜它啦[p]不管什么样的玩具[n]都是有生命的呀[p]你知道吗？[n]只要你温柔地对待玩具[n]它们也会开心的哦"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
@@ -29271,210 +29271,210 @@
     "label": "message00",
     "id": "0",
     "text": "なんだ？[n]帰りてえだか？",
-    "translation": "干啥？[n]想回去了？"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message01",
     "id": "1",
     "text": "ほらあんた[n]見てごらんよ[n]何か落っこちてきたよ",
-    "translation": "孩子他爸，你看[n]有什么东西掉下来了"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message02",
     "id": "2",
     "text": "なんだこのボウズは？[n]ちきしょうめ",
-    "translation": "这小鬼搞啥呢？[n]混账"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message03",
     "id": "3",
     "text": "[n]おいボウズ",
-    "translation": "[n]喂，小鬼"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message04",
     "id": "4",
     "text": "この玉屋平吉、[n]ちぃとばかし[n]いそがしいんでい",
-    "translation": "我玉屋平吉[n]正忙着呢[n]手头有点急事"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message05",
     "id": "5",
     "text": "なんてったって[n]王様から頼まれた[n]大仕事だちきしょうめ",
-    "translation": "毕竟是[n]国王陛下委托的[n]大活儿啊，混账"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message06",
     "id": "6",
     "text": "闇夜を照らす[n]「どえらい花火」の[n]研究中よ！",
-    "translation": "我正在研究的是[n]能照亮黑夜的[n]「超级烟花」！"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message07",
     "id": "7",
     "text": "ごめんね坊や[n]この人、こんどの仕事に[n]人生かけてんだよ",
-    "translation": "对不起呀，小朋友[n]这个人[n]把人生都赌在这次的委托上了"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message08",
     "id": "8",
     "text": "ここはひとつ[n]そっとしといておくれ",
-    "translation": "你就稍微安静点[n]记得别打扰他"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message09",
     "id": "9",
     "text": "おい歌子！[n]余計なこと云うなってんだ",
-    "translation": "喂，歌子！[n]别多嘴说些没用的"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message10",
     "id": "10",
     "text": "花火も子供も[n]似たようなもんだちきしょうめ",
-    "translation": "烟花和小孩[n]我看都一个德性，混账"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message11",
     "id": "11",
     "text": "玉や自慢の筒で[n]うちあげてやらあ[n]さっさと帰んな",
-    "translation": "用我玉屋引以为傲的炮筒[n]放个烟花给你看[n]赶紧回去吧"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message12",
     "id": "12",
     "text": "わかりました",
-    "translation": "知道了"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message13",
     "id": "13",
     "text": "イヤ！",
-    "translation": "不要！"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message14",
     "id": "14",
     "text": "わかったら早く乗んな[n]ちきしょうめ",
-    "translation": "知道了就赶紧上来[n]混账"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message15",
     "id": "15",
     "text": "ダダこねんじゃねぇよ[n]ボウズ",
-    "translation": "别在这儿瞎捣乱[n]小鬼"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message16",
     "id": "16",
     "text": "じゃあおめえに[n]どえらい花火の配合が[n]できるってぇのか？",
-    "translation": "那你是说[n]你能配出[n]超级烟花的配方？"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message17",
     "id": "17",
     "text": "できるよ",
-    "translation": "能呀"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message18",
     "id": "18",
     "text": "できません",
-    "translation": "不能"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message19",
     "id": "19",
     "text": "おもしれえ事云うねぇ[n]ちきしょうめ",
-    "translation": "净说些莫名其妙的话[n]混账东西"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message20",
     "id": "20",
     "text": "[n]ならやってみな",
-    "translation": "[n]那你倒是试试啊"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message21",
     "id": "21",
     "text": "どうせボウズはシロートだ[n]いっちょ教えてやろう",
-    "translation": "反正你这小鬼也是外行[n]就教教你吧"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message22",
     "id": "22",
     "text": "玉やの花火は、[n]中に九個のちいせぇ玉が[n]入ってるんだちきしょうめ",
-    "translation": "我玉屋的烟花[n]里面装着九个小烟花球[n]混账东西"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message23",
     "id": "23",
     "text": "ちいせぇ玉は、[n]一番から九番まであらぁ",
-    "translation": "小烟花球[n]从一号到九号都有"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message24",
     "id": "24",
     "text": "この並べ方で、[n]花火の出来が決まるのよ",
-    "translation": "怎么排列[n]就决定了烟花的效果"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message25",
     "id": "25",
     "text": "そんじゃやってみな[n]どうせ無理だろうけどよ",
-    "translation": "那你试试吧[n]反正肯定不行就是了"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message26",
     "id": "26",
     "text": "笑っちまうわな[n]しょせんシロートだ",
-    "translation": "真是笑死人了[n]说到底还是外行"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message27",
     "id": "27",
     "text": "そんな組み合わせで[n]「できます」もねぇもんだ",
-    "translation": "你这种组合[n]怎么可能放得出来"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message28",
     "id": "28",
     "text": "その花火はボウズにやるよ[n]さあ、とっとと帰んな",
-    "translation": "这个烟花就送给你了[n]好了，赶紧回去吧"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message29",
     "id": "29",
     "text": "そんなら[n]じゃましねえでくれ",
-    "translation": "那就别在这儿碍事了"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
@@ -29495,259 +29495,259 @@
     "label": "message32",
     "id": "32",
     "text": "[n]あら坊や",
-    "translation": "[n]呀，小朋友"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message33",
     "id": "33",
     "text": "また来やがったなボウズ[n]ちきしょうめ",
-    "translation": "你这小鬼居然还敢来[n]混账东西"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message34",
     "id": "34",
     "text": "ここは遊び場じゃねえんだ[n]早く帰んな",
-    "translation": "这儿不是给你耍的[n]赶紧回去"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message35",
     "id": "35",
     "text": "またダダこねんのか[n]これだからガキはきれぇだ",
-    "translation": "又来瞎捣乱[n]所以我就说小孩是真烦人"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message36",
     "id": "36",
     "text": "しかたねぇ[n]花火いじらせてやるから[n]終わったら帰んな",
-    "translation": "没办法[n]就让你玩玩烟花吧[n]玩完了就回去"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message37",
     "id": "37",
     "text": "ああ、よくできたな[n]さ、帰る時間だ[n]お土産もったか？",
-    "translation": "啊，做得真不错[n]好了，你该回去了[n]想好带啥东西回家了吗？"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message38",
     "id": "38",
     "text": "[n]ずいぶん変わった配合だな‥",
-    "translation": "[n]这配方可真特别啊‥"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message39",
     "id": "39",
     "text": "[n]ちょっと見せてみろ",
-    "translation": "[n]让我看看"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message40",
     "id": "40",
     "text": "硝石が四で硫黄が五‥[n]ああ、炭酸ストロンチウムが[n]八と来やがったか",
-    "translation": "硝石四份，硫磺五份‥[n]哦，碳酸锶居然[n]放了八份"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message41",
     "id": "41",
     "text": "むむむ、塩基性炭酸銅、七‥見事！[n]三流化アンチモンおさえつつ[n]鶏冠石は九か、すげぇ！",
-    "translation": "嗯？碱式碳酸铜七份‥厉害！[n]控制住三硫化锑的量[n]鸡冠石居然放了九份，真厉害啊！"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message42",
     "id": "42",
     "text": "ボウズ！[n]この花火はすげぇ！",
-    "translation": "小鬼！[n]你这烟花太厉害了！"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message43",
     "id": "43",
     "text": "この配合を応用すりゃあ、[n]闇夜を照らす花火も[n]できそうだちきしょうめ！",
-    "translation": "把这配方稍作调整[n]什么照亮黑夜的烟花[n]肯定也能做出来啊混账！"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message44",
     "id": "44",
     "text": "やるぞやるぞおちきしょうめ！[n]きっと完成させるからな！",
-    "translation": "开干了开干了混账！[n]这次肯定能给它做出来！"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message45",
     "id": "45",
     "text": "おっと、これはボウズの作品だ[n]きっと何かに使えるぞ[n]大事に持って帰んな",
-    "translation": "哦对了，这是属于你的作品[n]肯定能派上用处的[n]你就好好拿着回去吧"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message46",
     "id": "46",
     "text": "坊や、ありがとうね[n]この人は必ずやりとげるよ",
-    "translation": "小朋友，谢谢你呀[n]这个人一定能成功的"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message47",
     "id": "47",
     "text": "[n]歌子‥",
-    "translation": "[n]歌子‥"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message48",
     "id": "48",
     "text": "[n]あんた‥",
-    "translation": "[n]孩子他爸‥"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message49",
     "id": "49",
     "text": "よおおし！[n]一気に仕上げるぞ！",
-    "translation": "好嘞！[n]一口气就给它干完吧！"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message50",
     "id": "50",
     "text": "[n]あら坊や",
-    "translation": "[n]呀，小朋友"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message51",
     "id": "51",
     "text": "せっかく来てくれたのに[n]ごめんね[p]この人もう[n]話しかける事もできないよ[n]もう花火で頭が一杯なんだよ‥",
-    "translation": "真是麻烦你好不容易来一趟[n]对不起呀[p]这个人已经[n]满脑子都是烟花[n]都没心情跟人说话了‥"
+    "translation": ""
   },
   {
     "file": "fire_str.c",
     "label": "message52",
     "id": "52",
     "text": "この人の気が散るから‥[n]ごめんね[n]本当にごめんね",
-    "translation": "为了免得让他分心‥[n]对不起呀[n]真的对不起"
+    "translation": ""
   },
   {
     "file": "tama_str.c",
     "label": "message00",
     "id": "0",
     "text": "‥どうしてもできねぇ！",
-    "translation": "‥怎么都做不出来！"
+    "translation": ""
   },
   {
     "file": "tama_str.c",
     "label": "message01",
     "id": "1",
     "text": "なんであのボウズに[n]あんなすげえ花火が作れて[n]俺にはできねぇんだ！",
-    "translation": "为什么那个小鬼[n]能做出那么厉害的烟花[n]我却做不出来！"
+    "translation": ""
   },
   {
     "file": "tama_str.c",
     "label": "message02",
     "id": "2",
     "text": "ここまで続いた玉やも[n]もうおしめぇだ！",
-    "translation": "传承到现在的玉屋[n]难道也不行了吗！"
+    "translation": ""
   },
   {
     "file": "tama_str.c",
     "label": "message03",
     "id": "3",
     "text": "どだい、闇夜を照らす花火なんて[n]できっこねぇって事よ！[n]やめだやめだ！",
-    "translation": "说到底，什么能照亮黑夜的烟花[n]根本就不可能做出来！[n]算了算了！"
+    "translation": ""
   },
   {
     "file": "tama_str.c",
     "label": "message04",
     "id": "4",
     "text": "あんた、[n]もうあきらめるのかい？",
-    "translation": "孩子他爸[n]你要放弃了吗？"
+    "translation": ""
   },
   {
     "file": "tama_str.c",
     "label": "message05",
     "id": "5",
     "text": "あの坊やには[n]ずいぶん威勢のいいこと[n]言ってたじゃないか‥",
-    "translation": "你之前对那个小朋友[n]不是还说得那么有气势么‥"
+    "translation": ""
   },
   {
     "file": "tama_str.c",
     "label": "message06",
     "id": "6",
     "text": "なんだと！？[n]テメェまで馬鹿にすんのか！！　",
-    "translation": "你说什么！？[n]连你也看不起我！！　"
+    "translation": ""
   },
   {
     "file": "tama_str.c",
     "label": "message07",
     "id": "7",
     "text": "[n]‥‥‥‥‥‥",
-    "translation": "[n]‥‥‥‥‥‥"
+    "translation": ""
   },
   {
     "file": "tama_str.c",
     "label": "message08",
     "id": "8",
     "text": "歌子‥[n]すまねぇ",
-    "translation": "歌子‥[n]对不起"
+    "translation": ""
   },
   {
     "file": "tama_str.c",
     "label": "message09",
     "id": "9",
     "text": "俺はどうかしてた‥[n]やつあたりもいいとこだ",
-    "translation": "我刚才真是糊涂了‥[n]不该迁怒到你头上的"
+    "translation": ""
   },
   {
     "file": "tama_str.c",
     "label": "message10",
     "id": "10",
     "text": "こんなんじゃ[n]あのボウズにも[n]笑われちまうわな‥",
-    "translation": "这样下去[n]连那个小鬼[n]都会嘲笑我的‥"
+    "translation": ""
   },
   {
     "file": "tama_str.c",
     "label": "message11",
     "id": "11",
     "text": "‥どんなにつらくても[n]あたしゃあんたに[n]ついていくって決めたんだ",
-    "translation": "‥不管有多辛苦[n]孩子他爸[n]这辈子我早就认定你了"
+    "translation": ""
   },
   {
     "file": "tama_str.c",
     "label": "message12",
     "id": "12",
     "text": "謝ってるヒマがあったら[n]早く花火を作っておくれよ[n]それがあんたらしいよ",
-    "translation": "有道歉的功夫[n]还不如赶紧去做烟花[n]这才像你"
+    "translation": ""
   },
   {
     "file": "tama_str.c",
     "label": "message13",
     "id": "13",
     "text": "ほら、トオルも[n]父ちゃんがんばれって[n]言ってるよ",
-    "translation": "你看、小徹也[n]在说爸爸加油呢"
+    "translation": ""
   },
   {
     "file": "tama_str.c",
     "label": "message14",
     "id": "14",
     "text": "歌子、トオル‥[n]俺はやるぞ！[n]ちきしょうめ！",
-    "translation": "歌子、小徹‥[n]我这次拼了！[n]混账！"
+    "translation": ""
   },
   {
     "file": "tama_str.c",
     "label": "message15",
     "id": "15",
     "text": "まってろよ月の野郎！[n]この玉やの花火[n]宇宙まで飛ばすぞちきしょうめ！",
-    "translation": "等着瞧吧，该死的月亮！[n]我玉屋的烟花[n]一定会飞到宇宙去！混账！"
+    "translation": ""
   },
   {
     "file": "tama_str.c",
@@ -29761,14 +29761,14 @@
     "label": "message17",
     "id": "17",
     "text": "[n]（メモがある‥）[p][L]アタシと初めて知り会った場所‥[n][L]覚えているかしら？[n][L]アナタったら虫めがねを使って‥[p][L]木の陰にかくしておくわ。[n][L]た・か・ら・も・の。[n][L]　　　　ビーハヴ（愛をこめて）",
-    "translation": "[n]（有张纸条‥）[p][L]我和你第一次相遇的地方‥[n][L]还记得吗？[n][L]那时的你，拿着放大镜‥[p][L]我把东西藏在了树荫之下。[n][L]那・便・是・宝・物。[n][L]　　　　比哈夫（怀着所有的爱）"
+    "translation": ""
   },
   {
     "file": "tama_str.c",
     "label": "message18",
     "id": "18",
     "text": "[n]（メモがある‥）[p][L]はじめチョロチョロなかパッパ。[n][L]キャンプの飯はうまいネ。[n]　　　　偉大な海の賊がビーハヴ",
-    "translation": "[n]（有张纸条‥）[p][L]什么东西跳跃明灭、噼啪作响？[n][L]营火炊出的饭菜格外香。[n]　　　　伟大海盗比哈夫"
+    "translation": ""
   },
   {
     "file": "aki_str.c",
@@ -31903,7 +31903,7 @@
     "label": "message00",
     "id": "0",
     "text": "デビュー曲、[n]「デンパサルはモデリング」[n]聞いてください",
-    "translation": "请听出道曲[n]「电波猴也想成为模特」"
+    "translation": ""
   },
   {
     "file": "livm_str.c",
@@ -34731,7 +34731,7 @@
     "label": "message02",
     "id": "2",
     "text": "あれ～？",
-    "translation": "咦～？"
+    "translation": ""
   },
   {
     "file": "tky_str.c",
@@ -36838,7 +36838,7 @@
     "label": "message01",
     "id": "1",
     "text": "ぴ～ぴ～[n]ピヨピヨ　小鳥ちゃん[n]太陽の日はいっぱい遊ぶのじゃ",
-    "translation": "啾～啾～[n]叽叽喳喳　小鸟酱[n]太阳之日就该和它们尽情玩耍啊"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
@@ -36852,14 +36852,14 @@
     "label": "message03",
     "id": "3",
     "text": "コホン…[p]おはようじゃな",
-    "translation": "咳咳…[p]早上好"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message04",
     "id": "4",
     "text": "ぴ～ぴ～[n]ピヨピヨ　小鳥ちゃん[n]小鳥ちゃんはかわいいな♪",
-    "translation": "啾～啾～[n]叽叽喳喳　小鸟酱[n]鸟儿们真可爱呀♪"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
@@ -36880,14 +36880,14 @@
     "label": "message07",
     "id": "7",
     "text": "いつの時代でも[n]どんな世界でも[n]朝は気持ちがいいですな",
-    "translation": "无论哪个时代[n]无论哪个世界[n]早上的心情都这么舒畅呀"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message08",
     "id": "8",
     "text": "夜もふけました。[n]おやすみなさい",
-    "translation": "夜已经深了。[n]晚安"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
@@ -36901,14 +36901,14 @@
     "label": "message10",
     "id": "10",
     "text": "さて仕事も終ったことだし[n]ワンダの店に[n]飲みに行こうかな[p]ブツブツ…",
-    "translation": "那么工作也结束了[n]要不去旺达的店里[n]喝一杯吧[p]嘀咕嘀咕…"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message11",
     "id": "11",
     "text": "相棒のフレッドが夜更かしなんで[n]困っているんですよ[n]いったい何をやっているのやら",
-    "translation": "搭档弗雷德老是熬夜[n]真让人头疼[n]他到底在搞什么名堂啊"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
@@ -37118,7 +37118,7 @@
     "label": "message41",
     "id": "41",
     "text": "そうですよね。[n]みんな忘れている様ですが[n]昔は女王様がいたんですよ。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
@@ -37223,7 +37223,7 @@
     "label": "message56",
     "id": "56",
     "text": "ノージか‥[n]早くパパの所に帰れると[n]いいのだが‥",
-    "translation": "是诺奇啊‥[n]要是你能早点回到爸爸身边[n]就好了‥"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
@@ -37307,49 +37307,49 @@
     "label": "message68",
     "id": "68",
     "text": "‥あ、それ知ってます[n]公園のガセさんから[n]ワタシもいただきました[p]ところで、うちの王様は[n]とてもガセさんに[n]あこがれているんです[p]知ってました？",
-    "translation": "‥啊、这个我知道[n]我也从公园的伽世先生那里[n]拿到过呢[p]对了，你知道吗？[n]我们家国王，不知怎的[n]老是觉得伽世超帅的"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message69",
     "id": "69",
     "text": "イビリーはノージの事を[n]自分の息子の様に[n]思ってるんですよ",
-    "translation": "伊比利把诺奇[n]当成自己的亲儿子一样看待"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message70",
     "id": "70",
     "text": "‥‥‥‥‥‥",
-    "translation": "‥‥‥‥‥‥"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message71",
     "id": "71",
     "text": "ベーカーのパンでしょ？[n]お城の人間も食べてますよ",
-    "translation": "是贝克的面包吧？[n]城堡里的人也爱吃这个"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message72",
     "id": "72",
     "text": "ベーカーのパンでしょ？[n]お城の人間も食べてますよ",
-    "translation": "是贝克的面包吧？[n]城堡里的人也爱吃这个"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message73",
     "id": "73",
     "text": "ヘイガー博士ですか？[n]ワタシ、変人さんはちょっと[n]にがてです‥",
-    "translation": "这个是黑格博士吗？[n]我，有点不太擅长[n]和怪人打交道‥"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message74",
     "id": "74",
     "text": "彼が出かける夜だけが[n]チャンスなんです‥[p]ふふふ",
-    "translation": "只有他出门的夜晚[n]才是机会呀‥[p]嘻嘻嘻"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
@@ -37363,98 +37363,98 @@
     "label": "message76",
     "id": "76",
     "text": "勇者？知ってるよ[n]この国のヒーローだよね",
-    "translation": "勇者？我知道的呀[n]就是这个国家的英雄对吧"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message77",
     "id": "77",
     "text": "僕のパパも王様のオモチャ箱に[n]いそうろうしてたんだってさ",
-    "translation": "我爸爸说，他以前[n]也待在国王陛下的玩具箱里呢"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message78",
     "id": "78",
     "text": "大臣さんの部屋にある本って[n]とっても面白いんだよ[p]けど、あれって[n]ヘンテコな漫画だよね？[p]だって文字ばっかり[n]なんだもん！",
-    "translation": "大臣先生房间里的书[n]超有趣的[p]不过那些漫画[n]真的感觉好怪啊[p]通篇全是字[n]根本没有图画嘛！"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message79",
     "id": "79",
     "text": "フレッドでしょ？[n]おとなしい人だよね[p]けど、本当はね‥[p]‥あ、だめだめ！[n]秘密だった！[p]あ～危ない危ない",
-    "translation": "是弗雷德对吧？[n]他人超老实的[p]不过，其实‥[p]‥啊！不行不行！[n]这是秘密来着！[p]哎呀好险好险"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message80",
     "id": "80",
     "text": "‥フローラもワンダみたい[n]になるのかなぁ",
-    "translation": "‥不知道芙萝拉[n]以后会不会长得和旺达一样呢？"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message81",
     "id": "81",
     "text": "ふ～ん[n]それは誰のカード？",
-    "translation": "哦～[n]这是谁的名片呀？"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message82",
     "id": "82",
     "text": "うわ～[n]いいなあ～[n]僕も欲しいな～",
-    "translation": "哇～[n]真好啊～[n]我也好想要一张～"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message83",
     "id": "83",
     "text": "大事にしてね",
-    "translation": "要好好保管哦"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message84",
     "id": "84",
     "text": "‥あ、その人[n][m]って子の[n]おばあちゃんでしょ？[p][m]は事故で[n]死んじゃったって[n]大臣さんが言ってたよ",
-    "translation": "‥啊，这个人[n]是不是就是[n][m]的奶奶呀？[p]大臣先生说过[n][m]是因为[n]一场事故去世的来着"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message85",
     "id": "85",
     "text": "僕はパンを食べないんだ[n]だって僕はオモチャだからね",
-    "translation": "我不吃面包的啦[n]因为我只是个玩具啊"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message86",
     "id": "86",
     "text": "僕はパンを食べないんだ[n]だって僕はオモチャだからね",
-    "translation": "我不吃面包的啦[n]因为我只是个玩具啊"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message87",
     "id": "87",
     "text": "あ、それ知ってる[n]ヘイガーって人の[n]会員バッジでしょ？[p]たしか王様も持ってるよね",
-    "translation": "啊，这个我认识[n]是那个叫黑格的人[n]他的会员徽章对吧？[p]我记得国王陛下也有一枚呢"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message88",
     "id": "88",
     "text": "イビリーは努力家だよね[n]毎週毎週、練習してるんだ[p]パパが努力する人は[n]成長するって言ってた[p]…時々、見に行ってみるといいよ[n]イビリーも少しずつだけど[n]うまくなってるから",
-    "translation": "伊比利真努力啊[n]他每周每周都在坚持练习[p]爸爸说过[n]肯努力的人一定会进步的[p]…你有空的话，也可以去看看他哦[n]伊比利他[n]正一点点变得厉害起来呢"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
     "label": "message89",
     "id": "89",
     "text": "あれ！？[n]それは僕が落とした[n]大臣さんのマンガ本！！[p]そっか…反対側の[n]廊下に落ちてたんだ…[p]君もマンガ好き？[p]読み終わったら大臣に[n]返しといてよね",
-    "translation": "哎！？[n]这不是我弄丢的[n]那本大臣先生的漫画吗！！[p]原来，是掉在[n]走廊另一头了啊…[p]你也喜欢看漫画吗？[p]看完[n]记得帮我还给大臣哦"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
@@ -40583,7 +40583,7 @@
     "label": "item_name",
     "id": "55",
     "text": "デンパリキュール",
-    "translation": "电波利口酒"
+    "translation": ""
   },
   {
     "file": "itemdata.c",
