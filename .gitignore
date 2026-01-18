@@ -1,0 +1,14 @@
+*
+!.gitignore
+!*.py
+!DEV_translation.json
+!DEV_english_ref.json
+!dotnet_version/
+!dotnet_version/**/*
+!texture_tool/
+!texture_tool/**/*
+!dotnet_version/MoonTranslator
+!dotnet_version/MoonTranslator/**
+texture_tool/node_modules
+texture_tool/package-lock.json
+texture_tool/textures

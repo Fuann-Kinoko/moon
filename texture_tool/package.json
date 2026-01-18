@@ -1,0 +1,15 @@
+{
+  "name": "moon-texture-hook",
+  "version": "1.0.0",
+  "description": "Frida hook for Moon texture replacement",
+  "main": "src/hook.js",
+  "scripts": {
+    "build": "frida-compile src/hook.js -o dist/hook.bundle.js"
+  },
+  "devDependencies": {
+    "frida-compile": "^16.0.0"
+  },
+  "dependencies": {
+    "blueimp-md5": "^2.19.0"
+  }
+}
