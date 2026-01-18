@@ -3161,14 +3161,14 @@
     "label": "message00",
     "id": "0",
     "text": "「何かよう？」",
-    "translation": "「有什么事吗？」"
+    "translation": "「干什么？」"
   },
   {
     "file": "ana_str.c",
     "label": "message01",
     "id": "1",
     "text": "「う・・・・・・」",
-    "translation": "「呃・・・・・」"
+    "translation": "「呃・・・・・」」"
   },
   {
     "file": "ana_str.c",
@@ -3182,7 +3182,7 @@
     "label": "message03",
     "id": "3",
     "text": "「不眠不休で店休み」",
-    "translation": "「天天睡都睡不着，没心情开店！」"
+    "translation": "「天天都睡不着，店也开不了！」"
   },
   {
     "file": "ana_str.c",
@@ -3203,21 +3203,21 @@
     "label": "message06",
     "id": "6",
     "text": "「寝たから　元気モリモリ！」",
-    "translation": "「这下睡了一觉　感觉好多了！」"
+    "translation": "「睡了一觉　感觉超好！」"
   },
   {
     "file": "ana_str.c",
     "label": "message07",
     "id": "7",
     "text": "はい",
-    "translation": "有"
+    "translation": "是"
   },
   {
     "file": "ana_str.c",
     "label": "message08",
     "id": "8",
     "text": "いいえ",
-    "translation": "没事"
+    "translation": "否"
   },
   {
     "file": "ana_str.c",
@@ -3273,63 +3273,63 @@
     "label": "message16",
     "id": "16",
     "text": "買ってください",
-    "translation": "求求你买一个吧"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message17",
     "id": "17",
     "text": "売りません",
-    "translation": "我不卖"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message18",
     "id": "18",
     "text": "[L]どうくつおじさんの店[n]「売り専ショップにいらっしゃい[n]探し物はナンですか？」　　　　",
-    "translation": "[L]洞穴大叔的小店[n]「欢迎光临专卖店[n]请问你要找些什么？」"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message19",
     "id": "19",
     "text": "「カワイイ[ig]ね」",
-    "translation": "「是要可爱的[ig]对吧」"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message20",
     "id": "20",
     "text": "「ありがとう！」",
-    "translation": "「谢谢惠顾！」"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message21",
     "id": "21",
     "text": "「お金がたりないのです！」",
-    "translation": "「你钱不够啊！」"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message22",
     "id": "22",
     "text": "「バイバイさよならよ！」",
-    "translation": "「拜拜再见！」"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message23",
     "id": "23",
     "text": "買います",
-    "translation": "我买了"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
     "label": "message24",
     "id": "24",
     "text": "やっぱりいいです",
-    "translation": "还是算了"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
@@ -3455,7 +3455,7 @@
     "label": "message42",
     "id": "42",
     "text": "やっぱりやめる",
-    "translation": "还是算了"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
@@ -3469,7 +3469,7 @@
     "label": "message44",
     "id": "44",
     "text": "「眠れたよ！」",
-    "translation": "「我居然睡着了！」"
+    "translation": ""
   },
   {
     "file": "fnc_shop_ana.c",
@@ -15313,14 +15313,14 @@
     "label": "message02",
     "id": "2",
     "text": "[L]　ペロゴンがあらわれた！",
-    "translation": "[L]　佩罗贡出现了！"
+    "translation": "[L]　长舌怪出现了！"
   },
   {
     "file": "fus_str.c",
     "label": "message03",
     "id": "3",
     "text": "[L]　ペロゴンのせんせいこうげき！",
-    "translation": "[L]　佩罗贡的先行攻击！"
+    "translation": "[L]　长舌怪的先行攻击！"
   },
   {
     "file": "fus_str.c",
@@ -15341,63 +15341,63 @@
     "label": "message06",
     "id": "6",
     "text": "[L]　ペロゴンに　６２ポイントの[n][L]　ダメージをあたえた",
-    "translation": "[L]　对佩罗贡造成了[n][L]　６２点伤害"
+    "translation": "[L]　对长舌怪造成了[n][L]　６２点伤害"
   },
   {
     "file": "fus_str.c",
     "label": "message07",
     "id": "7",
     "text": "[L]　ペロゴンのようすがおかしい",
-    "translation": "[L]　佩罗贡的样子不对劲"
+    "translation": "[L]　长舌怪的样子不对劲"
   },
   {
     "file": "fus_str.c",
     "label": "message08",
     "id": "8",
     "text": "[L]　ペロゴンはぶんれつした！",
-    "translation": "[L]　佩罗贡分裂了！"
+    "translation": "[L]　长舌怪分裂了！"
   },
   {
     "file": "fus_str.c",
     "label": "message09",
     "id": "9",
     "text": "[L]　ペロゴンＡにはあたらない",
-    "translation": "[L]　无法命中佩罗贡Ａ"
+    "translation": "[L]　无法命中长舌怪Ａ"
   },
   {
     "file": "fus_str.c",
     "label": "message10",
     "id": "10",
     "text": "[L]　ペロゴンＢのこうげき",
-    "translation": "[L]　佩罗贡Ｂ的攻击"
+    "translation": "[L]　长舌怪Ｂ的攻击"
   },
   {
     "file": "fus_str.c",
     "label": "message11",
     "id": "11",
     "text": "[L]　ペロゴンＢにはあたらない",
-    "translation": "[L]　无法命中佩罗贡Ｂ"
+    "translation": "[L]　无法命中长舌怪Ｂ"
   },
   {
     "file": "fus_str.c",
     "label": "message12",
     "id": "12",
     "text": "[L]　ペロゴンＢはかたちをかえた",
-    "translation": "[L]　佩罗贡Ｂ改变了形态"
+    "translation": "[L]　长舌怪Ｂ改变了形态"
   },
   {
     "file": "fus_str.c",
     "label": "message13",
     "id": "13",
     "text": "[L]　ペロゴンのまぼろしは[n][L]　きえさった",
-    "translation": "[L]　佩罗贡的分身[n][L]　消失了"
+    "translation": "[L]　长舌怪的分身[n][L]　消失了"
   },
   {
     "file": "fus_str.c",
     "label": "message14",
     "id": "14",
     "text": "[L]　ペロゴンのこうげき",
-    "translation": "[L]　佩罗贡的攻击"
+    "translation": "[L]　长舌怪的攻击"
   },
   {
     "file": "fus_str.c",
@@ -15418,14 +15418,14 @@
     "label": "message17",
     "id": "17",
     "text": "[L]　ペロゴンに　１４２ポイントの[n][L]　ダメージをあたえた",
-    "translation": "[L]　对佩罗贡造成了[n][L]　１４２点伤害"
+    "translation": "[L]　对长舌怪造成了[n][L]　１４２点伤害"
   },
   {
     "file": "fus_str.c",
     "label": "message18",
     "id": "18",
     "text": "[L]　ペロゴンの　いきのねをとめた",
-    "translation": "[L]　消灭了佩罗贡"
+    "translation": "[L]　消灭了长舌怪"
   },
   {
     "file": "fus_str.c",
@@ -27171,7 +27171,7 @@
     "label": "message45",
     "id": "45",
     "text": "どれでも１００ネカだぜオール！[n][L]ライト！ナウ！だぜイエー！ジャ[n][L]ケットもアートだしね！",
-    "translation": "全场通通１００才贝！就是现在！[n][L]冲就完事了！我挑的碟子，封面设[n][L]计全是顶级艺术范！"
+    "translation": "全场通通１００才贝！就是现在！[n][L]冲就完事了！我选的碟子，封面设[n][L]计也都极具艺术感！"
   },
   {
     "file": "mds_str.c",
@@ -28606,21 +28606,21 @@
     "label": "message00",
     "id": "0",
     "text": "餌がありません",
-    "translation": "没有鱼饵"
+    "translation": ""
   },
   {
     "file": "suna_str.c",
     "label": "message01",
     "id": "1",
     "text": "[ig]",
-    "translation": "[ig]"
+    "translation": ""
   },
   {
     "file": "suna_str.c",
     "label": "message02",
     "id": "2",
     "text": "釣りをしますか？",
-    "translation": "要钓鱼吗？"
+    "translation": ""
   },
   {
     "file": "suna_str.c",
@@ -28641,7 +28641,7 @@
     "label": "message05",
     "id": "5",
     "text": "サオがありません",
-    "translation": "没有钓竿"
+    "translation": ""
   },
   {
     "file": "syuh_str.c",
@@ -37818,77 +37818,77 @@
     "label": "message01",
     "id": "1",
     "text": "パパスです",
-    "translation": "我是帕帕斯"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message02",
     "id": "2",
     "text": "[n]サテ　ソロソロ寝マス[p][n]グンナイ！",
-    "translation": "[n]那么　差不多该睡啦[p][n]晚安！"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message03",
     "id": "3",
     "text": "[n]オソロシカー！",
-    "translation": "[n]真是可怕ー！"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message04",
     "id": "4",
     "text": "アリガト　ダイアもアンシンでーす",
-    "translation": "谢谢你　黛娅也安心啦"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message05",
     "id": "5",
     "text": "[n]ハロー！",
-    "translation": "[n]哈喽！"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message06",
     "id": "6",
     "text": "[n]ナイス　ツー　ミーチュー",
-    "translation": "[n]Ｎｉｃｅ　Ｔｏ　见到你～"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message07",
     "id": "7",
     "text": "[n]ミーハ　コミック作家ノ",
-    "translation": "[n]Ｍｅ　是一名漫画作家"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message08",
     "id": "8",
     "text": "[n]パパス　イイマスワ",
-    "translation": "[n]名字是　帕帕斯"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message09",
     "id": "9",
     "text": "[n]ドゾ　ヨロシク",
-    "translation": "[n]请多指教"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message10",
     "id": "10",
     "text": "[n]ＴＶ　大好キネ[p][n]爆笑ネ",
-    "translation": "[n]我最喜欢看电视了[p][n]经常看得我哈哈大笑"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message11",
     "id": "11",
     "text": "[n]ハロー",
-    "translation": "[n]哈喽～"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
@@ -37902,112 +37902,112 @@
     "label": "message13",
     "id": "13",
     "text": "ママスです",
-    "translation": "我叫玛玛斯"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message14",
     "id": "14",
     "text": "ＯＨ！[n]カッテニ　アケナイデ！[n]コマリマス！",
-    "translation": "ＯＨ！[n]请不要擅自打开！[n]这可不好！"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message15",
     "id": "15",
     "text": "オー マイ ガー",
-    "translation": "哦买噶"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message16",
     "id": "16",
     "text": "ハァイ[n]ソロソロ　スリーピン[n]マタネ",
-    "translation": "Ｈｉ[n]差不多该Ｓｌｅｅｐ咯[n]下次见啦"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message17",
     "id": "17",
     "text": "ハアイ",
-    "translation": "Ｈｉ"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message18",
     "id": "18",
     "text": "ファイン？",
-    "translation": "你好吗？"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message19",
     "id": "19",
     "text": "ハーイ[n]アイム　ママス[n]ユア　ウェルカム",
-    "translation": "嗨～[n]我是玛玛斯呀[n]欢迎你来哟"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message20",
     "id": "20",
     "text": "トコロデ　アナタ[n][z16]ヘイガー　シッテル？",
-    "translation": "对啦　你[n][z16]认识黑格吗？"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message21",
     "id": "21",
     "text": "しってる",
-    "translation": "知道呀"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message22",
     "id": "22",
     "text": "しらない",
-    "translation": "不知道呢"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message23",
     "id": "23",
     "text": "アノヒト[n]ネカガ　ダイスキナノヨ[p][z8]　[z3]　[z5]　ノヒニ[n]ボキンノ　ウケツケ[n]シテルケド‥[p]アマリ[n]シンヨウデキナイワ[n]キヲツケテネ",
-    "translation": "那个人[n]他就喜欢才贝[p]每逢[z8]　[z3]　[z5]　之日就搞什么筹款活动‥[p]看样子[n]实在不太值得信赖[n]你可得小心点啊"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message24",
     "id": "24",
     "text": "トロピカルフィールド　ノ[n]オクニ　スンデル[n]チョット　カワッタ　ハカセヨ",
-    "translation": "听说在热带原野深处[n]住着有点古怪的Ｄｏｃｔｏｒ"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message25",
     "id": "25",
     "text": "[n]ハァイ",
-    "translation": "[n]Ｈｉ"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message26",
     "id": "26",
     "text": "ＯＨ！",
-    "translation": "ＯＨ！"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message27",
     "id": "27",
     "text": "[n]ミテ　シマッタノネ‥[p]‥ジツハ　ワタシ[n]ソウジ　センタク[n]アマリ　スキジャナイノ[p]ソレデ　[z16]ヘイガーニ[n]メイドロボット[n]ツクッテ　モライタクテ‥[p]ボキン[n]イッパイ　イッパイ[n]シタノヨー[p]デモ　[z16]ヘイガー[n]ゴールドバッチ　ナイト[n]ロボット　ツクッテ　クレナイ[p]ワタシ　ヘソクリ[n]モウ　ナクナッチャッタ",
-    "translation": "[n]被你发现啦‥[p]‥其实　我[n]不太喜欢打扫和洗衣[p]所以　想让[z16]黑格[n]帮我做一个女仆机器人‥[p]为了这个　我倒是打了不少钱给他[p]结果[n]他说要想让他做[n]得先买个金徽章才行[p]我的私房钱[n]就这样全被他吞了"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message28",
     "id": "28",
     "text": "デモ　カゾクニ[n]ムダヅカイ　シタコト[n]シラレタク　ナイノ[p]ソレデ　ココニ[n]カクシテタノヨ[p]アナタニ　コレ[n]アゲルカラ[n]コノコト　ヒミツネ[z0]",
-    "translation": "可是　我实在不想让家人知道[n]我做了这种败家的事[p]所以　才把它藏在这里的[p]拜托了，这个就送给你[n]可要帮我保密呀[z0]"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
@@ -38021,245 +38021,245 @@
     "label": "message30",
     "id": "30",
     "text": "ダイアです",
-    "translation": "我是黛娅呀"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message31",
     "id": "31",
     "text": "あら　おにいさん[n]ハジメまして",
-    "translation": "呀　大哥哥[n]初次见面呀"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message32",
     "id": "32",
     "text": "あたし　ダイアよ",
-    "translation": "我叫黛娅哟"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message33",
     "id": "33",
     "text": "あたしのステキなおともだち[n]ペロゴンをみてちょうだいネ",
-    "translation": "快看看我超棒的小伙伴[n]是只佩罗贡哦"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message34",
     "id": "34",
     "text": "ペロゴンみたいな男は[n]なかなか　いないものね",
-    "translation": "像佩罗贡这么棒的孩子[n]可是很难得的呢"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message35",
     "id": "35",
     "text": "キャーーーーーーーー！",
-    "translation": "呀ーーーーーーーー！"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message36",
     "id": "36",
     "text": "タイヘンなの[n]へんなおじさんが[n]ペロゴンをいじめてるのよ",
-    "translation": "不好啦[n]有个奇怪的大叔[n]在欺负我家的佩罗贡呀"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message37",
     "id": "37",
     "text": "こんなときは[n]オトコがなんとかするもんでしょ  ",
-    "translation": "怎么办呀[n]这时候，会不会有位帅气的男孩登场呀"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message38",
     "id": "38",
     "text": "[n]ペロゴン、どうしたの？",
-    "translation": "[n]佩罗贡，你怎么啦？"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message39",
     "id": "39",
     "text": "[n]あら、はじめまして[n]おじさん[p][n]このコはペロゴン[n]あたしのカレシよ[n]ステキでしょ[p][n]おじさんもさわってみる？[n]チクチクしてきもちいい‥",
-    "translation": "[n]呀，初次见面呀[n]大叔[p][n]这孩子是佩罗贡[n]是我的男朋友哟[n]超棒的吧[p][n]大叔也摸摸看呀？[n]刺刺的摸起来超级舒服呢‥"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message40",
     "id": "40",
     "text": "[n]おじさん！？[n]ナニするのよ！？",
-    "translation": "[n]大叔！？[n]你在做什么呀！？"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message41",
     "id": "41",
     "text": "おにいさんみたいな[n]ブラザーほしいな",
-    "translation": "好想要个[n]像大哥哥这样的哥哥呀"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message42",
     "id": "42",
     "text": "ダディはコワガリで[n]たよりないもの",
-    "translation": "爸爸胆子好小[n]一点都不可靠呢"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message43",
     "id": "43",
     "text": "（あちち‥）",
-    "translation": "（呀，疼‥）"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message44",
     "id": "44",
     "text": "ぎゃーーーーーーーー",
-    "translation": "呀ーーーーーーーー！"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message45",
     "id": "45",
     "text": "[n]あ、おにいさん[p]ペアレンツが　あたしにナニか[n]プレゼントしてくれる[n]らしいのよね",
-    "translation": "[n]呀，大哥哥[p]爸爸妈妈好像[n]要送我什么[n]Ｇｉｆｔ呢"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message46",
     "id": "46",
     "text": "ソウヨ　ダイア[n]ママ、イッショケンメ[n]ツクッタノヨー",
-    "translation": "是呀　黛娅[n]妈妈可是很用心[n]做的哟"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message47",
     "id": "47",
     "text": "[n]ダイアノ部屋ニ[p][n]置イテアルケン[p][n]見テオイデ",
-    "translation": "[n]就放在黛娅的房间里哟[p][n]快去看看吧[p][n]"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message48",
     "id": "48",
     "text": "[n]なんだか　たのしみだわね",
-    "translation": "[n]是什么呢，好期待呀"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message49",
     "id": "49",
     "text": "[n]ペロゴン！？",
-    "translation": "[n]佩罗贡！？"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message50",
     "id": "50",
     "text": "あら[n]ブサイクなニンギョウね[n]なんのドウブツ？",
-    "translation": "呜[n]这玩偶好丑呀[n]是什么动物呀？"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message51",
     "id": "51",
     "text": "アリガトーネー[n]オカゲデ　ペロチャン[n]タスカリマシタワ",
-    "translation": "谢谢你[n]多亏了你　佩罗酱[n]才没事的呢"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message52",
     "id": "52",
     "text": "おにいさん[n]なかなかホネのある[n]いいオトコね",
-    "translation": "大哥哥[n]真是个有担当的[n]好男人"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message53",
     "id": "53",
     "text": "ダーリン[n]アナタカラモ　オレイヲ‥",
-    "translation": "亲爱的[n]你也该谢谢他才对‥"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message54",
     "id": "54",
     "text": "[n]ダーリン？",
-    "translation": "[n]亲爱的？"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message55",
     "id": "55",
     "text": "[n]ファイアー‥[n]ペロゴン‥",
-    "translation": "[n]火焰‥[n]佩罗贡‥"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message56",
     "id": "56",
     "text": "[n]ユウシャ‥[n]ファイアーアタック‥",
-    "translation": "[n]勇者‥[n]火焰攻击‥"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message57",
     "id": "57",
     "text": "[n]ユウシャ‥メン！",
-    "translation": "[n]勇者‥侠！"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message58",
     "id": "58",
     "text": "[n]ＹＯＵＳＨＡＭＥＮ！[n]（ユーシャメン）",
-    "translation": "[n]ＹＯＵＳＨＡＭＥＮ！[n]（勇者ＭＥＮ）"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message59",
     "id": "59",
     "text": "ダーリンハ[n]ツカレテルノダワ[n]ユルシテネ",
-    "translation": "亲爱的他肯定是累坏了[n]真是抱歉"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message60",
     "id": "60",
     "text": "ダディはきっと[n]アイディアがうかんだのね",
-    "translation": "爸爸肯定[n]又是想到什么好点子了呢"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message61",
     "id": "61",
     "text": "ダーリンハ[n]シゴト　ハジメルト[n]ネルノモ　ワスレルノ",
-    "translation": "亲爱的[n]一工作起来[n]连睡觉都会忘记呢"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message62",
     "id": "62",
     "text": "[n]（あ‥　なんだこれ？）[p][n]（黒いバッチにＳマーク‥）",
-    "translation": "[n]（啊‥　这是什么？）[p][n]（黑色徽章上有个Ｓ标记‥）"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message63",
     "id": "63",
     "text": "ヘイガーバッチをもらった！",
-    "translation": "获得了黑格的徽章！"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
     "label": "message64",
     "id": "64",
     "text": "（開かない）[p]（冷蔵庫も　こわがってる‥）",
-    "translation": "（打不开）[p]（就连冰箱也在害怕‥）"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
@@ -38273,112 +38273,112 @@
     "label": "message01",
     "id": "1",
     "text": "ダイアです",
-    "translation": "我是黛娅"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
     "label": "message02",
     "id": "2",
     "text": "あら　おにいさん[n]ハジメまして",
-    "translation": "呀　大哥哥[n]初次见面呀"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
     "label": "message03",
     "id": "3",
     "text": "あたし　ダイアよ",
-    "translation": "我叫黛娅哟"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
     "label": "message04",
     "id": "4",
     "text": "あたしのステキなおともだち[n]ペロゴンをみてちょうだいネ",
-    "translation": "快看看我超棒的小伙伴[n]是只佩罗贡哦"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
     "label": "message05",
     "id": "5",
     "text": "ホントはペロゴンを[n]イエのナカにイレてあげたいの[p]でもマムはソウジきらいだから[n]いわないでいるの[n]キをツカってるのよ",
-    "translation": "其实我好想把佩罗贡[n]养在家里呀[p]可是妈妈讨厌打扫[n]因为怕她天天唠叨[n]所以只能养在外面呢"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
     "label": "message06",
     "id": "6",
     "text": "おにいさん[n]ステキだったわ",
-    "translation": "大哥哥[n]你真的太帅了"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
     "label": "message07",
     "id": "7",
     "text": "あとタリナイのはトゲね",
-    "translation": "要是跟我家佩罗贡一样刺刺的[n]就更好了"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
     "label": "message08",
     "id": "8",
     "text": "ハーイ[n]アイム　ママス[n]ユア　ウェルカム",
-    "translation": "嗨～[n]我是玛玛斯呀[n]欢迎你来哟"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
     "label": "message09",
     "id": "9",
     "text": "トコロデ　アナタ[n][z16]ヘイガー　シッテル？",
-    "translation": "对啦　你[n][z16]认识黑格吗？"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
     "label": "message10",
     "id": "10",
     "text": "しってる",
-    "translation": "知道呀"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
     "label": "message11",
     "id": "11",
     "text": "しらない",
-    "translation": "不知道呢"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
     "label": "message12",
     "id": "12",
     "text": "アノヒト[n]ネカガ　ダイスキナノヨ[p][z8]　[z3]　[z5]　ノヒニ[n]ボキンノ　ウケツケ[n]シテルケド‥[p]アマリ[n]シンヨウデキナイワ[n]キヲツケテネ",
-    "translation": "那个人[n]他就喜欢才贝[p]每逢[z8]　[z3]　[z5]　之日就搞什么筹款活动‥[p]看样子[n]实在不太值得信赖[n]你可得小心点啊"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
     "label": "message13",
     "id": "13",
     "text": "トロピカルフィールド　ノ[n]オクニ　スンデル[n]チョット　カワッタ　ハカセヨ",
-    "translation": "听说在热带原野深处[n]住着有点古怪的Ｄｏｃｔｏｒ"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
     "label": "message14",
     "id": "14",
     "text": "ムスメノダイアハ[n]チョット　サメタトコロガ[n]アルンダケド‥[p]デモ　トッテモ[n]イイコナノヨ[p]ミチニ　オチテタ[n]ハンバーガーノ　ゴミヲ[n]ヒロッテキタリネ　",
-    "translation": "我家女儿黛娅[n]虽然有时候有点小任性‥[p]可是平时[n]真的很乖哦[p]还会把掉在路上的[n]汉堡垃圾[n]捡起来呢　　"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
     "label": "message15",
     "id": "15",
     "text": "　コノマエノ[n]ユウシャノジケンデ[n]ヌイグルミ　コワレタケド[p]アトシマツ[n]タイヘンダッタノヨー[n]モウツクルノ　イヤ",
-    "translation": "　之前勇者事件的时候[n]玩偶被弄坏了[p]收拾起来[n]可麻烦了呀[n]再也不想做了"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
     "label": "message16",
     "id": "16",
     "text": "ハァイ[n]ソロソロ　スリーピン[n]マタネ",
-    "translation": "Ｈｉ[n]差不多该Ｓｌｅｅｐ咯[n]下次见啦"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
@@ -38392,56 +38392,56 @@
     "label": "message18",
     "id": "18",
     "text": "[n]（完成したヌイグルミだ）",
-    "translation": "[n]（做好的布偶）"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
     "label": "message19",
     "id": "19",
     "text": "かぶってみる",
-    "translation": "试着装上看看"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
     "label": "message20",
     "id": "20",
     "text": "とくに興味はない",
-    "translation": "没什么特别的兴趣"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
     "label": "message21",
     "id": "21",
     "text": "ペロゴンの人形みたいだな",
-    "translation": "这个玩偶好像佩罗贡呀"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
     "label": "message22",
     "id": "22",
     "text": "[n]スミマセン[p][n]ソロソロ寝マスンデ[p][n]オイトマ　ネガエマッカ",
-    "translation": "[n]不好意思呀[p][n]差不多该睡觉啦[p][n]能让我清静一下吗"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
     "label": "message23",
     "id": "23",
     "text": "[n]（ありがとうございまーす）",
-    "translation": "[n]（谢谢你）"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
     "label": "message24",
     "id": "24",
     "text": "[n]（５２５ネカになりまーす）",
-    "translation": "[n]（总共５２５才贝）"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
     "label": "message25",
     "id": "25",
     "text": "[n]（５２５ネカはいりまーす）",
-    "translation": "[n]（好了，５２５才贝收到）"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
@@ -38455,119 +38455,119 @@
     "label": "message01",
     "id": "1",
     "text": "パパスです",
-    "translation": "我叫帕帕斯"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message02",
     "id": "2",
     "text": "[n]スンマセンネ[p][n]ソロソロ　寝マス[p][n]ホナ　マタ明日",
-    "translation": "[n]不好意思呀[p][n]差不多该睡觉啦[p][n]那　明天见"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message03",
     "id": "3",
     "text": "ハロー！",
-    "translation": "哈喽！"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message04",
     "id": "4",
     "text": "ナイス　ツー　ミーチュー",
-    "translation": "Ｎｉｃｅ　Ｔｏ　见到你～"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message05",
     "id": "5",
     "text": "ミーは　えほんさっかの",
-    "translation": "Ｍｅ是　绘本作家"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message06",
     "id": "6",
     "text": "パパスいいまっせ",
-    "translation": "叫我帕帕斯就好"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message07",
     "id": "7",
     "text": "ヨロシクでっせ",
-    "translation": "请多指教"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message08",
     "id": "8",
     "text": "えほん　かくのは　たいへんでっせ",
-    "translation": "画绘本可辛苦啦"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message09",
     "id": "9",
     "text": "もう　ユウシャこないといいのにでっせ",
-    "translation": "真希望勇者别再来啦"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message10",
     "id": "10",
     "text": "[n]ソコデ‥ユーシャメン‥",
-    "translation": "[n]就在这一刻‥勇者侠‥"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message11",
     "id": "11",
     "text": "[n]ピンチ！　グワー",
-    "translation": "[n]大危机！　哇呀ー"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message12",
     "id": "12",
     "text": "[n]ドウスル？　ユーシャ！",
-    "translation": "[n]你会怎么做？　勇者！"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message13",
     "id": "13",
     "text": "[n]ＹＹＡＡＡＡＨ！",
-    "translation": "[n]ＹＹＡＡＡＡＨ！"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message14",
     "id": "14",
     "text": "[n]‥炎ニ　ツツマレタ！？",
-    "translation": "[n]‥被火焰　包围了！？"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message15",
     "id": "15",
     "text": "[n]デキタ",
-    "translation": "[n]我做到了"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message16",
     "id": "16",
     "text": "[n]デキテル",
-    "translation": "[n]终于完成了"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message17",
     "id": "17",
     "text": "[n]寝ル",
-    "translation": "[n]睡了"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
@@ -38581,203 +38581,203 @@
     "label": "message19",
     "id": "19",
     "text": "ママスです",
-    "translation": "我叫玛玛斯"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message20",
     "id": "20",
     "text": "ハァイ[n]ソロソロ　スリーピン[n]マタネ",
-    "translation": "Ｈｉ[n]差不多该Ｓｌｅｅｐ咯[n]下次见啦"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message21",
     "id": "21",
     "text": "ハーイ　わたしママスです",
-    "translation": "嗨～　我叫玛玛斯"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message22",
     "id": "22",
     "text": "このくにのランゲージ",
-    "translation": "这个国家的Ｌａｎｇｕａｇｅ"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message23",
     "id": "23",
     "text": "すこしだいじょぶ",
-    "translation": "我会一点点哦"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message24",
     "id": "24",
     "text": "あなた、なまえ、なにいいますか？",
-    "translation": "你叫什么名字呀？"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message25",
     "id": "25",
     "text": "ラブデです",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message26",
     "id": "26",
     "text": "…",
-    "translation": "…"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message27",
     "id": "27",
     "text": "ハーイ　ラブデ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message28",
     "id": "28",
     "text": "ユア、ウェルカムですネ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message29",
     "id": "29",
     "text": "でもわたし、いま、すこし、いそがしいですネ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message30",
     "id": "30",
     "text": "なぜなら、マイドーターのダイアに",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message31",
     "id": "31",
     "text": "ドールたのまれ、ました",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message32",
     "id": "32",
     "text": "ほんとは、ドールメイドマシーン",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message33",
     "id": "33",
     "text": "シュテイン・ヘイガーにたのみたい、ですが",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message34",
     "id": "34",
     "text": "はかせ、みつかりません",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message35",
     "id": "35",
     "text": "だから、わたし、つくります",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message36",
     "id": "36",
     "text": "それ、フィニッシュするまで",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message37",
     "id": "37",
     "text": "ウェイタモーメント、ねがいます",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message38",
     "id": "38",
     "text": "わたしの、トーク　わかりま、せんか？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message39",
     "id": "39",
     "text": "ココ　ベッドルームヨ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message40",
     "id": "40",
     "text": "ユウシャ　とてもおそろしいですね",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message41",
     "id": "41",
     "text": "[n]（作りかけの‥ヌイグルミ？）",
-    "translation": "[n]（这是做了一半的‥玩偶？）"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message42",
     "id": "42",
     "text": "[n]（完成にはまだかかりそうだ）",
-    "translation": "[n]（看起来还要很久才能做好）"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message43",
     "id": "43",
     "text": "[n]（そろそろ完成しそうだね）",
-    "translation": "[n]（差不多快要做好了）"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message44",
     "id": "44",
     "text": "ダイアハ　ペロゴンヲ[n]オウチノナカデ[n]カイタガッテルト　オモウノ[p]デモ　オソウジガ[n]タイヘンデショ？[p]ダカラネ[n]コノ　ヌイグルミデ[n]ゴマカシチャウノ",
-    "translation": "我觉得黛娅肯定[n]想把佩罗贡[n]养在家里[p]可是打扫起来[n]多麻烦呀？[p]所以[n]我才做了这个玩偶[n]至少能分散她点注意力"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message45",
     "id": "45",
     "text": "ダイアハ　ペロゴンヲ[n]オウチノナカデ[n]カイタガッテルト　オモウノ[p]デモ　オソウジガ[n]タイヘンデショ？[p]ダカラネ[n]コノ　ヌイグルミデ[n]ゴマカシチャウノ",
-    "translation": "我觉得黛娅肯定[n]想把佩罗贡[n]养在家里[p]可是打扫起来[n]多麻烦呀？[p]所以[n]我才做了这个玩偶[n]至少能分散她点注意力"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message46",
     "id": "46",
     "text": "モウジキ　カンセイヨ[n]ダイアハ　ヨロコンデ[n]クレルカシラー？",
-    "translation": "马上就要做好啦[n]黛娅一定会[n]很开心的吧？"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
     "label": "message47",
     "id": "47",
     "text": "[n]パパスコミックス[p][n]ＰＬＡＴＩＮＡ　ＳＵＲＦＥＲ[n]「プラチナサーファー」[p][n]ＸーＭＥＮ[n]「バツーメン」[p][n]ＳＣＡＷＮ[n]「スコーン」",
-    "translation": "[n]帕帕斯漫画集[p][n]ＰＬＡＴＩＮＡ　ＳＵＲＦＥＲ[n]《白金冲浪者》[p][n]ＸーＭＥＮ[n]《叉战警》[p][n]ＳＣＡＷＮ[n]《再省侠》"
+    "translation": ""
   },
   {
     "file": "us_str.c",
@@ -38791,84 +38791,84 @@
     "label": "message01",
     "id": "1",
     "text": "パパスです",
-    "translation": "我是帕帕斯"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message02",
     "id": "2",
     "text": "[n]コンナ事　シナガラ[p][n]次ノコミックノ　アイディア[p][n]考エトリマス",
-    "translation": "[n]别看我在游手好闲[p][n]其实，我是在想[p][n]下一部漫画的Ｉｄｅａ"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message03",
     "id": "3",
     "text": "[n]ハロー！",
-    "translation": "[n]哈喽！"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message04",
     "id": "4",
     "text": "[n]ナイス　ツー　ミーチュー",
-    "translation": "[n]Ｎｉｃｅ　Ｔｏ　见到你～"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message05",
     "id": "5",
     "text": "[n]ミーハ　コミック作家ノ",
-    "translation": "[n]Ｍｅ　是一名漫画作家"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message06",
     "id": "6",
     "text": "[n]パパス　イイマスワ",
-    "translation": "[n]名字是　帕帕斯"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message07",
     "id": "7",
     "text": "[n]ドゾ　ヨロシク",
-    "translation": "[n]请多指教"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message08",
     "id": "8",
     "text": "[n]ダイアハ　毎日[p][n]ペロゴン　ペロゴン[p][n]ソレバッカリ",
-    "translation": "[n]黛娅每天都[p][n]佩罗贡佩罗贡的[p][n]嘴里怎么都没别的啊"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message09",
     "id": "9",
     "text": "[n]次ノコミックノ　アイディア[p][n]ナカナカ出ナイ[p][n]スランプナノネ",
-    "translation": "[n]下一部漫画的Ｉｄｅａ[p][n]怎么都想不出来[p][n]陷入瓶颈啦"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message10",
     "id": "10",
     "text": "[n]モーニン",
-    "translation": "[n]早上好呀"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message11",
     "id": "11",
     "text": "[n]今日モ　アイディア[p][n]出ナカッタ[p][n]家デ　ＴＶ見マスワ",
-    "translation": "[n]今天也[p][n]没想出Ｉｄｅａ[p][n]干脆在家看电视得了"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message12",
     "id": "12",
     "text": "ユウシャ　とてもこわいでっせ",
-    "translation": "勇者，真可怕呀"
+    "translation": ""
   },
   {
     "file": "us_str.c",
@@ -38882,140 +38882,140 @@
     "label": "message14",
     "id": "14",
     "text": "ダイアです",
-    "translation": "我是黛娅呀"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message15",
     "id": "15",
     "text": "ペロゴンのおカオは[n]ウットリするほど　りりしくて[n]シビれちゃうのよね[p]アカいベロがたまらなく[n]ワーイルドだわ[n]ナメられるとシアワセ",
-    "translation": "佩罗贡的脸蛋[n]帅气得真让人着迷[n]真的好喜欢啊[p]有没有人懂，红红的小舌头[n]超有野性的[n]被它舔到都感觉好幸福"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message16",
     "id": "16",
     "text": "またこのトゲトゲが[n]チクチクチクッとして[n]たまらないのよ[p]トゲのヒトツもはえてない[n]のっぺりオトコには[n]きょうみナッシングだわ",
-    "translation": "还有这刺刺的毛[n]摸起来刺刺的[n]真的好舒服呀[p]那些一根刺都没有的[n]光滑的男人们[n]我才不感兴趣呢"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message17",
     "id": "17",
     "text": "ヒップがオトコのミリョクを[n]きめるといっても[n]カゴンではないわよ[p]キュッとあがった[n]ヒップラインをみてると[n]クラクラするの",
-    "translation": "虽说臀部是魅力的关键[n]但也不是越翘越好呀[p]看它那紧致的臀线[n]我都要晕乎乎的啦"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message18",
     "id": "18",
     "text": "あら　おにいさん[n]ハジメまして",
-    "translation": "呀　大哥哥[n]初次见面呀"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message19",
     "id": "19",
     "text": "あたし　ダイアよ",
-    "translation": "我叫黛娅哟"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message20",
     "id": "20",
     "text": "あたしのステキなおともだち[n]ペロゴンをみてちょうだいネ",
-    "translation": "快看看我超棒的小伙伴[n]是只佩罗贡哦"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message21",
     "id": "21",
     "text": "さあきょうもペロゴンとの[n]アマ～いジカンを[n]すごすわよ",
-    "translation": "今天也要和佩罗贡[n]度过甜～甜的时光"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message22",
     "id": "22",
     "text": "またあしたも[n]ペロゴンいっぱいみて[n]ウットリするのよ",
-    "translation": "明天我也要[n]抓着佩罗贡Ｒｕａ[n]Ｒｕａ得我心里痒痒的"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message23",
     "id": "23",
     "text": "おにいさん[n]こないだは　サンクス",
-    "translation": "大哥哥[n]上次真是Ｔｈａｎｋｓ"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message24",
     "id": "24",
     "text": "ペロゴンのつぎに　ステキよ",
-    "translation": "你是仅次于佩罗贡[n]最棒的男人了"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message25",
     "id": "25",
     "text": "今のうちにペロゴンを逃がすから[n]おにいちゃんも早く逃げて",
-    "translation": "趁现在把佩罗贡放走[n]大哥哥也快点逃跑吧"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message26",
     "id": "26",
     "text": "ありがとう　おにいちゃん[n]ゆうしゃは行ってしまったでしゅ",
-    "translation": "谢谢你　大哥哥[n]勇者已经走啦"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message27",
     "id": "27",
     "text": "パパスとママスに言ってくるでしゅ",
-    "translation": "我去告诉帕帕斯和玛玛斯"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message28",
     "id": "28",
     "text": "作戦１：　ペロゴンを救出せよ",
-    "translation": "作战１：　救出佩罗贡"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message29",
     "id": "29",
     "text": "[n]ペロゴン！？",
-    "translation": "[n]佩罗贡！？"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message30",
     "id": "30",
     "text": "ブジでよかったわ[n]ホントウによかった",
-    "translation": "没受伤真是太好了[n]真的太好了"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message31",
     "id": "31",
     "text": "[n]あああー",
-    "translation": "[n]啊啊啊ー"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message32",
     "id": "32",
     "text": "[n]チクチクするわ",
-    "translation": "[n]刺刺的好舒服呀"
+    "translation": ""
   },
   {
     "file": "us_str.c",
     "label": "message33",
     "id": "33",
     "text": "[n]（あれ、何か落ちてる！）",
-    "translation": "[n]（啊，有什么东西掉下来了！）"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
