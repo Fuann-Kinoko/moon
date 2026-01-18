@@ -3763,7 +3763,7 @@
     "label": "message08",
     "id": "8",
     "text": "この町の奴ら…[n]臆病すぎるっての…",
-    "translation": "这镇子上的…[n]净是帮懦夫…"
+    "translation": "这镇子上的…[n]净是帮懦夫…   "
   },
   {
     "file": "s10_casd_str.c",
@@ -4274,7 +4274,7 @@
     "label": "message55",
     "id": "55",
     "text": "頼んだよ  ",
-    "translation": "拜托你了　"
+    "translation": "拜托你了  "
   },
   {
     "file": "bar_str.c",
@@ -4449,7 +4449,7 @@
     "label": "message80",
     "id": "80",
     "text": "あら‥[y]！？[p] ‥じゃないわよねぇ[n]だって[y]は[n]死んじゃったんだもんね‥[p]あ～驚いた",
-    "translation": "哎呀‥[y]！？[p]‥不可能是他呢[n]因为[y][n]早就已经走了‥[p]呼～真是吓我一跳"
+    "translation": "哎呀‥[y]！？[p] ‥不可能是他呢[n]因为[y][n]早就已经走了‥[p]呼～真是吓我一跳"
   },
   {
     "file": "bar_str.c",
@@ -4939,7 +4939,7 @@
     "label": "message12",
     "id": "12",
     "text": "あら‥[y]！？[p] ‥じゃないわよねぇ[n]だって[y]は[n]死んじゃったんだもんね‥[p]あ～驚いた",
-    "translation": "哎呀‥[y]！？[p]‥不可能是他呢[n]因为[y][n]早就已经走了‥[p]呼～真是吓我一跳"
+    "translation": "哎呀‥[y]！？[p] ‥不可能是他呢[n]因为[y][n]早就已经走了‥[p]呼～真是吓我一跳"
   },
   {
     "file": "loft_str.c",
@@ -5072,7 +5072,7 @@
     "label": "message13",
     "id": "13",
     "text": "あら‥[y]！？[p] ‥じゃないわよねぇ[n]だって[y]は[n]死んじゃったんだもんね‥[p]あ～驚いた",
-    "translation": "哎呀‥[y]！？[p]‥不可能是他呢[n]因为[y][n]早就已经走了‥[p]呼～真是吓我一跳"
+    "translation": "哎呀‥[y]！？[p] ‥不可能是他呢[n]因为[y][n]早就已经走了‥[p]呼～真是吓我一跳"
   },
   {
     "file": "hana_str.c",
@@ -5170,14 +5170,14 @@
     "label": "message27",
     "id": "27",
     "text": "たかが花でしょ  ",
-    "translation": "不就是朵花嘛　"
+    "translation": "不就是朵花嘛  "
   },
   {
     "file": "hana_str.c",
     "label": "message28",
     "id": "28",
     "text": "あなたもお花が好きなのね[n]私はもちろん大好き  ",
-    "translation": "你也是喜欢花的人呢[n]我也最喜欢花了　"
+    "translation": "你也是喜欢花的人呢[n]我也最喜欢花了  "
   },
   {
     "file": "hana_str.c",
@@ -5198,7 +5198,7 @@
     "label": "message31",
     "id": "31",
     "text": "ふうん‥　まあ人には[n]いろんな考え方があるけど‥",
-    "translation": "唔‥　不过，每个人[n]都有不同的想法就是了‥"
+    "translation": "唔‥ 不过，每个人[n]都有不同的想法就是了‥"
   },
   {
     "file": "hana_str.c",
@@ -6696,7 +6696,7 @@
     "label": "message33",
     "id": "33",
     "text": "あら‥[y]！？[p] ‥じゃないわよねぇ[n]だって[y]は[n]死んじゃったんだもんね‥[p]あ～驚いた",
-    "translation": "哎呀‥[y]！？[p]‥不可能是他呢[n]因为[y][n]早就已经走了‥[p]呼～真是吓我一跳"
+    "translation": "哎呀‥[y]！？[p] ‥不可能是他呢[n]因为[y][n]早就已经走了‥[p]呼～真是吓我一跳"
   },
   {
     "file": "bars_str.c",
@@ -6962,7 +6962,7 @@
     "label": "message71",
     "id": "71",
     "text": "商売はんじょ～大繁盛～[n]めざすは宇宙の[n]ナ～ン～バ～ワ～ン",
-    "translation": "生意嘛～大繁盛～[n]目标是宇宙的[n]Ｎｏ.１～"
+    "translation": "生意嘛～大繁盛～[n]目标是宇宙的[n]Ｎｏ. １～"
   },
   {
     "file": "bars_str.c",
@@ -7102,7 +7102,7 @@
     "label": "message11",
     "id": "11",
     "text": "あら‥[y]！？[p] ‥じゃないわよねぇ[n]だって[y]は[n]死んじゃったんだもんね‥[p]あ～驚いた",
-    "translation": "哎呀‥[y]！？[p]‥不可能是他呢[n]因为[y][n]早就已经走了‥[p]呼～真是吓我一跳"
+    "translation": "哎呀‥[y]！？[p] ‥不可能是他呢[n]因为[y][n]早就已经走了‥[p]呼～真是吓我一跳"
   },
   {
     "file": "fnsi_str.c",
@@ -8992,7 +8992,7 @@
     "label": "message64",
     "id": "64",
     "text": "あら‥[y]！？[p] ‥じゃないわよねぇ[n]だって、[y]は[n]死んじゃったんだもんね‥[p]あ～驚いた",
-    "translation": "哎呀‥[y]！？[p]‥不可能是他呢[n]因为[y][n]早就已经走了‥[p]呼～真是吓我一跳"
+    "translation": "哎呀‥[y]！？[p] ‥不可能是他呢[n]因为[y][n]早就已经走了‥[p]呼～真是吓我一跳"
   },
   {
     "file": "shop_str.c",
@@ -9111,7 +9111,7 @@
     "label": "message03",
     "id": "3",
     "text": "犬っころ追いかけとるアホに[n]ドラゴンなんぞ倒せるものか…",
-    "translation": "一个追着野狗跑的蠢货[n]怎么可能打得倒龙…"
+    "translation": " 一个追着野狗跑的蠢货[n]怎么可能打得倒龙…"
   },
   {
     "file": "fnsi_str_cat_op.c",
@@ -11435,7 +11435,7 @@
     "label": "message07",
     "id": "7",
     "text": "でもね　ここはいいよ。[n]釣りをしなくても[n]景色が楽しめるから",
-    "translation": "不过　这块真的不错[n]就算不钓鱼[n]也能好好欣赏风景"
+    "translation": "不过 这块真的不错[n]就算不钓鱼[n]也能好好欣赏风景"
   },
   {
     "file": "doku_str.c",
@@ -14025,7 +14025,7 @@
     "label": "message24",
     "id": "24",
     "text": "[n]（ふうむ‥　なになに‥？）[p][L]ラブパラソルからひたすら南。[n][L]つきあたったら岩の陰ネ。[n]　　　　　　　　大海賊ビーハヴ",
-    "translation": "[n]（嗯‥　这是什么‥？）[p][L]从刻字的树下出发一直朝南走。[n][L]走到头，就看看岩石的背面。[n]　　　　　　　　大海盗比哈夫"
+    "translation": "[n]（嗯‥ 这是什么‥？）[p][L]从刻字的树下出发一直朝南走。[n][L]走到头，就看看岩石的背面。[n]　　　　　　　　大海盗比哈夫"
   },
   {
     "file": "s02_str_field.c",
@@ -16594,7 +16594,7 @@
     "label": "message07",
     "id": "7",
     "text": "でもね　ここはいいよ[n]釣りをしなくても[n]景色が楽しめるから",
-    "translation": "不过　这块真的不错[n]就算不钓鱼[n]也能好好欣赏风景"
+    "translation": "不过 这块真的不错[n]就算不钓鱼[n]也能好好欣赏风景"
   },
   {
     "file": "doku_str_gama.c",
@@ -17091,7 +17091,7 @@
     "label": "message78",
     "id": "78",
     "text": "貝クジラ[n]救出するでチュ[n]チュピピピピピ",
-    "translation": "贝鲸[n]救出成功啾哔[n]啾哔哔哔哔ーー"
+    "translation": "贝鲸[n]救出成功啾哔[n]啾哔哔哔哔ーー "
   },
   {
     "file": "doku_str_gama.c",
@@ -17168,7 +17168,7 @@
     "label": "message07",
     "id": "7",
     "text": "でもね　ここはいいよ[n]釣りをしなくても[n]景色が楽しめるから",
-    "translation": "不过　这块真的不错[n]就算不钓鱼[n]也能好好欣赏风景"
+    "translation": "不过 这块真的不错[n]就算不钓鱼[n]也能好好欣赏风景"
   },
   {
     "file": "gama_str.c",
@@ -19254,7 +19254,7 @@
     "label": "message94",
     "id": "94",
     "text": "おばあちゃん…[n]ずいぶん心配したんだよ…[p]でも、もうだいじょうぶさ[p]だってこうして[n][y]が[n]帰ってきたんだから…[p]そうだ[y]！[p]昔のように[n]城下町でパンを[n]買ってきておくれ[p]ほらネカをあげるよ[n]落とさないようにね",
-    "translation": "奶奶我…[n]真是担心得不得了…[p]不过，现在已经不要紧了[p]毕竟[n][y]你[n]已经回来了嘛…[p]对了[y]！[p]要不你像以前那样[n]去镇子里买点儿面包回来吧[p]来，给你零钱[n]可别弄丢了哦"
+    "translation": "奶奶我…[n] 真是担心得不得了…[p]不过，现在已经不要紧了[p]毕竟[n][y]你[n]已经回来了嘛…[p]对了[y]！[p]要不你像以前那样[n]去镇子里买点儿面包回来吧[p]来，给你零钱[n]可别弄丢了哦"
   },
   {
     "file": "s11_str_gmam.c",
@@ -19499,7 +19499,7 @@
     "label": "message26",
     "id": "26",
     "text": "ルルルルルル～♪[n]アッラ～♪  アッラ～♪",
-    "translation": "啦啦啦啦啦啦～♪[n]阿拉～♪　阿拉～♪"
+    "translation": "啦啦啦啦啦啦～♪[n]阿拉～♪ 阿拉～♪"
   },
   {
     "file": "hei_str.c",
@@ -20444,7 +20444,7 @@
     "label": "message02",
     "id": "2",
     "text": "助けて…[n]お願い。誰か助けて…",
-    "translation": "救救我…[n]谁来救救我…"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
@@ -20584,7 +20584,7 @@
     "label": "message22",
     "id": "22",
     "text": "来るなっ！[p]なにも悪くない動物を…[n]ボクの友達だったのに。[p]動物を殺すヤツなんて[n]出ていけ！",
-    "translation": "别过来！[p]那些毫无恶意的动物…[n]明明都是我的朋友啊。[p]像你这种杀害动物的家伙[n]给我滚出去！"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
@@ -20612,14 +20612,14 @@
     "label": "message26",
     "id": "26",
     "text": "ホンとだね？[p]勇者みたいな[n]ただの乱暴者じゃないんだね[p]ところでさ[n]からだが透けてるけど[n]キミもお化けなの？",
-    "translation": "真的吗？[p]你不会是像勇者那样[n]过来捣乱的吧？[p]话说回来[n]你身体是透明的啊[n]你也是幽灵吗？"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message27",
     "id": "27",
     "text": "ちがうよ",
-    "translation": "不是"
+    "translation": "废案"
   },
   {
     "file": "hore_str.c",
@@ -20633,28 +20633,28 @@
     "label": "message29",
     "id": "29",
     "text": "なんだ[n]ちがうんだ。[p]それじゃお友達には[n]なれないね[p]でもまあいいや。[n]フフ…",
-    "translation": "原来是这样[n]你不是啊。[p]那看来没办法[n]和我做朋友了呢[p]不过也没关系的。[n]呼呼…"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message30",
     "id": "30",
     "text": "なんだ[n]わからないんだ。[p]それじゃお友達には[n]なれないかもね[p]でもまあいいや。[n]フフ…",
-    "translation": "原来是这样[n]你也不清楚啊。[p]那说不定没办法[n]和我做朋友呢[p]不过也没关系的。[n]呼呼…"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message31",
     "id": "31",
     "text": "じゃあ出てけ！",
-    "translation": "赶快出去！"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message32",
     "id": "32",
     "text": "ぼくはね[n]お化けだから知ってるんだ[n]フフ[p]生き物が死ぬとどうなるか[n]キミ知ってる？",
-    "translation": "我因为是幽灵[n]所以知道[n]呼呼[p]你知道吗？[n]生物死后会变成什么样"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
@@ -20675,161 +20675,161 @@
     "label": "message35",
     "id": "35",
     "text": "へぇ。じゃあ教えない",
-    "translation": "诶～。那我就不告诉你了"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message36",
     "id": "36",
     "text": "じゃあ後で教えてあげる",
-    "translation": "那我之后告诉你吧"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message37",
     "id": "37",
     "text": "話しのつづきだよね。[p]ボクが死んだときはね[n]痛みも苦しみもなかった[p]死んですぐは[n]自分が死んだことすら[n]分からなかった…",
-    "translation": "继续刚才的话题哦。[p]我死的时候[n]没有痛苦也没有难受[p]刚死的时候[n]甚至都不知道[n]自己已经死了…"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message38",
     "id": "38",
     "text": "なのにどうして[n]自分が死んだと[n]気づいたと思う？",
-    "translation": "可是你知道[n]我后来为什么[n]发现自己死了吗？"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message39",
     "id": "39",
     "text": "カミサマを見たから？",
-    "translation": "是因为见到神了吗？"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message40",
     "id": "40",
     "text": "ずいぶん単純だね[n]難しく言えば通俗的だよ…",
-    "translation": "你还真单纯呀[n]话说的也太直白了…"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message41",
     "id": "41",
     "text": "ダメだね[n]もう少し考えな",
-    "translation": "不行哦[n]再好好想想"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message42",
     "id": "42",
     "text": "自分が死んだって[n]どうして気づいたかわかった？",
-    "translation": "你知道我[n]为什么会发现自己死了吗？"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message43",
     "id": "43",
     "text": "足がなくなったから？",
-    "translation": "是因为没有脚了吗？"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message44",
     "id": "44",
     "text": "そんなこと、わからないよ",
-    "translation": "这种事，我怎么会知道"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message45",
     "id": "45",
     "text": "おっ！　近い！！[p]けど違うな…[n]じれったいから[n]教えてあげるね",
-    "translation": "哦！　很接近了！！[p]不过不对…[n]真是急死人了[n]还是我告诉你吧"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message46",
     "id": "46",
     "text": "なんだダメだなぁ…[p]じらったいから[n]教えてあげるよ",
-    "translation": "唉～还是不对啊…[p]我实在忍不住了[n]告诉你吧"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message47",
     "id": "47",
     "text": "どうして自分が死んだと[n]気づいたか…[p]それはね[n]足がないのもだけど[n]身体を失ったから",
-    "translation": "我为什么发现自己死了呢…[p]其实，虽然没有脚[n]是一个原因，但重点是[n]我发现自己没有身体了"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message48",
     "id": "48",
     "text": "どう？[n]この意味わかる？",
-    "translation": "怎样？[n]你明白这个意思吗？"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message49",
     "id": "49",
     "text": "だってそうでしょう[n]ボクは身体がないんだよ[p]だから[n]美味しいものも食べられない[p]お腹も空かないし[n]暑くも、寒くもないんだ",
-    "translation": "对吧[n]我没有身体呀[p]所以[n]不能吃好吃的东西[p]肚子也不会饿[n]既不热，也不冷"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message50",
     "id": "50",
     "text": "身体がないってね[n]美味しいものも食べられない[p]お腹も空かないし[n]寒くも暑くもないんだ…",
-    "translation": "因为我没有身体[n]所以不能吃好吃的东西[p]肚子也不会饿[n]既不冷也不热…"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message51",
     "id": "51",
     "text": "わかる気がするよ",
-    "translation": "我好像明白了"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message52",
     "id": "52",
     "text": "よくわからないよ",
-    "translation": "我不太明白"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message53",
     "id": "53",
     "text": "それでね[n]身体がなくなって[n]ビックリしたんだ[p]でもね[p]心が残ってて[n]もっとビックリ！",
-    "translation": "然后呀[n]发现自己没有身体的时候[n]我真是吓了一跳[p]但是更吃惊的是[p]没想到[n]我的心竟然还在！"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message54",
     "id": "54",
     "text": "身体だけ残って[n]心がないのも嫌だけどさ[p]ペラペラな心だけ残って[n]思い出すらないんだよ",
-    "translation": "虽然只有身体没有心[n]也很讨厌[p]但现在只剩个轻飘飘的心[n]也很糟糕呀"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message55",
     "id": "55",
     "text": "あとどれくらい[n]ボクはこうしているんだろう…",
-    "translation": "我这样的日子[n]还要持续多久呢…"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message56",
     "id": "56",
     "text": "ねえ助けてよ[n]",
-    "translation": "要不帮帮我吧[n]"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message57",
     "id": "57",
     "text": "よくわからないな",
-    "translation": "我不太明白呢"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
@@ -20843,210 +20843,210 @@
     "label": "message59",
     "id": "59",
     "text": "それは時の心だよ[n]時計が壊れてさまよってる。[p]かわいそうだから[n]時計の中に戻してあげて",
-    "translation": "那是时钟的心哦[n]因为时钟坏了所以在四处游荡。[p]它们还是蛮可怜的[n]帮它们回到时钟里吧"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message60",
     "id": "60",
     "text": "エライ！[p]ちゃんと[n]おとだまを[n]助けてくれたんだね",
-    "translation": "哇！[p]你真的愿意帮我[n]抓那些音灵呀"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message61",
     "id": "61",
     "text": "君はいい人そうだから[n]ボクの部屋に入れて上げる[n]他に頼みたいこともあるしね",
-    "translation": "你看起来是个好人[n]我让你进我的房间吧[n]我还有别的事想拜托你呢"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message62",
     "id": "62",
     "text": "おーい。誰か来てくれ！！[n]おーい…[p]下じゃ！！[n]地下室に閉じ込められとんじゃ",
-    "translation": "喂ーー！谁来救救吾辈！！[n]喂ーー…[p]在下面呀！！[n]吾辈被关在地下室里了！"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message63",
     "id": "63",
     "text": "うるさい！[n]うるさい！　うるさい！[n]早くこの音をとめろっ！！",
-    "translation": "吵死了！[n]吵死了！　吵死了！[n]快点把噪声停掉啊！！"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message64",
     "id": "64",
     "text": "[n]うるさい！",
-    "translation": "[n]吵死了！"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message65",
     "id": "65",
     "text": "[n]この音をとめろっ！",
-    "translation": "[n]快把噪声停掉啊！"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message66",
     "id": "66",
     "text": "それなら早く…[n]牢屋なら中のスイッチで開くよ",
-    "translation": "要想清静…[n]牢门的开关就在房间里面啦"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message67",
     "id": "67",
     "text": "サイレンにビックリして[n]おとだまが[n]飛び出しちゃったぞ！！",
-    "translation": "警报声吓得音灵[n]都从时钟里蹦出来了！！"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message68",
     "id": "68",
     "text": "やっと静かになった…[p]ヘイガー博士なら[n]慌てて飛び出していったよ[p]ほんとはさ[n]勇者にやられないよう[n]牢屋にかくまっただけなんだ[p]あの人モンスターみたいでさ[n]勇者に狙われるかも[n]知れないだろ",
-    "translation": "终于清静了…[p]你要找黑格博士的话[n]他刚刚已经慌慌张张跑出去了哦[p]其实啊，黑格博士也是[n]为了不被勇者盯上[n]才躲在牢里的[p]他那模样看着跟怪物似的[n]指不定早被勇者盯上了呢"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message69",
     "id": "69",
     "text": "あとさ[n]おとだまを捕まえて[p]さっきのサイレンで[n]ビックリして[n]時計から飛び出したんだ",
-    "translation": "还有就是[n]可以帮我抓抓音灵吗[p]刚才它们都被警报声[n]吓到从时钟里飞出来了"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message70",
     "id": "70",
     "text": "ボクは勇者に殺された[n]動物たちを弔ってあげるんだ[n]それじゃね",
-    "translation": "我还得去祭奠[n]那些被勇者杀死的动物们呢[n]就拜托你啦"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message71",
     "id": "71",
     "text": "時計から飛び出した[n]おとだまを捕まえてよ[n]ボクは動物たちを弔うんだ",
-    "translation": "快帮我抓住[n]从时钟里飞出去的音灵们[n]我还得去祭奠那些动物们呢"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message72",
     "id": "72",
     "text": "迷惑だ！　早くこの音とめろ！！",
-    "translation": "烦死了！　赶紧把这噪音停了！！"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message73",
     "id": "73",
     "text": "ヘイガーしか止められない",
-    "translation": "只有黑格博士能关掉"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message74",
     "id": "74",
     "text": "いやだよ",
-    "translation": "不要"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message75",
     "id": "75",
     "text": "ふーん…[p]やるもんだねぇ…[n]フフ…",
-    "translation": "哼～…[p]你还真行呀…[n]呼呼…"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message76",
     "id": "76",
     "text": "ワガハイは研究所に戻るぞ[n]さらばじゃ！！",
-    "translation": "吾辈要回研究所了[n]告辞！！"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message77",
     "id": "77",
     "text": "おとだまは壊れた時計の魂…[n]かわいそうに[n]怯えてるから時計の中に戻してよ",
-    "translation": "音灵是坏掉的时钟的灵魂…[n]它们还是蛮可怜的，还在害怕[n]帮它们回到时钟里吧"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message78",
     "id": "78",
     "text": "[n]がんばれ！",
-    "translation": "[n]加油呀！"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message79",
     "id": "79",
     "text": "[n]なにもたもたやってんだよ！",
-    "translation": "[n]别那么磨磨蹭蹭的啦！"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message80",
     "id": "80",
     "text": "[n]ちゃんとできるじゃない",
-    "translation": "[n]做的不错嘛"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message81",
     "id": "81",
     "text": "あんた！なに休んでんの！[n]さっさとかたづけて",
-    "translation": "你不要偷懒了！[n]快点搞定它啊"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message82",
     "id": "82",
     "text": "[n]すごいじゃない[n]半分いれたよ！",
-    "translation": "[n]好厉害呀[n]已经搞定一半了！"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message83",
     "id": "83",
     "text": "あと[v]匹！[n]がんばって",
-    "translation": "还剩[v]只！[n]加油呀"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message84",
     "id": "84",
     "text": "最後の１匹！[n]気を引き締めて！",
-    "translation": "最后１只！[n]加油！"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message85",
     "id": "85",
     "text": "ほら、そこ！[n]がんばって",
-    "translation": "在那里！[n]加油呀"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message86",
     "id": "86",
     "text": "キィーー！[n]まだ終わらない！？[n]まぬけめ！",
-    "translation": "咿ーー！[n]还没弄完！？[n]你真是个蠢蛋！"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message87",
     "id": "87",
     "text": "[n]早く！早く！",
-    "translation": "[n]快点！快点！"
+    "translation": ""
   },
   {
     "file": "hore_str.c",
     "label": "message88",
     "id": "88",
     "text": "やったね！[n]右の廊下へ来てよ",
-    "translation": "太好了！[n]快来右边的走廊吧"
+    "translation": ""
   },
   {
     "file": "horo_str.c",
@@ -28781,7 +28781,7 @@
     "label": "message19",
     "id": "19",
     "text": "実験プラント観察日誌[n]シュタイン・ヘイガー著[p]地水の年　七月　山びこの日　[n]実験プラント完成、ＴＲー０型[n]をプラントに投入。　　　　　[p]大河の年　十月　　三日月の日[n]ＴＲーＧ０～１５を投入。プラ[n]ント内の周期行動を観測開始。[p]滝壷の年　四月　ネカの日　　[n]Ｌ１を投入。プラント内に変化[n]をもたらす実験を試みるが失敗",
-    "translation": "实验工厂观察日志[n]施泰因・黑格　著[p]地水之年　七月　　山响之日　[n]实验工厂完工，将ＴＲー０型投[n]入工厂。　　　　　　　　　　[p]大河之年　十月　　新月之日　[n]投入ＴＲーＧ０～１５。开始观[n]测其周期性行为。　　　　　　[p]瀑布之年　四月　　才贝之日　[n]投入Ｌ１。尝试进行实验，测试[n]是否为工厂带来变化。失败。　"
+    "translation": "实验工厂观察日志[n]施泰因・黑格 著[p]地水之年　七月　　山响之日　[n]实验工厂完工，将ＴＲー０型投[n]入工厂。　　　　　　　　　　[p]大河之年　十月　　新月之日　[n]投入ＴＲーＧ０～１５。开始观[n]测其周期性行为。　　　　　　[p]瀑布之年　四月　　才贝之日　[n]投入Ｌ１。尝试进行实验，测试[n]是否为工厂带来变化。失败。　"
   },
   {
     "file": "syuh_str.c",
@@ -30874,7 +30874,7 @@
     "label": "message40",
     "id": "40",
     "text": "この曲はＵＢＩＫ[n]ＣＥＬＥＳＴＩＡＬ ＢＯＤＹです",
-    "translation": "现在播放的是ＵＢＩＫ的[n]ＣＥＬＥＳＴＩＡＬ　ＢＯＤＹ"
+    "translation": "现在播放的是ＵＢＩＫ的[n]ＣＥＬＥＳＴＩＡＬ ＢＯＤＹ"
   },
   {
     "file": "club_str.c",
