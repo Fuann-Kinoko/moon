@@ -137,7 +137,7 @@
     "label": "message19",
     "id": "19",
     "text": "ママスのラブラブ",
-    "translation": "玛玛斯的母爱"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -347,7 +347,7 @@
     "label": "message49",
     "id": "49",
     "text": "どうくつおじさんが[n]寝ちゃいました",
-    "translation": "终于让洞穴大叔[n]睡着了"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -2580,7 +2580,7 @@
     "label": "message19",
     "id": "19",
     "text": "ママスハ何カヲ[n]カクシテマスナー",
-    "translation": "玛玛斯总感觉，，，[n]在藏着什么啊，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
@@ -2615,7 +2615,7 @@
     "label": "message24",
     "id": "24",
     "text": "アメリカンハウスデ[n]夜ニセッセト[n]ママスガ何カ作ッテルゾ",
-    "translation": "美国之屋那边，，，[n]到了晚上，，，[n]玛玛斯好像就在缝些什么，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
@@ -2853,308 +2853,308 @@
     "label": "message00",
     "id": "0",
     "text": "さて諸君[n]我々、エコロジー３兄弟は[n]今まで３人で活動してきたが[p]このたび戦力増強のために[n]新会員を募集した",
-    "translation": "好了各位[n]我们环保三兄妹[n]一直以来都是３人行动[p]这次为了扩充战力[n]招募了新成员"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message01",
     "id": "1",
     "text": "そろそろ入部希望者が来ても[n]いいはずだわね",
-    "translation": "想来申请入部的人[n]也该差不多到了吧"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message02",
     "id": "2",
     "text": "そーだー[n]おれたちだけではー[n]よのなかかえるのむずかしいー[p]だいじんのたからものー[n]ぬすんだときもー[n]くろうしたー",
-    "translation": "就是呀ー[n]光靠我们几个ー[n]很难改变世界呀ー[p]偷大臣的宝物的时候ー[n]也超费劲的ー"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message03",
     "id": "3",
     "text": "正しい事をするのに[n]大変な苦労が要る‥[n]世の中が間違っているのよ！",
-    "translation": "做正确的事[n]居然要这么辛苦‥[n]是这个世界错了啦！"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message04",
     "id": "4",
     "text": "[n]早速来たじゃないの",
-    "translation": "[n]这不是马上就来了嘛"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message05",
     "id": "5",
     "text": "あたらしいー[n]なかまだー",
-    "translation": "新伙伴ー[n]来啦ー"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message06",
     "id": "6",
     "text": "「エコ倶楽部」にようこそ[n]輝かしい同志よ[n]遠慮せずに入っちゃいたまえ",
-    "translation": "欢迎加入「环保俱乐部」[n]同志，为此感到光荣吧[n]别客气，尽管进来"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message07",
     "id": "7",
     "text": "細かい説明は省こう[n]何はともあれ君は今日から[n]「エコ倶楽部」のメンバーだ",
-    "translation": "繁琐的说明就省了[n]总之从今天起[n]你就是「环保俱乐部」的一员了"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message08",
     "id": "8",
     "text": "僕はウミ[n]水資源を汚しちゃう奴は[n]絶対に許さない",
-    "translation": "我是乌米[n]污染水资源的家伙[n]绝对不能容忍"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message09",
     "id": "9",
     "text": "私はフェミよ[n]色気があるからといって[n]口説いたりしたら痛い目見るわよ[p]私は女性蔑視と闘っているの[n]ちょっとした事をセクハラに[n]こじつけるのが大得意よ",
-    "translation": "我是费米哟[n]别以为我有点姿色[n]就想来搭讪，会吃教训的[p]我可是在和性别歧视作斗争[n]最擅长把鸡毛蒜皮的事[n]硬扯成性骚扰了"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message10",
     "id": "10",
     "text": "おれはー[n]モミだー[p]もりをー[n]きをー[n]たいせつにしろー",
-    "translation": "俺是ー[n]莫米哒ー[p]要爱惜ー[n]森林哟ー"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message11",
     "id": "11",
     "text": "我々は強い思想と信念をもって[n]活動しちゃっている[p]キレイな自然を維持できるなら[n]他人が不愉快になっても[n]それは仕方のない事だ",
-    "translation": "我们是怀着坚定的思想和信念[n]才开展活动的[p]只要能维持美丽的自然[n]就算让别人不高兴[n]那对我们也是无所谓"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message12",
     "id": "12",
     "text": "あなたも問題意識を[n]持つべきなのよ[p]オゾン層破壊、動物愛護、[n]資源エネルギーの枯渇、[n]加速する大気汚染、ゴミ処理問題‥[p]ネタはまだまだ[n]たくさんあるわ[n]かっこいいのを選びなさい",
-    "translation": "你也得自己[n]选一个主题才行[p]臭氧层破坏、动保、[n]资源能源枯竭、[n]日益严重的大气污染、垃圾回收‥[p]素材还有好多好多呢[n]选个帅气的主题吧"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message13",
     "id": "13",
     "text": "これはー[n]たいぎめいぶんとー[n]いうものだー[p]これがあるとー[n]みんなにえらいとー[n]いってもらえるぞー",
-    "translation": "这个ー[n]就叫做大义名分ー[n]有了这个ー[p]大家都会夸我们厉害ー[n]的啦ー"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message14",
     "id": "14",
     "text": "何をテーマにしちゃうかは[n]あとで勝手に決めておけ[n]我々には興味ない[p]それでは[n]晴れてメンバーとなった君に[n]エレベーターの起動方法を‥",
-    "translation": "选什么主题[n]你之后自己定就好[n]我们没兴趣知道[p]总之[n]恭喜你成为正式成员[n]现在就告诉你电梯的启动方法‥"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message15",
     "id": "15",
     "text": "あんごうだぞー[n]すぱいみたいだぞー[p]れいー[n]たんー[n]れ‥",
-    "translation": "这可是暗号ー[n]超帅的ー[p]冷ー[n]柜ー[n]冷‥"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message16",
     "id": "16",
     "text": "[n]シーッ",
-    "translation": "[n]嘘ー"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message17",
     "id": "17",
     "text": "彼はまだペーペーのヒラ部員よ[n]あの暗号を教えるには[n]まだ早すぎるわ[p]教えたらきっと[n]このガキはつけあがるんだわ[n]自分が一人前だと勘違いするのよ[p]ああ俺は新参者なんだという[n]劣等感を植え付けるべきだわ！[n]アメとムチよ！",
-    "translation": "他还只是个乳臭未干的新成员[n]现在教他那个暗号[n]还太早了啦[p]教了他[n]肯定就会得意忘形了[n]就怕他以为自己多厉害呢[p]就该让他明白自己只是个新人[n]得让他自卑才行！[n]这就是胡萝卜加大棒！"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message18",
     "id": "18",
     "text": "[n]そ、それもそうだな[p]ではエレベーターは[n]しばらくの間起動させておく[n]勝手に使っちゃいたまえ[p]以上[n]解散！",
-    "translation": "[n]也、也有道理[p]那电梯[n]就先启动着[n]你随便用吧[p]好了[n]解散！"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message19",
     "id": "19",
     "text": "それはお城の大臣から[n]我々が押収しちゃった物だ",
-    "translation": "这是我们从城堡大臣那里[n]没收来的东西"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message20",
     "id": "20",
     "text": "だいじんはー[n]えらそうだからー[n]むかつくのだー",
-    "translation": "大臣那家伙ー[n]摆架子超讨厌ー[n]气死人了ー"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message21",
     "id": "21",
     "text": "彼を見ていると不愉快になるの[n]私達が不愉快だということは[n]人々も不愉快に違いないわ[p]だから大事なものを[n]取り上げてやったの[n]これは制裁なのよ",
-    "translation": "看到他我们就觉得不爽[n]并且众所周知，我们都觉得不爽[n]那大家肯定也讨厌他[p]所以才没收他的宝贝[n]这就叫制裁"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message22",
     "id": "22",
     "text": "ちょうど処理に困っていたのだ[n]ここに置いておくと[n]足がついちゃう危険性がある[p]‥そうだ！[n]それでは若手ホープの君に[n]初仕事を与えちゃおう[p][n]これをしばらく預かってくれ",
-    "translation": "我们正愁怎么处理呢[n]放在这儿[n]万一被发现就麻烦了[p]‥对了！[n]那就给我们的年轻潜力股[n]分配第一个任务吧[p][n]这东西先交给你保管"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message23",
     "id": "23",
     "text": "はつしごとだー[n]がんばれよー",
-    "translation": "这可是第一份工作ー[n]加油ー"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message24",
     "id": "24",
     "text": "人に聞かれたら[n]「はい、これは私が盗りました」[n]と答えるのよ[p]とても大事な任務だわ[n]ああなんて名誉な事‥[n]あなたがうらやましいわよ",
-    "translation": "要是被人问起[n]记得回答「没错，这是我偷的」[p]这可是超重要的任务[n]多么光荣呀‥[n]我都羡慕你了"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message25",
     "id": "25",
     "text": "我々は寝る暇を惜しんで[n]毎日活動している[p]どんな時にでもすぐに[n]出動できちゃうように[n]警戒態勢を怠っていないのだ",
-    "translation": "我们废寝忘食[n]每天都在活动[p]为了随时都能[n]立刻出动[n]一直保持着警戒状态"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message26",
     "id": "26",
     "text": "男の方が偉いなんて[n]私は絶対に認めないわ[n]何故なら私は女だもの[p]だから女の方が偉いのよ[n]これがフェミニズム[n]よく覚えておきなさい",
-    "translation": "什么男人更厉害，我才不认同[n]因为我是女人[p]所以女人更厉害[n]这就是女权主义[n]给我好好记住了"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message27",
     "id": "27",
     "text": "おれはー[n]なにをやってもー[n]だめだったがー[p]にいちゃんとー[n]ねえちゃんとー[n]えこくらぶをはじめたらー[p]ごはんがおいしくー[n]なったんだー[n]いきているんだー",
-    "translation": "俺以前ー[n]做什么都不行ー[p]但和哥哥ー[n]姐姐一起ー[n]创办环保俱乐部后ー[p]饭也变香了ー[n]日子也有奔头了ー"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message28",
     "id": "28",
     "text": "なんと！[n]全員の意見が一致しちゃったな",
-    "translation": "没想到！[n]全员居然意见一致"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message29",
     "id": "29",
     "text": "おれだけかとー[n]おもってたのでー[n]だまってたー",
-    "translation": "我还以为只有我ー[n]这么想呢ー[n]所以才没说ー"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message30",
     "id": "30",
     "text": "私だって恥ずかしくて[n]黙ってるつもりだったわよ！[n]よりによってあの糞ガキ‥[p]私たち全員に[n]説教を受けていただなんて！[n]あきれたわ",
-    "translation": "我也因为不好意思[n]本来不打算说的！[n]偏偏是那个臭小鬼‥[p]居然遭了我们[n]所有人说教！[n]真是服了"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message31",
     "id": "31",
     "text": "確かに似てるとは思ったが[n]気のせいだと‥[p]いや[n]気のせいだと思いたかった、[n]と言ったほうが正しいな",
-    "translation": "确实好像是有那么一点像[n]但还以为是错觉呢‥[p]不[n]应该说[n]是希望那只是错觉"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message32",
     "id": "32",
     "text": "もりをきずつけるー[n]あいつとー[p]えこくらぶのー[n]めんばーとしてのー[n]あいつー[p]どっちがー[n]ほんとうのー[n]あいつなのかなー",
-    "translation": "破坏森林的那个家伙ー[n]和作为ー[p]环保俱乐部ー[n]成员的ー[n]那个他ー[p]到底哪个ー[n]才是ー[n]真正的他呀ー"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message33",
     "id": "33",
     "text": "いずれにしろあのガキは[n]要注意人物なのよ[n]警戒が必要だわ！[p]貴重品は隠しておかないと[n]盗まれる可能性があるわ[n]たとえばアレ‥",
-    "translation": "不管怎样，那个小鬼[n]都是我们的重点关注对象[n]必须提高警惕！[p]贵重物品不藏好[n]很可能会被他偷走[n]比如那个‥"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message34",
     "id": "34",
     "text": "あれかー[n]そらからふってきたー[n]ネカのかたまりー[p][n]タコのおとしものー",
-    "translation": "是那个吗ー[n]从天上掉下来的ー[n]大块才贝ー[p][n]来自章鱼的赠礼ー"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message35",
     "id": "35",
     "text": "「月の涙」の事か？[n]あれなら心配するな[p]僕も心配になっちゃったので[n]さっき隠してきたところだ",
-    "translation": "你说的是「月之泪」吧？[n]那你就放心吧[p]我就是担心会出事[n]早就把它藏起来了"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message36",
     "id": "36",
     "text": "[n]流石リーダーね！",
-    "translation": "[n]不愧是队长！"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message37",
     "id": "37",
     "text": "[n]メインモニターに注目！",
-    "translation": "[n]主屏幕注意！"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message38",
     "id": "38",
     "text": "[n]ここに埋めたからな[p]我々がうろつくと[n]怪しまれちゃうので[n]このあたりには近づくな",
-    "translation": "[n]我把它埋在这儿了[p]我们在这附近转悠的话[n]会引人怀疑[n]你就别靠近这一带了"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message39",
     "id": "39",
     "text": "トロピカルフィールドは[n]空気が汚いから[n]行かない方がいいわよ",
-    "translation": "热带原野那边[n]空气太差了[n]还是别去为好"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message40",
     "id": "40",
     "text": "日ごろの行いを[n]どこかで誰かが見ている事を[n]忘れないでほしい",
-    "translation": "希望你别忘了[n]你平时的所作所为[n]总有人在盯着啊"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message41",
     "id": "41",
     "text": "おれはー　おまえがー[n]うらぎったとはー[n]おもえないー[p]おまえー[n]いいひとっぽいー",
-    "translation": "俺不觉得ー[n]你会背叛我们ー[p]你看起来ー[n]是个好人ー"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message42",
     "id": "42",
     "text": "モミ！[n]うるさいわよ！",
-    "translation": "莫米！[n]吵死了啦！"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
     "label": "message43",
     "id": "43",
     "text": "[n]（メモがある‥）[p][L]×１○[n]　　　　　　ビーハヴカリブ育ち",
-    "translation": "[n]（有张纸条‥）[p][L]×１○[n]　　　　　　加勒比海盗比哈夫"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
@@ -13682,7 +13682,7 @@
     "label": "message60",
     "id": "60",
     "text": "えこ４ごうじゃないかー[n]なんてことだー",
-    "translation": "这不是４号吗ー[n]真是吓我一跳ー"
+    "translation": "这不是四号吗ー[n]真是吓我一跳ー"
   },
   {
     "file": "s01_str_field.c",
@@ -13717,7 +13717,7 @@
     "label": "message65",
     "id": "65",
     "text": "このあとのー[n]いましめのせりふをー[n]わすれたー",
-    "translation": "之后那个ー[n]要背的抗议词ー[n]俺给忘了ー"
+    "translation": "之后那个ー[n]要背的抗议词ー[n]我给忘了ー"
   },
   {
     "file": "s01_str_field.c",
@@ -13731,7 +13731,7 @@
     "label": "message67",
     "id": "67",
     "text": "[n]かえるー",
-    "translation": "[n]俺走了ー"
+    "translation": "[n]我走了ー"
   },
   {
     "file": "s01_str_field.c",
@@ -23559,7 +23559,7 @@
     "label": "message01",
     "id": "1",
     "text": "風がぶろうした[n]みたいじゃのう",
-    "translation": "瞧这，摇得跟[n]外面刮狂风似的"
+    "translation": "瞧着[n]像是刮过狂风似的"
   },
   {
     "file": "jn_str.c",
@@ -23601,7 +23601,7 @@
     "label": "message07",
     "id": "7",
     "text": "わしは西洋風が大嫌いでな[n]とくに言葉づかいがいかん",
-    "translation": "我最恨西洋那一套[n]尤其是他们说话那调调[n]真让人受不了"
+    "translation": "我最恨西洋那一套[n]尤其是他们说话那调调，真让人受不了"
   },
   {
     "file": "jn_str.c",
@@ -23643,7 +23643,7 @@
     "label": "message13",
     "id": "13",
     "text": "なぬ！？[n]貴様、西洋かぶれか！",
-    "translation": "什么！？[n]你这崇洋媚外的臭小子！"
+    "translation": "什么！？[n]你这小子，崇洋媚外！"
   },
   {
     "file": "jn_str.c",
@@ -23951,7 +23951,7 @@
     "label": "message15",
     "id": "15",
     "text": "[n]帰れ！！",
-    "translation": "[n]给老子滚！！"
+    "translation": "[n]滚回去！！"
   },
   {
     "file": "js_str.c",
@@ -23979,7 +23979,7 @@
     "label": "message19",
     "id": "19",
     "text": "‥レイタンレイレイタン[n]という事で‥",
-    "translation": "‥按冷柜冷冷柜[n]这个顺序就行了‥"
+    "translation": "‥念叨雷谭雷雷谭[n]就行了‥"
   },
   {
     "file": "js_str.c",
@@ -24000,7 +24000,7 @@
     "label": "message22",
     "id": "22",
     "text": "[n]レイタンレイレイタンよ！",
-    "translation": "[n]顺序是冷柜冷冷柜！"
+    "translation": "[n]是雷谭雷雷谭！"
   },
   {
     "file": "js_str.c",
@@ -29138,7 +29138,7 @@
     "label": "message03",
     "id": "3",
     "text": "前年度[n]会員寄付金集計[n]ＲＡＮＫＩＮＧ[p]第１位　王様[n]１００００００ネカ[p]第２位　ママス[n]７０００ネカ[p]第３位　ダイア[n]１０ネカ[p]心が豊か、財布も豊か、[n]あなたの人生を豊かにする[n]ヘイガー発明基金",
-    "translation": "上一年度[n]会员捐款总额[n]排行榜[p]第１位　国王陛下[n]１００００００才贝[p]第２位　玛玛斯[n]７０００才贝[p]第３位　黛娅[n]１０才贝[p]心灵富足，钱包充盈[n]让你的人生圆满丰盈[n]黑格发明基金"
+    "translation": ""
   },
   {
     "file": "syui_str.c",
@@ -37951,7 +37951,7 @@
     "label": "message20",
     "id": "20",
     "text": "トコロデ　アナタ[n][z16]ヘイガー　シッテル？",
-    "translation": "对啦　你[n]认识[z16]黑格吗？"
+    "translation": "对啦　你[n][z16]认识黑格吗？"
   },
   {
     "file": "un1_str.c",
@@ -37972,14 +37972,14 @@
     "label": "message23",
     "id": "23",
     "text": "アノヒト[n]ネカガ　ダイスキナノヨ[p][z8]　[z3]　[z5]　ノヒニ[n]ボキンノ　ウケツケ[n]シテルケド‥[p]アマリ[n]シンヨウデキナイワ[n]キヲツケテネ",
-    "translation": "那个人[n]他就喜欢才贝[p]每逢[z8]　[z3]　[z5]之日[n]就搞些什么筹款活动‥[p]不过看那样子[n]实在不太值得信赖[n]你可得小心点啊"
+    "translation": "那个人[n]他就喜欢才贝[p]每逢[z8]　[z3]　[z5]　之日就搞什么筹款活动‥[p]看样子[n]实在不太值得信赖[n]你可得小心点啊"
   },
   {
     "file": "un1_str.c",
     "label": "message24",
     "id": "24",
     "text": "トロピカルフィールド　ノ[n]オクニ　スンデル[n]チョット　カワッタ　ハカセヨ",
-    "translation": "听说在热带原野深处[n]住着位古怪的Ｄｏｃｔｏｒ"
+    "translation": "听说在热带原野深处[n]住着有点古怪的Ｄｏｃｔｏｒ"
   },
   {
     "file": "un1_str.c",
@@ -38329,7 +38329,7 @@
     "label": "message09",
     "id": "9",
     "text": "トコロデ　アナタ[n][z16]ヘイガー　シッテル？",
-    "translation": "对啦　你[n]认识[z16]黑格吗？"
+    "translation": "对啦　你[n][z16]认识黑格吗？"
   },
   {
     "file": "un2_str.c",
@@ -38350,14 +38350,14 @@
     "label": "message12",
     "id": "12",
     "text": "アノヒト[n]ネカガ　ダイスキナノヨ[p][z8]　[z3]　[z5]　ノヒニ[n]ボキンノ　ウケツケ[n]シテルケド‥[p]アマリ[n]シンヨウデキナイワ[n]キヲツケテネ",
-    "translation": "那个人[n]他就喜欢才贝[p]每逢[z8]　[z3]　[z5]之日[n]就搞些什么筹款活动‥[p]不过看那样子[n]实在不太值得信赖[n]你可得小心点啊"
+    "translation": "那个人[n]他就喜欢才贝[p]每逢[z8]　[z3]　[z5]　之日就搞什么筹款活动‥[p]看样子[n]实在不太值得信赖[n]你可得小心点啊"
   },
   {
     "file": "un2_str.c",
     "label": "message13",
     "id": "13",
     "text": "トロピカルフィールド　ノ[n]オクニ　スンデル[n]チョット　カワッタ　ハカセヨ",
-    "translation": "听说在热带原野深处[n]住着位古怪的Ｄｏｃｔｏｒ"
+    "translation": "听说在热带原野深处[n]住着有点古怪的Ｄｏｃｔｏｒ"
   },
   {
     "file": "un2_str.c",
@@ -38896,7 +38896,7 @@
     "label": "message16",
     "id": "16",
     "text": "またこのトゲトゲが[n]チクチクチクッとして[n]たまらないのよ[p]トゲのヒトツもはえてない[n]のっぺりオトコには[n]きょうみナッシングだわ",
-    "translation": "还有这刺刺的毛[n]摸起来刺刺的[n]真的好舒服[p]那些一根刺都没有的[n]光溜溜的男人[n]我才不感兴趣呢"
+    "translation": "还有这刺刺的毛[n]摸起来刺刺的[n]真的好舒服呀[p]那些一根刺都没有的[n]光滑的男人们[n]我才不感兴趣呢"
   },
   {
     "file": "us_str.c",
@@ -38931,7 +38931,7 @@
     "label": "message21",
     "id": "21",
     "text": "さあきょうもペロゴンとの[n]アマ～いジカンを[n]すごすわよ",
-    "translation": "今天也要和佩罗贡[n]度过甜～甜的时光咯"
+    "translation": "今天也要和佩罗贡[n]度过甜～甜的时光"
   },
   {
     "file": "us_str.c",
@@ -40618,7 +40618,7 @@
     "label": "item_name",
     "id": "60",
     "text": "翻訳フラワー",
-    "translation": "花朵翻译机"
+    "translation": "花朵翻译器"
   },
   {
     "file": "itemdata.c",
