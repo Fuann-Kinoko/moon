@@ -4,7 +4,7 @@
     "label": "message00",
     "id": "0",
     "text": "dummy",
-    "translation": "dummy"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -1754,14 +1754,14 @@
     "label": "message43",
     "id": "43",
     "text": "おー！[n]はズれー！",
-    "translation": "噢ー！[n]选错了ー！"
+    "translation": "噢ー！[n]猜错了ー！"
   },
   {
     "file": "adan_str.c",
     "label": "message44",
     "id": "44",
     "text": "おミごと！[n]【神さまポエム】[n]くリアーだー！！",
-    "translation": "真精彩！[n]【神明之诗】[n]成功通关了ー！！"
+    "translation": "真精彩！[n]【神明之诗】[n]你终于通关了ー！！"
   },
   {
     "file": "adan_str.c",
@@ -2076,7 +2076,7 @@
     "label": "message89",
     "id": "89",
     "text": "またこんど",
-    "translation": "下次再说吧"
+    "translation": "下次再会吧"
   },
   {
     "file": "adan_str.c",
@@ -2258,7 +2258,7 @@
     "label": "message115",
     "id": "115",
     "text": "ドコカ静カナ所へ‥[n]ヒトリニナリタイ‥",
-    "translation": "现　在　只　想　找　个‥[n]安　静　的　地　方[n]独　自　一　人‥"
+    "translation": "现　在　只　想　找　个‥[n]安　静　的　地　方　独　自　一　人‥"
   },
   {
     "file": "adan_str.c",
@@ -2307,14 +2307,14 @@
     "label": "message122",
     "id": "122",
     "text": "見エル　見エル[n]見エマクリヨ[p]コノ先ノ「オバケノ家」二[n]閉ジコメラレテル[n]大キナ頭ノヒト[p]牢屋ノナカデ[n]助ケ待ッテイル",
-    "translation": "看　得　见　看　得　见[n]看　得　一　清　二　楚[p]前　面　的　「鬼　屋」　里[n]被　关　着　的[n]大　头　人[p]正　在　牢　房　里[n]等　待　救　援"
+    "translation": "看　得　见　看　得　见[n]看　得　一　清　二　楚[p]前　面　的　「鬼　屋」里[n]被　关　着　的[n]大　头　人[p]正　在　牢　房　里[n]等　待　救　援"
   },
   {
     "file": "adan_str.c",
     "label": "message123",
     "id": "123",
     "text": "アアスゴイ！[n]イロンナモノガ　見エマスデス[n]見エスギチャッテ　コマリマス！",
-    "translation": "啊　啊　好　厉　害！[n]我　看　到　好　多　东　西　啦[n]太　多　了　眼　睛　快　瞎　了！"
+    "translation": "啊　啊　好　厉　害！[n]我　看　到　好　多　东　西　啦[n]看　得　太　多　眼　睛　快　瞎　了！"
   },
   {
     "file": "adan_str.c",
@@ -2412,7 +2412,7 @@
     "label": "message11",
     "id": "11",
     "text": "すみまセーん[n]神が通りマす[n]どいてくだサい",
-    "translation": "借过借过ー[n]神明大人要路过咯[n]赶紧的让开"
+    "translation": "借过借过ー[n]神明大人要路过咯[n]麻烦各位让让"
   },
   {
     "file": "adas_str.c",
@@ -2447,77 +2447,77 @@
     "label": "message00",
     "id": "0",
     "text": "ヨク見タラ[n]モウ　ラブガ[n]ミアタラナーイ[p]３３ネカ[n]オ返シシマース",
-    "translation": "仔　细　找　了　找[n]果　然　找　不　到[n]更　多　的　爱　了[p]退你３３才贝[n]拿好咯"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message01",
     "id": "1",
     "text": "[n]オバアチャン元気カナー？",
-    "translation": "[n]老奶奶，，，[n]身体还好吗，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message02",
     "id": "2",
     "text": "タオハ　オリコウサンニ[n]ナッタノカシラ",
-    "translation": "多奥它，，，[n]学会听话了吗，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message03",
     "id": "3",
     "text": "ワンダサンノ[n]思イ出ノ指輪ヲ[n]捜シテミヨー",
-    "translation": "去帮旺达，，，[n]找找那枚，，，[n]充满回忆的戒指呗，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message04",
     "id": "4",
     "text": "ベイカーハ毎週[z7]ノ日ニ[n]オ酒ヲ飲ムンダナ[n]戸締マリ気ニツケヨー",
-    "translation": "贝卡每周，，，[n]都要在[z7]之日喝两杯，，，[n]记得提醒他锁好门，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message05",
     "id": "5",
     "text": "王様ト　ガセ[n]オ城暮ラシト　ホームレス[n]対照的ダナー",
-    "translation": "国王在城堡养尊处优，，[n]伽世却露宿街头，，[n]好强烈的对比啊，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message06",
     "id": "6",
     "text": "大臣ノムズカシイ本[n]ナクナッタラコマルダロ[n]ベランダデ悩ンデル",
-    "translation": "大臣那本深奥的书，，，[n]要是弄丢可就麻烦咯，，，[n]他正在露台发愁呢，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message07",
     "id": "7",
     "text": "イビリーガ[z8]ノ日ニ[n]オ城ノベランダデ[n]遊ンデルノハ誰ノタメ？",
-    "translation": "伊比利每周，，，[n][z8]之日都在露台玩飞机，，，[n]他到底是为了谁，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message08",
     "id": "8",
     "text": "フレッドハ[n]夜中ガアヤシイ[n]何シテル！？",
-    "translation": "弗雷德这家伙，，，[n]大半夜还不消停，，，[n]到底在搞什么鬼，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message09",
     "id": "9",
     "text": "ノージハイツノ日カ[n]故郷ヘ帰ル時ガ[n]来ルデショウナ",
-    "translation": "诺奇应该也，，，[n]快到返乡的日子了吧，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message10",
     "id": "10",
     "text": "鳥ギャンブルデ[n]イロンナ鳥ニ賭ケテミロ",
-    "translation": "去鸟赌场，，，[n]押各种各样的鸟儿，，，[n]试试看呗，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
@@ -2538,28 +2538,28 @@
     "label": "message13",
     "id": "13",
     "text": "カクンテ！　カクンテ！[n]病気！",
-    "translation": "卡昆特！　卡昆特！[n]疾病！"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message14",
     "id": "14",
     "text": "キレイナ思イ出ヲ[n]忘レル事モ大切ナノネ",
-    "translation": "就算是再美好的回忆，，，[n]学会遗忘也很重要，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message15",
     "id": "15",
     "text": "大工ノ話ニ[n]ツキアウノモマタ一興",
-    "translation": "陪着木匠工头，，，[n]唠唠嗑，，，[n]也是一桩美事啊，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message16",
     "id": "16",
     "text": "[n]縛ラレ上手ノ道シルベ",
-    "translation": "[n]成为捆绑Ｍａｓｔｅｒ之道，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
@@ -2608,7 +2608,7 @@
     "label": "message23",
     "id": "23",
     "text": "バリバリ島トイウ[n]遠イトコロニラブヒトツ",
-    "translation": "遥远的巴厘巴厘岛，，，[n]上面有不少爱，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
@@ -2629,35 +2629,35 @@
     "label": "message26",
     "id": "26",
     "text": "レインボウロックスノ[n]虹マシーン[n]看板ニヒントガアル",
-    "translation": "彩虹岩那边，，，[n]彩虹发生器，，，[n]看板是提示，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message27",
     "id": "27",
     "text": "オバアチャンノオツカイヲ[n]頼マレテアゲタラ？",
-    "translation": "老奶奶给你的跑腿活，，，[n]完成了么，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message28",
     "id": "28",
     "text": "ガセト鳥ガ話シテル[n]何ノ話デゴザイマショ？",
-    "translation": "伽世和鸟儿嘀嘀咕咕，，，[n]到底在聊些什么，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message29",
     "id": "29",
     "text": "若イ女性ノ寝顔ヲ見テ[n]ドキドキシタ少年ノ頃ノ思イ出",
-    "translation": "想起年少时，，，[n]偷看少女熟睡的脸庞，，，[n]心跳不已的那个瞬间，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message30",
     "id": "30",
     "text": "恋スル若イフタリハ[n]レインボウ・ロックスニテ[n]思イ出ヲ刻ンダノデアリマシタ",
-    "translation": "陷入爱河的小情侣，，，[n]曾在彩虹岩那里，，，[n]刻下属于他们的回忆，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
@@ -2671,7 +2671,7 @@
     "label": "message32",
     "id": "32",
     "text": "バーンノ挑戦ヲ受ケテアゲタラ？[n]キット喜ブダロウ[n]寂シガリヤノ彼ダカラ",
-    "translation": "试着接受巴恩的挑战吧，，，[n]他一定会很开心的，，，[n]毕竟他可是个怕寂寞的人，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
@@ -2685,7 +2685,7 @@
     "label": "message34",
     "id": "34",
     "text": "砂漠ノ花ヲ元気ニスル[n]ソンナ音楽ナイカナ",
-    "translation": "有没有一种音乐，，，[n]能让沙漠里的花儿，，，[n]重新焕发生机，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
@@ -2769,7 +2769,7 @@
     "label": "message46",
     "id": "46",
     "text": "キュリオハ商人[n]キット買ッテ欲シイ物ガ[n]アルト思ウンダ",
-    "translation": "柯里奥可是商人，，，[n]他肯定藏着什么，，，[n]特别想出手的东西，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
@@ -2783,70 +2783,70 @@
     "label": "message48",
     "id": "48",
     "text": "ワタクシモ[n]学校教育受ケタカッタ[n]フクロウセンセイー",
-    "translation": "猫头鹰老师，，，[n]我也想上学，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message49",
     "id": "49",
     "text": "[n]不眠症ッテツライヨナ",
-    "translation": "[n]失眠太折磨人了，，，"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message50",
     "id": "50",
     "text": "エー　コチラ宇宙‥[n]「ラブヒントサービス」[n]３３ネカデゴザイマス",
-    "translation": "咳咳ー　这里是宇宙‥[n]「爱之线索服务」[n]收费３３才贝哟"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message51",
     "id": "51",
     "text": "たのむ",
-    "translation": "拜托了"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message52",
     "id": "52",
     "text": "たのまない",
-    "translation": "不用了"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message53",
     "id": "53",
     "text": "せつめいをきく",
-    "translation": "请解释一下"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message54",
     "id": "54",
     "text": "３３ネカナイト[n]ダメデース",
-    "translation": "掏不出３３才贝[n]那我不干"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message55",
     "id": "55",
     "text": "[n]ラブ　ハッケーン！",
-    "translation": "[n]找　到　爱　了！"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message56",
     "id": "56",
     "text": "[n]サイナラ",
-    "translation": "[n]拜　拜"
+    "translation": ""
   },
   {
     "file": "lvsc_str.c",
     "label": "message57",
     "id": "57",
     "text": "[n]エー　当サービスハ‥[p]マダ地上ニ残ッテイル[n]「ラブ」ノ中カラ[n]テキトーニ　ヒトツ選ビ[p]ソノアリカノ　ヒントヲ[n]オ教エスルモノデス[p]ナオ　ワタクシ[n]動物ハ大嫌イナノデ[n]「キャッチ」ノラブハ除キマス",
-    "translation": "[n]咳咳ー　本服务呢‥[p]就是从还残留在地面上的[n]那些「爱」里面[n]随便挑出一个[p]然后把[n]它的解谜方法[n]告诉你啦[p]另外，鄙人阿达[n]生平最讨厌动物[n]所以「捕获」相关的一概排除在外"
+    "translation": ""
   },
   {
     "file": "aji_str.c",
@@ -6913,7 +6913,7 @@
     "label": "message64",
     "id": "64",
     "text": "わしも、ぼちぼちですわ[p]せやけど最近、故郷が[n]懐かしゅうてねえ[p]そろそろバリバリ島まで[n]帰ろかなあ～[n]なんて思っとるんですわ[p]なんせ、わしの地元には[n]どえらい酒があるんですわ[n]それがムチャウマなんです",
-    "translation": "咱嘛，也还凑合吧[p]不过最近[n]有点想念故乡了呀[p]差不多也该回[n]巴厘巴厘岛了吧～[n]正这么想着呢[p]毕竟，在咱的老家[n]美酒可是超棒的[n]味道简直是绝品"
+    "translation": "咱嘛，也还凑合吧[p]不过最近[n]有点想念故乡了呀[p]差不多也该回[n]巴里巴里岛了吧～[n]正这么想着呢[p]毕竟，在咱的老家[n]美酒可是超棒的[n]味道简直是绝品"
   },
   {
     "file": "bars_str.c",
@@ -6934,7 +6934,7 @@
     "label": "message67",
     "id": "67",
     "text": "まいどおおきに[n][m]はん[p]御搭乗のお客様に[n]ごれんらく～[n]ごれんらく～[p]予定到着時間は明後日の朝[n]所要時間は時計一回りと半です[p]ほな[n]バリバリ島に向かって～[n]出発進行～",
-    "translation": "非常感谢[n][m]先生[p]通知搭乘的客人～[n]通知～[n]通知～[p]预定抵达时间是后天早上[n]所需时间是一圈半钟头[p]那么[n]朝着巴厘巴厘岛～[n]出发前进～"
+    "translation": "非常感谢[n][m]先生[p]通知搭乘的客人～[n]通知～[n]通知～[p]预定抵达时间是后天早上[n]所需时间是一圈半钟头[p]那么[n]朝着巴里巴里岛～[n]出发前进～"
   },
   {
     "file": "bars_str.c",
@@ -9027,7 +9027,7 @@
     "label": "message69",
     "id": "69",
     "text": "ハッピー[n]ウッピー[n]バリバリ島[p]リキュール飲んで[n]天国に行こう[p]楽しいバカンスを　[n]バリバリ島でどうぞ[n]　　　　　　　ヨシダ観光事務局",
-    "translation": "Ｈａｐｐｙ[n]Ｕｐｐｉ[n]巴厘巴厘岛[p]来口利口酒[n]直登极乐天[p]享欢乐假期　[n]尽在巴厘巴厘岛[n]　　　　　　　吉田观光事务所"
+    "translation": "Ｈａｐｐｙ[n]Ｕｐｐｉ[n]巴里巴里岛[p]来口利口酒[n]直登极乐天[p]享欢乐假期　[n]尽在巴里巴里岛[n]　　　　　　　吉田观光事务所"
   },
   {
     "file": "shop_str.c",
@@ -17798,7 +17798,7 @@
     "label": "message00",
     "id": "0",
     "text": "ワンワン",
-    "translation": "ワンワン"
+    "translation": ""
   },
   {
     "file": "s11_str.c",
@@ -17812,7 +17812,7 @@
     "label": "message02",
     "id": "2",
     "text": "ワンワンワンワンワ[n]ンワンワンワンワン",
-    "translation": "ワンワンワンワンワ[n]ンワンワンワンワン"
+    "translation": ""
   },
   {
     "file": "s11_str.c",
@@ -17896,7 +17896,7 @@
     "label": "message14",
     "id": "14",
     "text": "子供服[p]なまえ[n][y][p]お誕生日[n]水鏡の年１２月",
-    "translation": "子供服[p]なまえ[n][y][p]お誕生日[n]水鏡の年１２月"
+    "translation": ""
   },
   {
     "file": "s11_str.c",
@@ -17973,7 +17973,7 @@
     "label": "message25",
     "id": "25",
     "text": "　　　　　　　　　　",
-    "translation": "　　　　　　　　　　"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
@@ -17987,14 +17987,14 @@
     "label": "message01",
     "id": "1",
     "text": "それがいいよ…[p]そうだ[y]！[n]お城まで行くなら[n]お願いがあるんだ[p]城下町で[n]パンを買ってきておくれ",
-    "translation": "这样就好啦…[p]对了，[y]！[n]要是你去城里的话[n]能不能帮奶奶我个忙[p]去城下町[n]买个面包回来吧"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message02",
     "id": "2",
     "text": "ほらお駄賃とクッキーだよ",
-    "translation": "来，这是零钱，还有烤的小饼干"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
@@ -18008,7 +18008,7 @@
     "label": "message04",
     "id": "4",
     "text": "あいてるよ[n]おはいり",
-    "translation": "快进来吧[n]屋里没人呢"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
@@ -18022,42 +18022,42 @@
     "label": "message06",
     "id": "6",
     "text": "[y][n]どうしたんだい？",
-    "translation": "[y][n]这是怎么啦？"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message07",
     "id": "7",
     "text": "ありがとう[n]助かったよ…",
-    "translation": "谢谢你[n]帮大忙了…"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message08",
     "id": "8",
     "text": "ところで[n]王様には会えたのかい？[p]困ったことがあるなら[n]王様に相談するんだよ",
-    "translation": "对了[n]见到国王陛下了吗？[p]要是遇上什么难事[n]记得去找国王商量呀"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message09",
     "id": "9",
     "text": "それより[y]…",
-    "translation": "话说回来[y]…"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message10",
     "id": "10",
     "text": "勇者が嫌いらしくて[n]タオがお使いに[n]行ってくれないんだ",
-    "translation": "多奥好像讨厌勇者大人[n]说什么也不肯[n]帮我跑腿了"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message11",
     "id": "11",
     "text": "すまないがパンの買い物[n]よろしく頼むよ",
-    "translation": "实在不好意思[n]买面包这事情[n]只能拜托你了"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
@@ -18078,63 +18078,63 @@
     "label": "message14",
     "id": "14",
     "text": "[y][n]ありがとう",
-    "translation": "[y][n]谢谢了"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message15",
     "id": "15",
     "text": "ベイカーさんが焼いた食パンは[n]すごく美味しいよ",
-    "translation": "果然贝卡烤的面包[n]真是美味啊"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message16",
     "id": "16",
     "text": "ベイカーさんの焼いた[n]クロワッサンだね",
-    "translation": "这是贝卡烤的[n]可颂对吧"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message17",
     "id": "17",
     "text": "そうだ[y]！[n]よければ[n]タオに芸を教えておくれ",
-    "translation": "对了，[y]！[n]要是你方便的话[n]能不能教教多奥一些小把戏呀"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message18",
     "id": "18",
     "text": "ほんとうは頭のいい犬だから[n]根気よく教えればきっと覚えるよ",
-    "translation": "那孩子其实可聪明了[n]你只要耐心教，肯定能学会的"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message19",
     "id": "19",
     "text": "芸ができたときは誉めてあげる[n]できないときは叱る[n]それがコツだよ",
-    "translation": "它学会了就夸夸它[n]学不会就稍微训两句[n]训动物就这些窍门"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message20",
     "id": "20",
     "text": "おや[y]？[n][y]なのかい？",
-    "translation": "是[y]？[n]真是[y]吗？"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message21",
     "id": "21",
     "text": "やっぱりね[n]おばあちゃんには[n]すぐ分かるんだよ[p]久しぶりに会ったのに[n]ずいぶん元気のない[n]声じゃないか[p]うちに入って[n]ゆっくり眠るがいいよ",
-    "translation": "果然瞒不住奶奶吧[n]奶奶一眼就看出来啦[p]好久不见[n]你这声音怎么这么没精神呀[p]快进屋来[n]好好歇一会儿吧"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message22",
     "id": "22",
     "text": "嘘つくもんじゃないね[p]いくら久しぶりだからって[n]おばあちゃんには[n]すぐに分かるよ[p]それにしても[n]元気のない[n]声じゃないか[p]うちに入って[n]ゆっくり休むがいいよ",
-    "translation": "可不能撒谎哦[p]就算好久没见[n]你那点心思[n]奶奶也一眼就看穿啦[p]说真的[n]你这声音也太没精神了[p]快进屋[n]好好歇会儿吧"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
@@ -18155,140 +18155,140 @@
     "label": "message25",
     "id": "25",
     "text": "わん　わん　わお～ん！",
-    "translation": "わん　わん　わお～ん！"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message26",
     "id": "26",
     "text": "ふせしてます",
-    "translation": "趴下了"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message27",
     "id": "27",
     "text": "かいてんしてます",
-    "translation": "正在转圈"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message28",
     "id": "28",
     "text": "へんしんしてます",
-    "translation": "正在变身"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message29",
     "id": "29",
     "text": "タオ　おすわり！",
-    "translation": "多奥　坐下！"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message30",
     "id": "30",
     "text": "タオ　ふせ！",
-    "translation": "多奥　趴下！"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message31",
     "id": "31",
     "text": "タオ　召喚！",
-    "translation": "多奥　召唤出来！"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message32",
     "id": "32",
     "text": "なんでもない",
-    "translation": "什么也没发生"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message33",
     "id": "33",
     "text": "よ～し[n]えらいぞタオ！",
-    "translation": "好～好[n]多奥真乖！"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message34",
     "id": "34",
     "text": "ちがう！　だめ！！",
-    "translation": "不对！　这样不对！！"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message35",
     "id": "35",
     "text": "タオが少し[n]かしこくなった！",
-    "translation": "多奥变得[n]聪明了一点点！"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message36",
     "id": "36",
     "text": "タオがまた少し[n]かしこくなった！",
-    "translation": "多奥又[n]聪明了一点点！"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message37",
     "id": "37",
     "text": "タオがずいぶん[n]かしこくなった！",
-    "translation": "多奥变得[n]相当聪明了！"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message38",
     "id": "38",
     "text": "タオのレベルが上がった！",
-    "translation": "多奥升级了！"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message39",
     "id": "39",
     "text": "「おすわり」をおぼえた",
-    "translation": "学会「坐下」了"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message40",
     "id": "40",
     "text": "タオのレベルが上がった！",
-    "translation": "多奥升级了！"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message41",
     "id": "41",
     "text": "「ふせ」をおぼえた",
-    "translation": "学会「趴下」了"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message42",
     "id": "42",
     "text": "タオのレベルが上がった！",
-    "translation": "多奥升级了！"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message43",
     "id": "43",
     "text": "タオのクラスチェンジ！",
-    "translation": "多奥转职了！"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message44",
     "id": "44",
     "text": "「召喚」をおぼえた",
-    "translation": "学会「召唤」了"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
@@ -18386,7 +18386,7 @@
     "label": "message58",
     "id": "58",
     "text": "[y]…[p]帰ってこないあいだ[n]どこにいたんだね？[p]それに何をしてたんだね？",
-    "translation": "[y]…[p]你没回来的这些日子[n]都去哪儿啦？[p]还有，都在做些什么呀？"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
@@ -18442,7 +18442,7 @@
     "label": "message66",
     "id": "66",
     "text": "なんだいそれは？[n]おばあちゃんには見えないから[n]よく分からないね…",
-    "translation": "那是什么东西呀？[n]婆婆我眼神不好[n]看不太清楚呢…"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
@@ -18498,98 +18498,98 @@
     "label": "message74",
     "id": "74",
     "text": "ヘビー救出スル[n]デチュ[n]チュビビビビ",
-    "translation": "赫比救出成功[n]啾哔[n]啾哔哔哔哔ーー"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message75",
     "id": "75",
     "text": "ふぅ…[n]やっぱり外の空気はおいしいねぇ",
-    "translation": "呼…[n]还是外面的空气舒服一些呀"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message76",
     "id": "76",
     "text": "おや…[n]そこにいるのは[n][y]かい？",
-    "translation": "哎呀…[n]那边站着的[n]是[y]吗？"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message77",
     "id": "77",
     "text": "おやタオも一緒なんだね[p]タオや…[n]おばあちゃんが病気の間[n]つまらなかったろう[p]でも　もう平気だよ[p]まるで[n]つきモノがおちた様に[n]気分がいいんだ",
-    "translation": "哎呀，多奥也跟你一起来啦[p]多奥呀…[n]奶奶生病的这段时间[n]你肯定闷坏了吧[p]不过，奶奶已经好啦[p]感觉就像[n]甩掉了什么累赘似的[n]浑身都轻快着呢"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message78",
     "id": "78",
     "text": "今までどおり[n]一緒にお散歩しようね…",
-    "translation": "以后[n]我们还像以前一样[n]一起去散步吧…"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message79",
     "id": "79",
     "text": "おや[y]…[p]おばあちゃんは[n]病気が治って調子がいいんだ[n]それがうれしくてね",
-    "translation": "哎呀[y]…[p]奶奶的病好啦，身子骨也硬朗了[n]奶奶这是太开心啦"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message80",
     "id": "80",
     "text": "おばあちゃん…[n]ずいぶん心配したんだよ…[p]でももうだいじょうぶさ[p]だってこうして[n][y]が[n]帰ってきたんだから…[p]そうだ[y]！[n]昔のように[n]城下町でパンを買ってきておくれ[p]ほらネカをあげるよ[n]落とさないようにね",
-    "translation": "奶奶我…[n]真是担心得不得了…[p]不过，现在已经不要紧了[p]毕竟[n][y]你[n]已经回来了嘛…[p]对了[y]！[n]要不你像以前那样[n]去镇子里买点儿面包回来吧[p]来，给你零钱[n]可别弄丢了哦"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message81",
     "id": "81",
     "text": "・・・・・・",
-    "translation": "・・・・・・"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message82",
     "id": "82",
     "text": "１５０ネカＧＥＴ！",
-    "translation": "获得了１５０才贝！"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message83",
     "id": "83",
     "text": "５０ネカＧＥＴ！",
-    "translation": "获得了５０才贝！"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message84",
     "id": "84",
     "text": "そうだね[p]おばあちゃんが焼いた[n]クッキーを上げようね",
-    "translation": "对了[p]婆婆我自己烧了些曲奇[n]这些你就先拿着吧"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message85",
     "id": "85",
     "text": "クッキーをＧＥＴ！",
-    "translation": "获得了曲奇！"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message86",
     "id": "86",
     "text": "わおわおわおわお～ん",
-    "translation": "わおわおわおわお～ん"
+    "translation": ""
   },
   {
     "file": "s10_str_gmam.c",
     "label": "message87",
     "id": "87",
     "text": "それとすまないが[n]城下町でパンを買って来ておくれ[p]ずっと寝ていたんで[n]お腹が空いてねぇ",
-    "translation": "还有啊，实在不好意思[n]帮奶奶去城镇买个面包回来吧[p]躺了这么久[n]肚子都饿扁啦"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
@@ -18603,28 +18603,28 @@
     "label": "message01",
     "id": "1",
     "text": "ところで[n]王様には会えたのかい？[p]困ったことがあるなら[n]王様に相談するんだよ",
-    "translation": "对了[n]见到国王陛下了吗？[p]要是遇上什么难事[n]记得去找国王商量呀"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
     "label": "message02",
     "id": "2",
     "text": "[y]ありがとう",
-    "translation": "谢谢你，[y]"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
     "label": "message03",
     "id": "3",
     "text": "ベイカーさんが焼いた食パンは[n]すごく美味しいよ",
-    "translation": "果然贝卡烤的面包[n]真是美味啊"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
     "label": "message04",
     "id": "4",
     "text": "ベイカーさんの焼いた[n]クロワッサンだね",
-    "translation": "这是贝卡烤的[n]可颂对吧"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
@@ -18645,7 +18645,7 @@
     "label": "message07",
     "id": "7",
     "text": "ん～～ん[n]よく寝たなぁ",
-    "translation": "嗯～～[n]睡了好久啊"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
@@ -18666,7 +18666,7 @@
     "label": "message10",
     "id": "10",
     "text": "それより家に帰りたいんだ",
-    "translation": "不过我更想早点回家"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
@@ -19247,7 +19247,7 @@
     "label": "message93",
     "id": "93",
     "text": "おや[y]…[p]おばあちゃんは[n]病気が治って調子がいいんだ[n]それがうれしくてね",
-    "translation": "哎呀[y]…[p]奶奶的病好啦，身子骨也硬朗了[n]奶奶这是太开心啦"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
@@ -19261,7 +19261,7 @@
     "label": "message95",
     "id": "95",
     "text": "・・・・・・",
-    "translation": "・・・・・・"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
@@ -19282,7 +19282,7 @@
     "label": "message98",
     "id": "98",
     "text": "クッキーをＧＥＴ！",
-    "translation": "获得了曲奇！"
+    "translation": ""
   },
   {
     "file": "s11_str_gmam.c",
@@ -19310,7 +19310,7 @@
     "label": "message102",
     "id": "102",
     "text": "それとすまないが[n]城下町でパンを買って来ておくれ[p]ずっと寝ていたんで[n]お腹が空いてねぇ",
-    "translation": "还有啊，实在不好意思[n]帮奶奶去城镇买个面包回来吧[p]躺了这么久[n]肚子都饿扁啦"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
@@ -39022,7 +39022,7 @@
     "label": "message00",
     "id": "0",
     "text": "[n]バリバリ島",
-    "translation": "[n]巴厘巴厘岛"
+    "translation": "[n]巴里巴里岛"
   },
   {
     "file": "wa_str.c",
@@ -40611,7 +40611,7 @@
     "label": "item_name",
     "id": "59",
     "text": "月の涙",
-    "translation": "月之泪"
+    "translation": ""
   },
   {
     "file": "itemdata.c",
