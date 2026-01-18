@@ -11,14 +11,14 @@
     "label": "message01",
     "id": "1",
     "text": "おばあちゃんの病気が治りました",
-    "translation": "老奶奶的病治好了"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message02",
     "id": "2",
     "text": "タオの調教にやっと成功しました",
-    "translation": "对多奥的训练终于成功了"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -32,14 +32,14 @@
     "label": "message04",
     "id": "4",
     "text": "ベイカーの秘密を[n]知ってしまいましたが‥",
-    "translation": "虽然知道了[n]贝卡的秘密‥"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message05",
     "id": "5",
     "text": "王様とガセがもとのさやに[n]おさまりました",
-    "translation": "国王殿下和伽世[n]重回原样了"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -53,21 +53,21 @@
     "label": "message07",
     "id": "7",
     "text": "イビリーの飛行機が[n]よく飛びましたね",
-    "translation": "伊比利的飞机[n]终于飞起来了"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message08",
     "id": "8",
     "text": "フレッドの歌声はいかがでした？",
-    "translation": "弗雷德的歌声如何？"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message09",
     "id": "9",
     "text": "ノージは故郷に帰ったのですね‥",
-    "translation": "诺奇最终还是回故乡去了呢‥"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -81,7 +81,7 @@
     "label": "message11",
     "id": "11",
     "text": "クリスのラブ",
-    "translation": "克莉丝的爱"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -95,14 +95,14 @@
     "label": "message13",
     "id": "13",
     "text": "病のカクンテ人を助けましたね",
-    "translation": "救助了生病的卡昆特人"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message14",
     "id": "14",
     "text": "フローレンスのラブ",
-    "translation": "佛罗伦斯的爱"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -123,7 +123,7 @@
     "label": "message17",
     "id": "17",
     "text": "ガマカツのラブ",
-    "translation": "蒲克的爱"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -144,14 +144,14 @@
     "label": "message20",
     "id": "20",
     "text": "パパスのマンガが完成しました[n]ユウシャメン[n]なかなかの力作です",
-    "translation": "帕帕斯的漫画完成了[n]勇者侠[n]又是新的力作呢"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message21",
     "id": "21",
     "text": "風車庵のおじいちゃんは[n]三味線が大好きだったのですね",
-    "translation": "风车庵的那个老爷子[n]原来喜爱的是三味线啊"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -172,14 +172,14 @@
     "label": "message24",
     "id": "24",
     "text": "ペロゴンを救出しましたね",
-    "translation": "救出了佩罗贡"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message25",
     "id": "25",
     "text": "ロケットの完成ですね",
-    "translation": "火箭完成了呢"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -200,7 +200,7 @@
     "label": "message28",
     "id": "28",
     "text": "ガセとフローラは[n]両想いなのですよ",
-    "translation": "伽世与芙萝拉[n]真是两情相悦呢"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -221,7 +221,7 @@
     "label": "message31",
     "id": "31",
     "text": "ウミのお説教を聞きました",
-    "translation": "听取乌米的说教"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -242,7 +242,7 @@
     "label": "message34",
     "id": "34",
     "text": "砂漠の花たちを元気づけましたね",
-    "translation": "沙漠中的那些花儿恢复活力了呢"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -270,14 +270,14 @@
     "label": "message38",
     "id": "38",
     "text": "ノージとの約束を[n]はたしましたね",
-    "translation": "完成了[n]和诺奇的约定"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message39",
     "id": "39",
     "text": "大海賊ビーハヴの宝物を[n]見つけ出しました[n]しかも彼は隠れキャラですよ",
-    "translation": "终于找到了[n]大海盗比哈夫的宝藏[n]而且他还是隐藏角色哦"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -291,7 +291,7 @@
     "label": "message41",
     "id": "41",
     "text": "クリスのライブで応援しました",
-    "translation": "参加了克莉丝的Ｌｉｖｅ[n]并为她应援了"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -3203,7 +3203,7 @@
     "label": "message06",
     "id": "6",
     "text": "「寝たから　元気モリモリ！」",
-    "translation": "「睡了一觉　感觉好多了！」"
+    "translation": "「这下睡了一觉　感觉好多了！」"
   },
   {
     "file": "ana_str.c",
@@ -5219,7 +5219,7 @@
     "label": "message34",
     "id": "34",
     "text": "あ！ラブデちゃん！",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "hana_str.c",
@@ -13948,7 +13948,7 @@
     "label": "message13",
     "id": "13",
     "text": "そしてそこから[n]「ラブ」も生まれますよ～[p]もうあなたしか頼れません～[n]そういった運命に[n]なっちゃってるんです～",
-    "translation": "而且从那里[n]还会生出「爱」呢～[p]这项任务就交给你了～[n]这就是你肩负的命运～"
+    "translation": "而且从那里[n]还会生出「爱」呢～[p]这种事如今就拜托你了～[n]这就是赋予你的命运～"
   },
   {
     "file": "s02_str_field.c",
@@ -14116,91 +14116,91 @@
     "label": "message00",
     "id": "0",
     "text": "ヘイガー発明基金よりの[n]お知らせです",
-    "translation": "来自黑格发明基金的[n]通知"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message01",
     "id": "1",
     "text": "ただいまヘイガー発明基金では[n]正会員を募集しております",
-    "translation": "目前黑格发明基金[n]正在招募正式会员"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message02",
     "id": "2",
     "text": "心が豊か、財布も豊か、[n]あなたの人生を豊かにする[n]ヘイガー発明基金",
-    "translation": "心灵富足，钱包充盈[n]让你的人生圆满丰盈[n]黑格发明基金"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message03",
     "id": "3",
     "text": "あなたも募金箱にお金を入れて[n]正会員になろう[p]会員の３大特典[p]１新発明の販売ご案内[n]２新発明の割引　　　[n]３発明教会本部の訪問",
-    "translation": "请向募捐箱投入资金[n]成为正式会员吧[p]会员三大特权[p]１　新发明发售通知[n]２　新发明折扣优惠　　　[n]３　发明教会本部参观资格"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message04",
     "id": "4",
     "text": "清き心のあなたの募金[n]お待ちしております",
-    "translation": "我们静候拥有纯净心灵的你[n]慷慨解囊"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message05",
     "id": "5",
     "text": "募金してやる",
-    "translation": "来募捐"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message06",
     "id": "6",
     "text": "やなこった",
-    "translation": "才不呢"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message07",
     "id": "7",
     "text": "きたない手で[n]さわらないでっ！！",
-    "translation": "别用你的脏手[n]碰它！！"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message08",
     "id": "8",
     "text": "まいどありがとう[n]ございました",
-    "translation": "非常感谢您的[n]支持"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message09",
     "id": "9",
     "text": "　　　　１ネカ",
-    "translation": "　　　　１才贝"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message10",
     "id": "10",
     "text": "　　１００ネカ",
-    "translation": "　　１００才贝"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message11",
     "id": "11",
     "text": "　１０００ネカ",
-    "translation": "　１０００才贝"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message12",
     "id": "12",
     "text": "なんだね？",
-    "translation": "怎么了？"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
@@ -14256,91 +14256,91 @@
     "label": "message20",
     "id": "20",
     "text": "ヘイガー基金より[n]会員バッチを進呈します[n]お受け取りください",
-    "translation": "黑格基金[n]为您送上会员徽章[n]请您收下"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message21",
     "id": "21",
     "text": "ヘイガー基金より[n]特会員の金バッチを進呈します[n]お受け取りください",
-    "translation": "黑格基金[n]为您送上特级会员金徽章[n]请您收下"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message22",
     "id": "22",
     "text": "スキャニング開始",
-    "translation": "扫描开始"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message23",
     "id": "23",
     "text": "撃退プログラム実行シマス",
-    "translation": "执行击退程序"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message24",
     "id": "24",
     "text": "スキャニング終了",
-    "translation": "扫描结束"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message25",
     "id": "25",
     "text": "ヘイガーバッチ照合[n]お通り下さい",
-    "translation": "请出示黑格徽章[n]进行验证"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message26",
     "id": "26",
     "text": "まいどありがとう[n]ございました",
-    "translation": "非常感谢您的[n]支持"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message27",
     "id": "27",
     "text": "おめでとうございます[p]あなた様の御寄付が[n]合計[v]ネカ[n]になりました[p]ヘイガー基金より[n]会員バッチを進呈します[n]お受け取りください",
-    "translation": "恭喜您[p]您的捐款总额[n]已达[v]才贝[n][p]黑格基金[n]为您送上会员徽章[n]请您收下"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message28",
     "id": "28",
     "text": "おめでとうございます[p]あなた様の御寄付が[n]合計[v]ネカ[n]になりました[p]ヘイガー基金より[n]特会員の金バッチを進呈します[n]お受け取りください",
-    "translation": "恭喜您[p]您的捐款总额[n]已达[v]才贝[n][p]黑格基金[n]为您送上特级会员金徽章[n]请您收下"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message29",
     "id": "29",
     "text": "あなた様からの御寄付は[n][v]ネカになります",
-    "translation": "您的捐款金额为[n][v]才贝"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message30",
     "id": "30",
     "text": "お金が足りません",
-    "translation": "资金不足"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message31",
     "id": "31",
     "text": "１０００ネカ募金して[n]正会員になろう！",
-    "translation": "捐赠１０００才贝[n]成为正式会员吧！"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message32",
     "id": "32",
     "text": "募金箱がいっぱいです",
-    "translation": "募捐箱已经满了"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
@@ -14354,77 +14354,77 @@
     "label": "message34",
     "id": "34",
     "text": "なんだい、それ？",
-    "translation": "那是什么？"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message35",
     "id": "35",
     "text": "誰だい、それ？[n]町で流行ってるの？",
-    "translation": "那是谁？[n]是镇上正在流行的什么东西吗？"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message36",
     "id": "36",
     "text": "いいの持ってるね[p]ところで[n]僕が釣りをする時に[n]おもいついた詩があるんだ[p]興味ある？",
-    "translation": "你居然有这么好的东西啊[p]对了[n]我钓鱼的时候[n]想到了一首诗[p]你有兴趣听吗？"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message37",
     "id": "37",
     "text": "どんなの？",
-    "translation": "是什么样的诗？"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message38",
     "id": "38",
     "text": "別に興味なし",
-    "translation": "没什么兴趣"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message39",
     "id": "39",
     "text": "恥ずかしいから[n]やっぱ教えない",
-    "translation": "这么说有点太尴尬了[n]还是不告诉你了"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message40",
     "id": "40",
     "text": "そっか‥[n]残念",
-    "translation": "这样呀‥[n]真可惜"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message41",
     "id": "41",
     "text": "エコ３兄弟？[n]ここらにも現れるよ[p]あいつら、何でも[n]欲しそうにするから困るんだ[p]けど、悪い奴らじゃないと思うよ",
-    "translation": "环保三兄妹？[n]这一带他们也经常出现[p]那伙人，什么都想要[n]真让人头疼[p]不过，我觉得他们也不是坏人"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message42",
     "id": "42",
     "text": "‥くれるの？[p]　　　ありがとう　　",
-    "translation": "‥送我了？[p]　　　谢谢了　　"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message43",
     "id": "43",
     "text": "ふーん[n]君はあれの会員なんだ",
-    "translation": "哼～[n]原来你是那个基金的会员呀"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
     "label": "message44",
     "id": "44",
     "text": "お、金バッチ！[n]すごいじゃん",
-    "translation": "哦，金徽章！[n]挺厉害呀"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
@@ -24028,7 +24028,7 @@
     "label": "message26",
     "id": "26",
     "text": "なに聞かすんじゃコリャー！",
-    "translation": "臭小子，偷偷听[n]老年人喜欢的破玩意儿作甚啊！"
+    "translation": "你在那儿偷听啥呢Ｏｉ！"
   },
   {
     "file": "js_str.c",
@@ -33030,7 +33030,7 @@
     "label": "message12",
     "id": "12",
     "text": "貸してみて",
-    "translation": "借我试试"
+    "translation": "借我看看"
   },
   {
     "file": "tera_str.c",
@@ -33464,7 +33464,7 @@
     "label": "message12",
     "id": "12",
     "text": "貸してみて",
-    "translation": "借我试试"
+    "translation": "借我看看"
   },
   {
     "file": "tera2_str.c",
@@ -40604,7 +40604,7 @@
     "label": "item_name",
     "id": "58",
     "text": "パパスの絵本",
-    "translation": "帕帕斯的绘本"
+    "translation": ""
   },
   {
     "file": "itemdata.c",
