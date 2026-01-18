@@ -732,70 +732,80 @@
     "label": "zukan03",
     "id": "2",
     "text": "【セミ丸】[n]木にとまって大声で鳴く事で、長かった地中生活でたまったストレスを発散している。",
-    "translation": "【蝉丸】[n]常常趴在树上扯着嗓子大叫，以此宣泄漫长地下生活所积攒的压力。"
+    "translation": "【蝉丸】[n]常常趴在树上扯着嗓子大叫，以此宣泄漫长地下生活所积攒的压力。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan04",
     "id": "3",
     "text": "【ハナチャン】[n]ちょっとタカピーなラフレシア系植物。[n]走り回るとキュッキュと音が聞こえてくる。 ",
-    "translation": "【花奈酱】[n]有点高冷的霸王花系植物。[n]到处乱跑时会发出叽咕叽咕的声音。"
+    "translation": "【花奈酱】[n]有点高冷的霸王花系植物。[n]到处乱跑时会发出叽咕叽咕的声音。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan05",
     "id": "4",
     "text": "【影鳥】[n]お昼にしか見る事のできない貴重な鳥。旋回しながら獲物が来るのを待っているらしい。 ",
-    "translation": "【影鸟】[n]只有在正午才能见到的珍稀鸟类。似乎总在空中盘旋，等待猎物上钩。"
+    "translation": "【影鸟】[n]只有在正午才能见到的珍稀鸟类。似乎总在空中盘旋，等待猎物上钩。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan06",
     "id": "5",
     "text": "【トミー】[n]夜行性の生物。キリキリ虫を食べて生きる。驚くと奇妙な鳴声とともに逃げてしまう。 ",
-    "translation": "【汤米】[n]夜行性生物。以吃唧唧虫为生。受到惊吓时会发出怪叫逃之夭夭。"
+    "translation": "【汤米】[n]夜行性生物。以吃唧唧虫为生。受到惊吓时会发出怪叫逃之夭夭。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan07",
     "id": "6",
     "text": "【ナッキ君】[n]気がむこうがむくまいが、風の吹くままに飛ばされる生涯。",
-    "translation": "【纳奇君】[n]不论东西南北，终其一生，身不由己，随风飘零。"
+    "translation": "【纳奇君】[n]不论东西南北，终其一生，身不由己，随风飘零。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan08",
     "id": "7",
     "text": "【トットテルリ】[n]カクンテ人の民謡に「トットテルリが飛んできた～飛んできた～」という歌詞があるが、どうやら遠い昔に空の上から飛来してきたようだ。",
-    "translation": "【托托特鲁】[n]卡昆特人的民谣中就有歌词记载「托托特鲁飞来了～飞来了～」，看样子它是很久以前从天外飞来的。"
+    "translation": "【托托特鲁】[n]卡昆特人的民谣中就有歌词记载「托托特鲁飞来了～飞来了～」，看样子它是很久以前从天外飞来的。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan09",
     "id": "8",
     "text": "【にょろり】[n]ミジンコの仲間[n]毎朝、光を求めて地面の底からヒョロヒョロと浮かびあがる習性がある。",
-    "translation": "【扭扭利】[n]水蚤的同类[n]每天清晨都会为了追寻光亮，从地底扭扭捏捏地冒出来。"
+    "translation": "【扭扭利】[n]水蚤的同类[n]每天清晨都会为了追寻光亮，从地底扭扭捏捏地冒出来。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan10",
     "id": "9",
     "text": "【一つ目ぞう】[n]一つ目ぞうは高い所が好きだ。長時間飛ぶ事はできないが、滑空能力にすぐれた翼をもっている。",
-    "translation": "【独眼象】[n]独眼象喜欢高处。虽然无法长时间飞行，但拥有一双滑翔能力出众的翅膀。"
+    "translation": "【独眼象】[n]独眼象喜欢高处。虽然无法长时间飞行，但拥有一双滑翔能力出众的翅膀。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan11",
     "id": "10",
     "text": "【クイダオーレ】[n]食堂「くいだおれ堂」の一人娘。馴染みの客から「看板娘」と呼ばれていたのをはきちがえ、今では自分が看板そのものになることを強く望んでいる。",
-    "translation": "【食岛堂】[n]餐厅「食倒堂」的独生女。因为常客叫她「看板娘」而会错了意，现在正强烈渴望自己能变成一块真正的招牌。"
+    "translation": "【食岛堂】[n]餐厅「食倒堂」的独生女。因为常客叫她「看板娘」而会错了意，现在正强烈渴望自己能变成一块真正的招牌。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan12",
     "id": "11",
     "text": "【シト・ビシャス】[n]神々しい姿ゆえ、崇拝の対象とされる事があるようだが、残飯をあさる事から、実はやましい動物とされている。",
-    "translation": "【使徒·维瑟斯】[n]因为外表神圣，有时会被人当作崇拜的对象。鉴于它爱翻剩饭，这让它更容易受到人们的怜悯。"
+    "translation": "【使徒·维瑟斯】[n]因为外表神圣，有时会被人当作崇拜的对象。鉴于它爱翻剩饭，这让它更容易受到人们的怜悯。",
+    "stage": 1
   },
   {
     "file": "monster.c",
@@ -809,14 +819,16 @@
     "label": "zukan14",
     "id": "13",
     "text": "【バードン】[n]体が大きくトロい鳥。水色の体は、空を飛んでいるときの保護色のつもり。しかし赤いトサカが目立つので無意味。",
-    "translation": "【笨笨鸟】[n]体型硕大、动作迟缓的鸟。自以为水蓝色的身体在空中飞行时是保护色。可惜鲜红的鸟冠太过显眼，毫无意义。"
+    "translation": "【笨笨鸟】[n]体型硕大、动作迟缓的鸟。自以为水蓝色的身体在空中飞行时是保护色。可惜鲜红的鸟冠太过显眼，毫无意义。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan15",
     "id": "14",
     "text": "【イースーチー】[n]座っている人を見ると、自分に座らせてあげたくなる。しかし背を向けて「座れ」のポーズをするまでは安心できない。",
-    "translation": "【椅思奇】[n]当它看到有人坐着，就会情不自禁想让人坐在自己身上。只有那人真的站在面前，摆出即将坐下的姿势后，它才能放松下来。"
+    "translation": "【椅思奇】[n]当它看到有人坐着，就会情不自禁想让人坐在自己身上。只有那人真的站在面前，摆出即将坐下的姿势后，它才能放松下来。",
+    "stage": 1
   },
   {
     "file": "monster.c",
@@ -830,259 +842,296 @@
     "label": "zukan17",
     "id": "16",
     "text": "【どんちゃん】[n]ドンドンうるさい暴れんぼう。マンション住まいの時は、よく下の住人から怒られていた。",
-    "translation": "【咚咚仔】[n]整天咚咚咚吵死人的捣蛋鬼。以前住在公寓时没少被楼下邻居投诉。"
+    "translation": "【咚咚仔】[n]整天咚咚咚吵死人的捣蛋鬼。以前住在公寓时没少被楼下邻居投诉。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan18",
     "id": "17",
     "text": "【ガジロー】[n]清き心と、清き体を持つガジロー。いい伝えでは清き心と、清き体を持つ者だけが触れられるという…",
-    "translation": "【牙次郎】[n]拥有纯洁之心与洁净之体的牙次郎。传说只有心怀纯洁、身体洁净之人才能触碰它…"
+    "translation": "【牙次郎】[n]拥有纯洁之心与洁净之体的牙次郎。传说只有心怀纯洁、身体洁净之人才能触碰它…",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan19",
     "id": "18",
     "text": "【パンプー】[n]自由気ままに飛び回って色々観察するのが大好き。でも観察されるのは大嫌い。",
-    "translation": "【潘普】[n]最爱自由自在地到处飞来飞去观察事物。但非常讨厌被别人观察。"
+    "translation": "【潘普】[n]最爱自由自在地到处飞来飞去观察事物。但非常讨厌被别人观察。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan20",
     "id": "19",
     "text": "【ニジデス】[n]昔は車掌をやっていた鉄道マニア。そのときの習慣が抜けず、自分の担当車両の発車時間がくると大騒ぎしてしまう。",
-    "translation": "【霓虹员】[n]以前当过列车员的铁道厨。旧习难改，一到自己负责车厢的发车时间就会大呼小叫。"
+    "translation": "【霓虹员】[n]以前当过列车员的铁道厨。旧习难改，一到自己负责车厢的发车时间就会大呼小叫。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan21",
     "id": "20",
     "text": "【ロック】[n]掘り起こされたばかりの新鮮な土の匂いが大好き。人知れず、夜にこっそり匂いをかいでるやや変態系。",
-    "translation": "【洛克】[n]最爱闻刚挖出来的新鲜泥土味。夜深人静时会去偷偷闻那些泥土的味道，稍微有点变态。"
+    "translation": "【洛克】[n]最爱闻刚挖出来的新鲜泥土味。夜深人静时会去偷偷闻那些泥土的味道，稍微有点变态。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan22",
     "id": "21",
     "text": "【千匹ミミズ】[n]伝承によれば、太古の時代、千匹のミミズが合体して、一匹の大きなミミズになったという。",
-    "translation": "【千蚓】[n]据传说，在太古时代，一千条蚯蚓合体，变成了一条巨大的蚯蚓。"
+    "translation": "【千蚓】[n]据传说，在太古时代，一千条蚯蚓合体，变成了一条巨大的蚯蚓。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan23",
     "id": "22",
     "text": "【コマちゃん】[n]体中に生えたフサフサの毛が人気の愛玩動物。特に若い女性に人気があるが、コマちゃん自身はなで肩の男性に弱い。",
-    "translation": "【小玛酱】[n]浑身长满蓬松毛发的超人气宠物。虽然特别受年轻女性欢迎，不过小玛酱自己更喜欢溜肩的男性。"
+    "translation": "【小玛酱】[n]浑身长满蓬松毛发的超人气宠物。虽然特别受年轻女性欢迎，不过小玛酱自己更喜欢溜肩的男性。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan24",
     "id": "23",
     "text": "【スラ子】[n]恥じらいがちな女の子。いつも赤面していたため赤くなったという説もなきにしもあらず。あだ名は「ベス」。",
-    "translation": "【史莱子】[n]容易害羞的女孩。甚至有说法认为她是因为总脸红才变红的。外号「贝丝」。"
+    "translation": "【史莱子】[n]容易害羞的女孩。甚至有说法认为她是因为总脸红才变红的。外号「贝丝」。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan25",
     "id": "24",
     "text": "【ヘビー】[n]かつては召喚獣としてならしたヘビー。召喚されないと寝てるだけ。",
-    "translation": "【赫比】[n]曾经主要作为召唤兽的赫比，如果不被召唤，就只会睡觉。"
+    "translation": "【赫比】[n]曾经主要作为召唤兽的赫比，如果不被召唤，就只会睡觉。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan26",
     "id": "25",
     "text": "【電気ナマズ】[n]電気で元気になるナマズ。電気を呼ぶ性質あり。",
-    "translation": "【电鳗鲶】[n]一通电就来劲的鲶鱼。自带引电体质。"
+    "translation": "【电鳗鲶】[n]一通电就来劲的鲶鱼。自带引电体质。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan27",
     "id": "26",
     "text": "【ゆきんこさん】[n]古くからお寺の守り神として親しまれてきた。お経が大好きで、とくに魔除け系を聞くとじっとしていられない。",
-    "translation": "【雪童子】[n]自古便是深受喜爱的寺庙守护神。最爱听念经，特别是驱魔类的经文，一听解决坐不住。"
+    "translation": "【雪童子】[n]自古便是深受喜爱的寺庙守护神。最爱听念经，特别是驱魔类的经文，一听解决坐不住。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan28",
     "id": "27",
     "text": "【モグラマグラ】[n]地下世界（アンダーグラウンド）を移動するモグラ。太陽の光が大嫌い。",
-    "translation": "【暗行鼹】[n]在地下世界穿梭的鼹鼠。极度讨厌阳光。"
+    "translation": "【暗行鼹】[n]在地下世界穿梭的鼹鼠。极度讨厌阳光。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan29",
     "id": "28",
     "text": "【たいファイター】[n]鯛式戦闘機。地上５メートルの高度を一定に保ち、高速移動する。",
-    "translation": "【鲷战机】[n]鲷鱼式战斗机。能保持距地面５米的恒定高度稳定高速飞行。"
+    "translation": "【鲷战机】[n]鲷鱼式战斗机。能保持距地面５米的恒定高度稳定高速飞行。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan30",
     "id": "29",
     "text": "【ドロール君】[n]高いところが大好き。[n]しかし１日に１度しか伸び縮みしないサボテンは、短気なドロール君的にはちょっと苦手。",
-    "translation": "【蜗牛君】[n]最爱登高。[n]但一天只伸缩一次的仙人掌，对急性子的蜗牛君来说有点受不了。"
+    "translation": "【蜗牛君】[n]最爱登高。[n]但一天只伸缩一次的仙人掌，对急性子的蜗牛君来说有点受不了。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan31",
     "id": "30",
     "text": "【ボンゾ】[n]人まねが得意。[n]サクリファイス・アニマルズのメンバー。",
-    "translation": "【邦佐】[n]擅长模仿他人。[n]「牺牲动物」乐队成员。"
+    "translation": "【邦佐】[n]擅长模仿他人。[n]「牺牲动物」乐队成员。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan32",
     "id": "31",
     "text": "【エルモ】[n]他人のナワバリを非常に気にする。しかし自分のテリトリーを作ろうとはしない謙虚な犬。",
-    "translation": "【艾莫】[n]非常在意别人的地盘。但自己是条谦逊的狗，从不划地盘。"
+    "translation": "【艾莫】[n]非常在意别人的地盘。但自己是条谦逊的狗，从不划地盘。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan33",
     "id": "32",
     "text": "【岩太郎】[n]岩の心は岩太郎。",
-    "translation": "【岩太郎】[n]岩石之心，岩太郎也。"
+    "translation": "【岩太郎】[n]岩石之心，岩太郎也。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan34",
     "id": "33",
     "text": "【オヴォン】[n]「コヴォン」の成体。ふだんはおっとりしているが、子供の姿を見失うと必死に捜す良き親である。",
-    "translation": "【大盆】[n]「小盆」的成体。平时温吞吞的，但一旦找不到孩子，就会拼命寻找，是个好家长。"
+    "translation": "【大盆】[n]「小盆」的成体。平时温吞吞的，但一旦找不到孩子，就会拼命寻找，是个好家长。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan35",
     "id": "34",
     "text": "【コヴォン】[n]地方によっては霊を迎える神聖な乗り物とされ、野菜等でその姿をまねた置物を見ることができるという。",
-    "translation": "【小盆】[n]在某些地方被视为迎接神灵的神圣载具，可以看到用蔬菜等仿照其形象制作的摆设。"
+    "translation": "【小盆】[n]在某些地方被视为迎接神灵的神圣载具，可以看到用蔬菜等仿照其形象制作的摆设。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan36",
     "id": "35",
     "text": "【エリック】[n]大音量の音楽を聴くと、踊りだしてしまう。[n]サクリファイス・アニマルズのメンバー。",
-    "translation": "【艾瑞克】[n]一听到大音量音乐就会跳起舞来。[n]「牺牲动物」乐队成员。"
+    "translation": "【艾瑞克】[n]一听到大音量音乐就会跳起舞来。[n]「牺牲动物」乐队成员。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan37",
     "id": "36",
     "text": "【ベック】[n]夜行性。[n]サクリファイス・アニマルズのメンバー。",
-    "translation": "【贝克】[n]夜行性。[n]「牺牲动物」乐队成员。"
+    "translation": "【贝克】[n]夜行性。[n]「牺牲动物」乐队成员。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan38",
     "id": "37",
     "text": "【ジミ】[n]ミュージシャンに似合わず、昼が好き。得意技は早弾き。[n]サクリファイス・アニマルズのメンバー。",
-    "translation": "【吉米】[n]虽身为音乐家却不合群地喜欢白天。拿手绝活是速弹。[n]「牺牲动物」乐队成员。"
+    "translation": "【吉米】[n]虽身为音乐家却不合群地喜欢白天。拿手绝活是速弹。[n]「牺牲动物」乐队成员。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan39",
     "id": "38",
     "text": "【キース】[n]見かけによらずシャイなサックスプレイヤー。しかしノッて来ると自分の世界に入ってしまう。[n]サクリファイス・アニマルズのメンバー。",
-    "translation": "【基斯】[n]外表看不出来，其实是个害羞的萨克斯手。一旦进入状态就会沉浸在自己的世界中。[n]「牺牲动物」乐队成员。"
+    "translation": "【基斯】[n]外表看不出来，其实是个害羞的萨克斯手。一旦进入状态就会沉浸在自己的世界中。[n]「牺牲动物」乐队成员。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan40",
     "id": "39",
     "text": "【フリップ】[n]電話の音が大好き。夜行性。[n]サクリファイス・アニマルズのメンバー。",
-    "translation": "【菲利普】[n]超爱电话铃声。夜行性。[n]「牺牲动」」乐队成员。"
+    "translation": "【菲利普】[n]超爱电话铃声。夜行性。[n]「牺牲动」」乐队成员。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan41",
     "id": "40",
     "text": "【ギガー】[n]おっとりした性格で、めったに感情をあらわす事がなく、がまんづよい。オスにはトゲがない。 ",
-    "translation": "【吉加】[n]性格温吞，极少表露感情，忍耐力强。雄性没有尖刺。"
+    "translation": "【吉加】[n]性格温吞，极少表露感情，忍耐力强。雄性没有尖刺。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan42",
     "id": "41",
     "text": "【ドリーム星人】[n]人の夢を食べる宇宙人！？[n]困ったことに、夢を食べられた人は眠れなくなる。試験の前日むき。",
-    "translation": "【美梦星人】[n]以人类梦境为食的外星人！？[n]令人麻烦的是，被吃了梦的人就会失眠。适合考试前夜使用。"
+    "translation": "【美梦星人】[n]以人类梦境为食的外星人！？[n]令人麻烦的是，被吃了梦的人就会失眠。适合考试前夜使用。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan43",
     "id": "42",
     "text": "【バリュー君】[n]お得なセットは５００ネカ。（税抜き）",
-    "translation": "【超值君】[n]超值套餐只要５００才贝。（不含税）"
+    "translation": "【超值君】[n]超值套餐只要５００才贝。（不含税）",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan44",
     "id": "43",
     "text": "【犬神マイマイ】[n]犬を神と崇めるカタツムリ。お犬様が一声鳴けば、たちまち祈りの行進がはじまる。",
-    "translation": "【犬神蜗】[n]将狗奉为神明的蜗牛。一旦犬神大人叫一声，它们祈祷的队伍就会立刻开始行进。"
+    "translation": "【犬神蜗】[n]将狗奉为神明的蜗牛。一旦犬神大人叫一声，它们祈祷的队伍就会立刻开始行进。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan45",
     "id": "44",
     "text": "【はっぱ様】[n]はっぱ様はめったに姿を見せないといわれている。だから、はっぱ様の姿を見た人はとても運のよい幸せな人なのだという。",
-    "translation": "【叶大人】[n]据说叶神大人极少现身。因此，能目睹叶大人身姿之人，一定是非常幸运的幸福之人。"
+    "translation": "【叶大人】[n]据说叶神大人极少现身。因此，能目睹叶大人身姿之人，一定是非常幸运的幸福之人。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan46",
     "id": "45",
     "text": "【サドマイル】[n]「黒き死神鳥あらわれしその夜、サドマイル地獄の淵より這い上がる」※サドマイル黙示録第二章六節より抜粋",
-    "translation": "【沙德米尔】[n]「死神黑鸟现身之夜，沙德米尔自地狱深渊爬出」※摘自《沙德米尔启示录》第二章第六节"
+    "translation": "【沙德米尔】[n]「死神黑鸟现身之夜，沙德米尔自地狱深渊爬出」※摘自《沙德米尔启示录》第二章第六节",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan47",
     "id": "46",
     "text": "【ジェントルさん】[n]作法にうるさいカタブツの紳士。火遊びなんかしたら怒られますよ。",
-    "translation": "【绅士先生】[n]讲究礼节古板严肃的绅士。玩火什么的可是会被他训斥的哦。"
+    "translation": "【绅士先生】[n]讲究礼节古板严肃的绅士。玩火什么的可是会被他训斥的哦。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan48",
     "id": "47",
     "text": "【一丁とうふ】[n]豆腐屋の朝は早い。豆腐屋の屋根裏に住みついて、にがりの調整を見守るという。",
-    "translation": "【一丁豆腐】[n]豆腐坊的清晨来得早。据说它定居在豆腐坊的阁楼，专门监督卤水的调配。"
+    "translation": "【一丁豆腐】[n]豆腐坊的清晨来得早。据说它定居在豆腐坊的阁楼，专门监督卤水的调配。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan49",
     "id": "48",
     "text": "【みのさん】[n]ゴミゴミ合衆国の大統領。ゴミゴミ合衆国は家の隅っこや、ベッドの下などにあるといわれている。そういうわけでゴミっぽい物が好物という話だ。",
-    "translation": "【米诺】[n]邋遢合众国的总统。据说邋遢合众国位于房间角落或床底等处。也因此，它似乎很喜欢垃圾类的东西。"
+    "translation": "【米诺】[n]邋遢合众国的总统。据说邋遢合众国位于房间角落或床底等处。也因此，它似乎很喜欢垃圾类的东西。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan50",
     "id": "49",
     "text": "【マッカーさん】[n]チェーンスモーカーで、紫煙に敏感なＧＨＱあがりの元帥気取り。",
-    "translation": "【马克阿瑟】[n]烟不离手的老烟民，对紫色烟雾敏感，前ＧＨＱ军官还爱摆元帅派头的家伙。"
+    "translation": "【马克阿瑟】[n]烟不离手的老烟民，对紫色烟雾敏感，前ＧＨＱ军官还爱摆元帅派头的家伙。",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan51",
     "id": "50",
     "text": "【貝クジラ】",
-    "translation": "【贝鲸】"
+    "translation": "【贝鲸】",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "zukan52",
     "id": "51",
     "text": "【ヘイボーイ】[n]バンドのマネージャーを務める緑黄色生物。「演奏が上手くいった奴の笑顔って最高だよね。あっ、これジミちゃんのデモテープ？あれＧ万でシクヨロね」（本人談）",
-    "translation": "【嘿小子】[n]担任乐队经纪人的黄绿色生物。「演出中的那些家伙的笑脸，真是棒极了啊。哦，这是吉米那小子的试听带？那啥，５个Ｗ够不够？」（原话）"
+    "translation": "【嘿小子】[n]担任乐队经纪人的黄绿色生物。「演出中的那些家伙的笑脸，真是棒极了啊。哦，这是吉米那小子的试听带？那啥，５个Ｗ够不够？」（原话）",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "52",
     "text": "なし",
-    "translation": "无"
+    "translation": "无",
+    "stage": 1
   },
   {
     "file": "monster.c",
@@ -1103,91 +1152,104 @@
     "label": "monstername",
     "id": "55",
     "text": "セミ丸",
-    "translation": "蝉丸"
+    "translation": "蝉丸",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "56",
     "text": "ハナチャン",
-    "translation": "花奈酱"
+    "translation": "花奈酱",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "57",
     "text": "影鳥",
-    "translation": "影鸟"
+    "translation": "影鸟",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "58",
     "text": "トミー",
-    "translation": "汤米"
+    "translation": "汤米",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "59",
     "text": "ナッキ君",
-    "translation": "纳奇君"
+    "translation": "纳奇君",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "60",
     "text": "トットテルリ",
-    "translation": "托托特鲁"
+    "translation": "托托特鲁",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "61",
     "text": "にょろり",
-    "translation": "扭扭利"
+    "translation": "扭扭利",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "62",
     "text": "一つ目ぞう",
-    "translation": "独眼象"
+    "translation": "独眼象",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "63",
     "text": "クイダオーレ",
-    "translation": "食岛堂"
+    "translation": "食岛堂",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "64",
     "text": "シト・ビシャス",
-    "translation": "使徒・维瑟斯"
+    "translation": "使徒・维瑟斯",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "65",
     "text": "ハープ花",
-    "translation": "竖琴花"
+    "translation": "竖琴花",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "66",
     "text": "バードン",
-    "translation": "笨笨鸟"
+    "translation": "笨笨鸟",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "67",
     "text": "イースーチー",
-    "translation": "椅思奇"
+    "translation": "椅思奇",
+    "stage": 1
   },
   {
     "file": "monster.c",
@@ -1201,252 +1263,288 @@
     "label": "monstername",
     "id": "69",
     "text": "どんちゃん",
-    "translation": "咚咚仔"
+    "translation": "咚咚仔",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "70",
     "text": "ガジロー",
-    "translation": "牙次郎"
+    "translation": "牙次郎",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "71",
     "text": "パンプー",
-    "translation": "潘普"
+    "translation": "潘普",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "72",
     "text": "ニジデス",
-    "translation": "霓虹员"
+    "translation": "霓虹员",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "73",
     "text": "ロック",
-    "translation": "洛克"
+    "translation": "洛克",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "74",
     "text": "千匹ミミズ",
-    "translation": "千蚯"
+    "translation": "千蚯",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "75",
     "text": "コマちゃん",
-    "translation": "小玛酱"
+    "translation": "小玛酱",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "76",
     "text": "スラ子",
-    "translation": "史莱子"
+    "translation": "史莱子",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "77",
     "text": "ヘビー",
-    "translation": "赫比"
+    "translation": "赫比",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "78",
     "text": "電気ナマズ",
-    "translation": "电鳗鲶"
+    "translation": "电鳗鲶",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "79",
     "text": "ゆきんこさん",
-    "translation": "雪童子"
+    "translation": "雪童子",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "80",
     "text": "モグラマグラ",
-    "translation": "暗行鼹"
+    "translation": "暗行鼹",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "81",
     "text": "たいファイター",
-    "translation": "鲷战机"
+    "translation": "鲷战机",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "82",
     "text": "ドロール君",
-    "translation": "蜗牛君"
+    "translation": "蜗牛君",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "83",
     "text": "ボンゾ",
-    "translation": "邦佐"
+    "translation": "邦佐",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "84",
     "text": "エルモ",
-    "translation": "艾莫"
+    "translation": "艾莫",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "85",
     "text": "岩太郎",
-    "translation": "岩太郎"
+    "translation": "岩太郎",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "86",
     "text": "オヴォン",
-    "translation": "大盆"
+    "translation": "大盆",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "87",
     "text": "コヴォン",
-    "translation": "小盆"
+    "translation": "小盆",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "88",
     "text": "エリック",
-    "translation": "艾瑞克"
+    "translation": "艾瑞克",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "89",
     "text": "ベック",
-    "translation": "贝克"
+    "translation": "贝克",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "90",
     "text": "ジミ",
-    "translation": "吉米"
+    "translation": "吉米",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "91",
     "text": "キース",
-    "translation": "基斯"
+    "translation": "基斯",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "92",
     "text": "フリップ",
-    "translation": "菲利普"
+    "translation": "菲利普",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "93",
     "text": "ギガー",
-    "translation": "吉加"
+    "translation": "吉加",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "94",
     "text": "ドリーム星人",
-    "translation": "美梦星人"
+    "translation": "美梦星人",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "95",
     "text": "バリュー君",
-    "translation": "超值君"
+    "translation": "超值君",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "96",
     "text": "犬神マイマイ",
-    "translation": "犬神蜗"
+    "translation": "犬神蜗",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "97",
     "text": "はっぱ様",
-    "translation": "叶大人"
+    "translation": "叶大人",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "98",
     "text": "サドマイル",
-    "translation": "沙德米尔"
+    "translation": "沙德米尔",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "99",
     "text": "ジェントルさん",
-    "translation": "绅士先生"
+    "translation": "绅士先生",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "100",
     "text": "一丁とうふ",
-    "translation": "一丁豆腐"
+    "translation": "一丁豆腐",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "101",
     "text": "みのさん",
-    "translation": "米诺"
+    "translation": "米诺",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "102",
     "text": "マッカーさん",
-    "translation": "马克阿瑟"
+    "translation": "马克阿瑟",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "103",
     "text": "貝クジラ",
-    "translation": "贝鲸"
+    "translation": "贝鲸",
+    "stage": 1
   },
   {
     "file": "monster.c",
     "label": "monstername",
     "id": "104",
     "text": "ヘイボーイ",
-    "translation": "嘿小子"
+    "translation": "嘿小子",
+    "stage": 1
   },
   {
     "file": "adan_str.c",
@@ -4015,32 +4113,28 @@
     "label": "message18",
     "id": "18",
     "text": "一杯やっていくんだろ？",
-    "translation": "是来一杯的吧？",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message19",
     "id": "19",
     "text": "ちゅうもんする",
-    "translation": "点单",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message20",
     "id": "20",
     "text": "いらない",
-    "translation": "不用了",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message21",
     "id": "21",
     "text": "なんだい[n]ひやかしなら帰っとくれ。",
-    "translation": "搞什么啊[n]要是只看不买就赶紧给我回去。",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "bar_str.c",
@@ -4376,8 +4470,7 @@
     "label": "message69",
     "id": "69",
     "text": "なに？",
-    "translation": "怎么了？",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "bar_str.c",
@@ -4412,8 +4505,7 @@
     "label": "message74",
     "id": "74",
     "text": "昔はよくタオの散歩に来てたわよ[p]けど…散歩させるのも[n]年寄りにはキツイわよね[p]やたらタオって[n]ピッピするし…",
-    "translation": "以前她经常带多奥来散步的哦[p]不过…带狗散步[n]对老年人来说也挺吃力的吧[p]而且多奥总是[n]随地便便…",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "bar_str.c",
@@ -4434,8 +4526,7 @@
     "label": "message77",
     "id": "77",
     "text": "大臣さん？[p]働き者よねぇ[p]彼がつれづれ新聞を書いてるの[n]あなたも読むといいわ[p]最近の話題はなんといっても[n]勇者の装備とレベルアップ！[p]悪いモンスターを[n]バッサバッサとなぎ倒し！！[n]極悪ドラゴンぶちたおせ～っ！[p]‥‥あら[p]‥私とした事が[n]ちょっと興奮しちゃったわね",
-    "translation": "大臣先生？[p]他是个勤快人呢[p]他最近在写闲趣新闻，[n]你也可以去读读看呀[p]最近的话题不管怎么说当然是[n]勇者的装备和等级提升啦！[p]把那些坏怪物[n]嘁哩喀嚓全部砍倒！！[n]把极恶之龙揍飞吧～！[p]‥‥哎呀[p]‥我怎么这么失态，[n]稍微有点太兴奋了呢",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "bar_str.c",
@@ -4456,8 +4547,7 @@
     "label": "message80",
     "id": "80",
     "text": "あら‥[y]！？[p] ‥じゃないわよねぇ[n]だって[y]は[n]死んじゃったんだもんね‥[p]あ～驚いた",
-    "translation": "哎呀‥[y]！？[p] ‥不可能是他呢[n]因为[y][n]早就已经走了‥[p]呼～真是吓我一跳",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "bar_str.c",
@@ -4485,77 +4575,88 @@
     "label": "message84",
     "id": "84",
     "text": "この前、あの人[n]僕の寝室に入ろうとするんです[n]もう、慌てて慌てて‥",
-    "translation": "之前就是那个人[n]还试图进入我的卧室[n]而且还是慌慌张张的‥"
+    "translation": "之前就是那个人[n]还试图进入我的卧室[n]而且还是慌慌张张的‥",
+    "stage": 1
   },
   {
     "file": "bar_str.c",
     "label": "message85",
     "id": "85",
     "text": "つれづれ新聞の雑談コーナーは[n]王様が書いてるんですよね[p]でも、あれって[n]本当の話かな～[p]あなたはもう読みました？",
-    "translation": "闲趣新闻的杂谈专栏[n]是国王陛下写的对吧[p]不过，上面写的[n]是真的吗～[p]您读过了么？"
+    "translation": "闲趣新闻的杂谈专栏[n]是国王陛下写的对吧[p]不过，上面写的[n]是真的吗～[p]您读过了么？",
+    "stage": 1
   },
   {
     "file": "bar_str.c",
     "label": "message86",
     "id": "86",
     "text": "つれづれ新聞の一面って[n]大臣さんが作ってるんでしょ？[p]なかなか興味ぶかい[n]情報がのってますよね[p]もう読みました？[p]勇者は順調に[n]冒険してるそうです[p]レベルアップした勇者は[n]雷の魔法を憶えたという話！[p]すごいですよねぇ！[p]月の光を食べた悪い竜を[n]倒しに行くなんて！[p]勇敢ですよねぇ～！",
-    "translation": "闲趣新闻的头版头条[n]都是大臣制作的吧？[p]上面刊登的情报真是相当有趣呢[p]您读过了吗？[p]听说勇者大人冒险很顺利[p]升级后的勇者[n]据说学会了雷电魔法！[p]真厉害啊！[p]居然要去打倒[n]吞噬月光的恶龙！[p]真勇敢啊～！"
+    "translation": "闲趣新闻的头版头条[n]都是大臣制作的吧？[p]上面刊登的情报真是相当有趣呢[p]您读过了吗？[p]听说勇者大人冒险很顺利[p]升级后的勇者[n]据说学会了雷电魔法！[p]真厉害啊！[p]居然要去打倒[n]吞噬月光的恶龙！[p]真勇敢啊～！",
+    "stage": 1
   },
   {
     "file": "bar_str.c",
     "label": "message87",
     "id": "87",
     "text": "フレッドさんですか？[n]あまり知りません[n]町にも出て来ないですし‥",
-    "translation": "您说弗雷德先生吗？[n]我不太了解[n]他也不怎么来镇上‥"
+    "translation": "您说弗雷德先生吗？[n]我不太了解[n]他也不怎么来镇上‥",
+    "stage": 1
   },
   {
     "file": "bar_str.c",
     "label": "message88",
     "id": "88",
     "text": "ぼ、僕は好きなタイプですよ[p]僕のこと[n]かばってくれますし‥",
-    "translation": "我、我是挺喜欢她的哦[p]毕竟每次都是她为我挺身而出‥"
+    "translation": "我、我是挺喜欢她的哦[p]毕竟每次都是她为我挺身而出‥",
+    "stage": 1
   },
   {
     "file": "bar_str.c",
     "label": "message89",
     "id": "89",
     "text": "ええ[n]毎週山びこの日には[n]お酒を飲みに行きます",
-    "translation": "是的[n]每周的山响之日[n]我都会去喝两杯"
+    "translation": "是的[n]每周的山响之日[n]我都会去喝两杯",
+    "stage": 1
   },
   {
     "file": "bar_str.c",
     "label": "message90",
     "id": "90",
     "text": "昔、ケンカしましてね‥[p]僕に嫁さんもらえって[n]しつこいんです[p]それでつい[n]言いあっちゃって‥[p]最近は一緒に[n]飲まなくなりました‥",
-    "translation": "之前和他吵过架‥[p]他总是满嘴胡话[n]说着让我赶紧找个媳妇[p]所以就不由得吵起来了‥[p]最近已经[n]不怎么一起喝酒了‥"
+    "translation": "之前和他吵过架‥[p]他总是满嘴胡话[n]说着让我赶紧找个媳妇[p]所以就不由得吵起来了‥[p]最近已经[n]不怎么一起喝酒了‥",
+    "stage": 1
   },
   {
     "file": "bar_str.c",
     "label": "message91",
     "id": "91",
     "text": "はい、僕もそれ持ってますよ[n]友達の印なんです[p]恐い人です[p]いやな人です[p]すぐ怒るし‥[p]すぐ説教するし‥[p]‥けど、友達なんです",
-    "translation": "是的，我也有那个哦[n]那是朋友的证明[p]他有时很可怕[p]有时很讨厌[p]又动不动就生气‥[p]说教味重的要死‥[p]‥不过，我们还是朋友"
+    "translation": "是的，我也有那个哦[n]那是朋友的证明[p]他有时很可怕[p]有时很讨厌[p]又动不动就生气‥[p]说教味重的要死‥[p]‥不过，我们还是朋友",
+    "stage": 1
   },
   {
     "file": "bar_str.c",
     "label": "message92",
     "id": "92",
     "text": "おもちゃですか？[p]へ～",
-    "translation": "是玩具吗？[p]这样啊～"
+    "translation": "是玩具吗？[p]这样啊～",
+    "stage": 1
   },
   {
     "file": "bar_str.c",
     "label": "message93",
     "id": "93",
     "text": "昔はよくパンを買いに[n]町まで出て来ていたのですが‥[n]最近は見ませんねぇ[p]‥孫も死んじゃったし[n]‥とても可哀相そうな人ですよね",
-    "translation": "她以前经常为了买面包[n]而来到镇上‥[n]最近都没见到了呢[p]‥孙子也去世了[n]‥真是个可怜人啊"
+    "translation": "她以前经常为了买面包[n]而来到镇上‥[n]最近都没见到了呢[p]‥孙子也去世了[n]‥真是个可怜人啊",
+    "stage": 1
   },
   {
     "file": "bar_str.c",
     "label": "message94",
     "id": "94",
     "text": "ああ、あの変人博士ですか‥[p]あの人が言うには[n]この世界は箱の中に[n]あるそうです[p]しかも、月の光が消えたのも[n]竜のせいじゃないって言うんです[p]そんなはずありませんよね[p]だって、勇者が悪い竜を[n]倒してくれるんでしょ？",
-    "translation": "啊，那个怪人博士吗‥[p]听那个人说[n]这个世界其实处在一个箱子之中[p]而且他还说月光消失[n]不是龙造成的[p]怎么可能嘛[p]不然，来打倒恶龙的勇者[n]怎么会出现呢，对吧？"
+    "translation": "啊，那个怪人博士吗‥[p]听那个人说[n]这个世界其实处在一个箱子之中[p]而且他还说月光消失[n]不是龙造成的[p]怎么可能嘛[p]不然，来打倒恶龙的勇者[n]怎么会出现呢，对吧？",
+    "stage": 1
   },
   {
     "file": "bar_str.c",
@@ -4807,8 +4908,7 @@
     "label": "message130",
     "id": "130",
     "text": "‥あ、そうそう[n]私のカードあげてないわよね？[n]はい、どうぞ",
-    "translation": "‥啊，对了对了[n]我还没给过你名片吧？[n]来，请收下",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "bar_str.c",
@@ -4857,15 +4957,14 @@
     "label": "message137",
     "id": "137",
     "text": "…あらあら、[n]あんたも勇者さんの[n]お仲間かい？[p]あの人ったら[n]いきなりタンスを[n]調べはじめてねぇ[p]…あたしのランジェリー[n]持ってっちゃうんだよ[p]…まあ、悪いドラゴンを[n]倒してくれるっていう話だから[n]少しは大目にみてやらないとねぇ",
-    "translation": "…哎呀呀，[n]你也是勇者大人的同伴吗？[p]那位先生[n]怎么突然就开始[n]翻我的衣柜呢…[p]连我的贴身衣物[n]都拿走了[p]…不过嘛，听说你们会去讨伐恶龙[n]这点小事我也不好太计较啦"
+    "translation": ""
   },
   {
     "file": "loft_str.c",
     "label": "message00",
     "id": "0",
     "text": "なに？",
-    "translation": "怎么了？",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "loft_str.c",
@@ -4900,7 +4999,7 @@
     "label": "message05",
     "id": "5",
     "text": "昔はよくタオの散歩に来てたわよ[p]けど…散歩させるのも[n]年寄りにはキツイわよね[p]やたらタオって[n]ピッピするし…",
-    "translation": "以前她经常带多奥来散步的哦[p]不过…带狗散步[n]对老年人来说也挺吃力的吧[p]而且多奥总是[n]随地便便…"
+    "translation": ""
   },
   {
     "file": "loft_str.c",
@@ -4921,7 +5020,7 @@
     "label": "message08",
     "id": "8",
     "text": "大臣さん？[p]働き者よねぇ[p]彼がつれづれ新聞を書いてるの[n]あなたも読むといいわ[p]最近の話題はなんといっても[n]勇者の装備とレベルアップ！[p]悪いモンスターを[n]バッサバッサとなぎ倒し！！[n]極悪ドラゴンぶちたおせ～っ！[p]‥‥あら[p]‥私とした事が[n]ちょっと興奮しちゃったわね",
-    "translation": "大臣先生？[p]他是个勤快人呢[p]他最近在写闲趣新闻，[n]你也可以去读读看呀[p]最近的话题不管怎么说当然是[n]勇者的装备和等级提升啦！[p]把那些坏怪物[n]嘁哩喀嚓全部砍倒！！[n]把极恶之龙揍飞吧～！[p]‥‥哎呀[p]‥我怎么这么失态，[n]稍微有点太兴奋了呢"
+    "translation": ""
   },
   {
     "file": "loft_str.c",
@@ -4942,40 +5041,35 @@
     "label": "message11",
     "id": "11",
     "text": "私はお花が大好きなの",
-    "translation": "我最喜欢花了",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "loft_str.c",
     "label": "message12",
     "id": "12",
     "text": "あら‥[y]！？[p] ‥じゃないわよねぇ[n]だって[y]は[n]死んじゃったんだもんね‥[p]あ～驚いた",
-    "translation": "哎呀‥[y]！？[p] ‥不可能是他呢[n]因为[y][n]早就已经走了‥[p]呼～真是吓我一跳",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "loft_str.c",
     "label": "message13",
     "id": "13",
     "text": "私、フローラというの。[p]公園で、花屋をやってるのよ",
-    "translation": "我叫做芙萝拉。[p]在公园那边经营着一家花店哦。",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "loft_str.c",
     "label": "message14",
     "id": "14",
     "text": "私はお花が大好きなの",
-    "translation": "我最喜欢花了",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "loft_str.c",
     "label": "message15",
     "id": "15",
     "text": "‥あ、そうそう[n]私のカードあげてないわよね？[n]はい、どうぞ",
-    "translation": "‥啊，对了对了[n]我还没给过你名片吧？[n]来，请收下",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "loft_str.c",
@@ -5010,8 +5104,7 @@
     "label": "message02",
     "id": "2",
     "text": "なに？",
-    "translation": "怎么了？",
-    "stage": 1
+    "translation": "什么事？"
   },
   {
     "file": "hana_str.c",
@@ -5536,224 +5629,196 @@
     "label": "message00",
     "id": "0",
     "text": "ほほうサンライズパールか？[p]ワンダが指輪をなくしたと[n]あわてていたぞ[n]持っていってやりな",
-    "translation": "嚯嚯，是旭日珍珠吗？[p]旺达正为丢了戒指[n]急得团团转呢[n]你给她送去吧",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message01",
     "id": "1",
     "text": "最近、道で拾った石‥[p]ワシにも分からぬ[n]この不可思議な文様‥[p]文字のようでもあり[n]絵のようでもある‥[p]しかし意味不明[n]そして価値不明[p]オマエはどう思う？",
-    "translation": "最近在路边捡了块石头‥[p]连我也看不明白[n]这匪夷所思的纹样…[p]说它是字吧[n]又像画‥[p]可既看不懂意思[n]也估不出价值[p]你小子怎么看？",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message02",
     "id": "2",
     "text": "こんちくしょう",
-    "translation": "这混账东西",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message03",
     "id": "3",
     "text": "おや？[n]めずらしい奴が来おったわい[n]服だけとは　おそれいった",
-    "translation": "哦呀？来了位稀客啊[n]怎么只穿了件衣服　没带上身子[n]还真是让人吃惊",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message04",
     "id": "4",
     "text": "ワシはキュリオ[n]ここでよろず屋をしとる",
-    "translation": "我叫柯里奥[n]在这儿开杂货铺的",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message05",
     "id": "5",
     "text": "買い取りもやっとるからな[n]もし売りたい物があれば‥",
-    "translation": "收购的买卖也做[n]要是有想出手的东西‥",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message06",
     "id": "6",
     "text": "ワシにそのアイテムを[n]見せればよい[n]値段は見てから決めてやる",
-    "translation": "把那玩意儿[n]给我瞧瞧就行[n]价钱嘛，看了再定",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message07",
     "id": "7",
     "text": "おやおや[n]コドモがこんな時間まで[n]起きてていいのかい？",
-    "translation": "哦呀[n]小孩子家的[n]这个点不睡能行吗？",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message08",
     "id": "8",
     "text": "うちの店は[n]夜はちょっと変わったモンを[n]売ってんのさ",
-    "translation": "我们家这店[n]晚上卖的[n]可有点特别啊",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message09",
     "id": "9",
     "text": "さてワシゃ寝るぞ[n]また明日な",
-    "translation": "好了，我先睡了[n]明天再见吧",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message10",
     "id": "10",
     "text": "ほう[n]どれどれ‥",
-    "translation": "嚯[n]我来瞧瞧‥",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message11",
     "id": "11",
     "text": "[ig]か‥[n][v]ネカでどうだ？",
-    "translation": "是[ig]啊‥[n][v]才贝，怎么样？",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message12",
     "id": "12",
     "text": "そうかい[n]じゃあまたな",
-    "translation": "这样啊[n]那回见",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message13",
     "id": "13",
     "text": "これはおまえさんが[n]もっておくべきだな[n]ウチではいらん",
-    "translation": "这东西嘛[n]你小子自己留着吧[n]我这儿用不着",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message14",
     "id": "14",
     "text": "[ig]を売りました[p]いま[v]ネカ持っています",
-    "translation": "卖掉了[ig][p]现在持有[v]才贝",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message15",
     "id": "15",
     "text": "売る",
-    "translation": "卖掉",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message16",
     "id": "16",
     "text": "やめる",
-    "translation": "算了",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message17",
     "id": "17",
     "text": "おう[n]ゆっくり見ていきな",
-    "translation": "噢[n]随便看，慢慢挑",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message18",
     "id": "18",
     "text": "[ig]だな？[n][v]ネカもらうぞ",
-    "translation": "是[ig]吧？[n]收你[v]才贝",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message19",
     "id": "19",
     "text": "まいど",
-    "translation": "承蒙惠顾",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message20",
     "id": "20",
     "text": "おい[n]金が足りないぞ",
-    "translation": "喂[n]钱不够啊",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message21",
     "id": "21",
     "text": "またな",
-    "translation": "再会",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message22",
     "id": "22",
     "text": "買う",
-    "translation": "买下",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message23",
     "id": "23",
     "text": "やめる",
-    "translation": "算了",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message24",
     "id": "24",
     "text": "な、なんじゃオマエ[n]もう来てたのか？[n]早い時間からご苦労なこった",
-    "translation": "什、什么啊你小子[n]这么早就已经来了？[n]真是辛苦你了",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message25",
     "id": "25",
     "text": "おう[p]ちょいと今夜の掘り出し物[n][v]ネカとちと高い[p]買うかい？",
-    "translation": "噢[p]今晚刚淘到的好东西[n][v]才贝，有点小贵[p]买不买？",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message26",
     "id": "26",
     "text": "おう[p]ちょいと今夜の掘り出し物[n][v]ネカとちと高い[p]買うかい？",
-    "translation": "噢[p]今晚刚淘到的好东西[n][v]才贝，有点小贵[p]买不买？",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message27",
     "id": "27",
     "text": "おう[p]ちょいと今夜の掘り出し物[n][v]ネカとちと高い[p]買うかい？",
-    "translation": "噢[p]今晚刚淘到的好东西[n][v]才贝，有点小贵[p]买不买？",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
@@ -5774,32 +5839,28 @@
     "label": "message30",
     "id": "30",
     "text": "そりゃ残念[n]買う気があるなら[n]またこいよ",
-    "translation": "那太遗憾了[n]要是有心买[n]改天再来吧",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message31",
     "id": "31",
     "text": "掘り出し物とは[n]石のことよ[p]石は石でも[n]そんじょそこらの石でなし[p]奇妙な文様に[n]奇妙な文字[p]謎が謎呼ぶ奇妙な石板[p]よし！[n]オマエに売った！[p]受け取れい！",
-    "translation": "说的挖出来的宝贝啊[n]就是石头啦[p]说是石头[n]可又不是寻常石头[p]奇异的纹样[n]古怪的文字[p]身上藏着无数谜团的古怪石板[p]好！[n]卖给你小子了！[p]接好咯！",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message32",
     "id": "32",
     "text": "おおう？[p]それではネカが足りないな",
-    "translation": "哦？[p]那这样才贝可不够啊",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "kot_str.c",
     "label": "message33",
     "id": "33",
     "text": "‥‥人の足元みる[n]悪ガキめ",
-    "translation": "‥‥专瞅人脚底下的钱[n]你这小坏蛋",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "fnc_shop_pan.c",
@@ -5862,7 +5923,8 @@
     "label": "message06",
     "id": "6",
     "text": "ええ[n]毎週山びこの日には[n]お酒を飲みに行きます",
-    "translation": "是的[n]每周的山响之日[n]我都会去喝两杯"
+    "translation": "是的[n]每周的山响之日[n]我都会去喝两杯",
+    "stage": 1
   },
   {
     "file": "pan_str.c",
@@ -6107,7 +6169,8 @@
     "label": "message41",
     "id": "41",
     "text": "うまそうだな[n]ここのパンはよ",
-    "translation": "这家的面包[n]闻起来可真香啊"
+    "translation": "这家的面包[n]闻起来可真香啊",
+    "stage": 1
   },
   {
     "file": "pan_str.c",
@@ -6303,7 +6366,7 @@
     "label": "message69",
     "id": "69",
     "text": "ありがとう",
-    "translation": "谢谢惠顾"
+    "translation": "谢谢"
   },
   {
     "file": "pan_str.c",
@@ -6520,91 +6583,104 @@
     "label": "message01",
     "id": "1",
     "text": "この前、あの人[n]僕の寝室に入ろうとするんです[n]もう、慌てて慌てて‥",
-    "translation": "之前就是那个人[n]还试图进入我的卧室[n]而且还是慌慌张张的‥"
+    "translation": "之前就是那个人[n]还试图进入我的卧室[n]而且还是慌慌张张的‥",
+    "stage": 1
   },
   {
     "file": "bars_str.c",
     "label": "message02",
     "id": "2",
     "text": "つれづれ新聞の雑談コーナーは[n]王様が書いてるんですよね[p]でも、あれって[n]本当の話かな～[p]あなたはもう読みました？",
-    "translation": "闲趣新闻的杂谈专栏[n]是国王陛下写的对吧[p]不过，上面写的[n]是真的吗～[p]您读过了么？"
+    "translation": "闲趣新闻的杂谈专栏[n]是国王陛下写的对吧[p]不过，上面写的[n]是真的吗～[p]您读过了么？",
+    "stage": 1
   },
   {
     "file": "bars_str.c",
     "label": "message03",
     "id": "3",
     "text": "つれづれ新聞の一面って[n]大臣さんが作ってるんでしょ？[p]なかなか興味ぶかい[n]情報がのってますよね[p]もう読みました？[p]勇者は順調に[n]冒険してるそうです[p]レベルアップした勇者は[n]雷の魔法を憶えたという話！[p]すごいですよねぇ！[p]月の光を食べた悪い竜を[n]倒しに行くなんて！[p]勇敢ですよねぇ～！",
-    "translation": "闲趣新闻的头版头条[n]都是大臣制作的吧？[p]上面刊登的情报真是相当有趣呢[p]您读过了吗？[p]听说勇者大人冒险很顺利[p]升级后的勇者[n]据说学会了雷电魔法！[p]真厉害啊！[p]居然要去打倒[n]吞噬月光的恶龙！[p]真勇敢啊～！"
+    "translation": "闲趣新闻的头版头条[n]都是大臣制作的吧？[p]上面刊登的情报真是相当有趣呢[p]您读过了吗？[p]听说勇者大人冒险很顺利[p]升级后的勇者[n]据说学会了雷电魔法！[p]真厉害啊！[p]居然要去打倒[n]吞噬月光的恶龙！[p]真勇敢啊～！",
+    "stage": 1
   },
   {
     "file": "bars_str.c",
     "label": "message04",
     "id": "4",
     "text": "フレッドさんですか？[n]あまり知りません[n]町にも出て来ないですし‥",
-    "translation": "您说弗雷德先生吗？[n]我不太了解[n]他也不怎么来镇上‥"
+    "translation": "您说弗雷德先生吗？[n]我不太了解[n]他也不怎么来镇上‥",
+    "stage": 1
   },
   {
     "file": "bars_str.c",
     "label": "message05",
     "id": "5",
     "text": "ぼ、僕は好きなタイプですよ[p]僕のこと[n]かばってくれますし‥",
-    "translation": "我、我是挺喜欢她的哦[p]毕竟每次都是她为我挺身而出‥"
+    "translation": "我、我是挺喜欢她的哦[p]毕竟每次都是她为我挺身而出‥",
+    "stage": 1
   },
   {
     "file": "bars_str.c",
     "label": "message06",
     "id": "6",
     "text": "ええ[n]毎週山びこの日には[n]お酒を飲みに行きます",
-    "translation": "是的[n]每周的山响之日[n]我都会去喝两杯"
+    "translation": "是的[n]每周的山响之日[n]我都会去喝两杯",
+    "stage": 1
   },
   {
     "file": "bars_str.c",
     "label": "message07",
     "id": "7",
     "text": "昔、ケンカしましてね‥[p]僕に嫁さんもらえって[n]しつこいんです[p]それでつい[n]言いあっちゃって‥[p]最近は一緒に[n]飲まなくなりました‥",
-    "translation": "之前和他吵过架‥[p]他总是满嘴胡话[n]说着让我赶紧找个媳妇[p]所以就不由得吵起来了‥[p]最近已经[n]不怎么一起喝酒了‥"
+    "translation": "之前和他吵过架‥[p]他总是满嘴胡话[n]说着让我赶紧找个媳妇[p]所以就不由得吵起来了‥[p]最近已经[n]不怎么一起喝酒了‥",
+    "stage": 1
   },
   {
     "file": "bars_str.c",
     "label": "message08",
     "id": "8",
     "text": "はい、僕もそれ持ってますよ[n]友達の印なんです[p]恐い人です[p]いやな人です[p]すぐ怒るし‥[p]すぐ説教するし‥[p]‥けど、友達なんです",
-    "translation": "是的，我也有那个哦[n]那是朋友的证明[p]他有时很可怕[p]有时很讨厌[p]又动不动就生气‥[p]说教味重的要死‥[p]‥不过，我们还是朋友"
+    "translation": "是的，我也有那个哦[n]那是朋友的证明[p]他有时很可怕[p]有时很讨厌[p]又动不动就生气‥[p]说教味重的要死‥[p]‥不过，我们还是朋友",
+    "stage": 1
   },
   {
     "file": "bars_str.c",
     "label": "message09",
     "id": "9",
     "text": "おもちゃですか？[p]へ～",
-    "translation": "是玩具吗？[p]这样啊～"
+    "translation": "是玩具吗？[p]这样啊～",
+    "stage": 1
   },
   {
     "file": "bars_str.c",
     "label": "message10",
     "id": "10",
     "text": "昔はよくパンを買いに[n]町まで出て来ていたのですが‥[n]最近は見ませんねぇ[p]‥孫も死んじゃったし[n]‥とても、可哀相な人ですよね",
-    "translation": "她以前经常为了买面包[n]而来到镇上‥[n]最近都没见到了呢[p]‥孙子也去世了[n]‥真是个可怜人啊"
+    "translation": "她以前经常为了买面包[n]而来到镇上‥[n]最近都没见到了呢[p]‥孙子也去世了[n]‥真是个可怜人啊",
+    "stage": 1
   },
   {
     "file": "bars_str.c",
     "label": "message11",
     "id": "11",
     "text": "ああ、あの変人博士ですか‥[p]あの人が言うには[n]この世界は箱の中に[n]あるそうです[p]しかも、月の光が消えたのも[n]竜のせいじゃないって言うんです[p]そんなはずありませんよね[p]だって、勇者が悪い竜を[n]倒してくれるんでしょ？",
-    "translation": "啊，那个怪人博士吗‥[p]听那个人说[n]这个世界其实处在一个箱子之中[p]而且他还说月光消失[n]不是龙造成的[p]怎么可能嘛[p]不然，来打倒恶龙的勇者[n]怎么会出现呢，对吧？"
+    "translation": "啊，那个怪人博士吗‥[p]听那个人说[n]这个世界其实处在一个箱子之中[p]而且他还说月光消失[n]不是龙造成的[p]怎么可能嘛[p]不然，来打倒恶龙的勇者[n]怎么会出现呢，对吧？",
+    "stage": 1
   },
   {
     "file": "bars_str.c",
     "label": "message12",
     "id": "12",
     "text": "早めにおめしあがり下さい",
-    "translation": "请趁热食用"
+    "translation": "请趁热食用",
+    "stage": 1
   },
   {
     "file": "bars_str.c",
     "label": "message13",
     "id": "13",
     "text": "おや、[y]！？[p]‥‥じゃないですよね[p][y]と[n]同じ服を着ているから[n]間違えちゃいましたよ[p]あ～驚いた[p]ここらじゃ見ない顔ですね‥[n]旅のかたですか？[p]僕はパン屋の[n]ベイカーといいます[p]これからちょっと[n]お酒をたしなみに‥‥",
-    "translation": "哎呀，是[y]！？[p]‥‥不对[p]看您穿着和[y][n]一样的衣服[n]不小心认错人了[p]啊～吓死我了[p]这一带没见过您呢‥[n]是旅行的人吗？[p]我是面包店的[n]贝卡[p]我每天都会烤面包[n]请一定来尝尝哦"
+    "translation": "哎呀，是[y]！？[p]‥‥不对[p]看您穿着和[y][n]一样的衣服[n]不小心认错人了[p]啊～吓死我了[p]这一带没见过您呢‥[n]是旅行的人吗？[p]我是面包店的[n]贝卡[p]我每天都会烤面包[n]请一定来尝尝哦",
+    "stage": 1
   },
   {
     "file": "bars_str.c",
@@ -6618,8 +6694,7 @@
     "label": "message15",
     "id": "15",
     "text": "なに？",
-    "translation": "怎么了？",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "bars_str.c",
@@ -6654,8 +6729,7 @@
     "label": "message20",
     "id": "20",
     "text": "昔はよくタオの散歩に来てたわよ[p]けど…散歩させるのも[n]年寄りにはキツイわよね[p]やたらタオって[n]ピッピするし…",
-    "translation": "以前她经常带多奥来散步的哦[p]不过…带狗散步[n]对老年人来说也挺吃力的吧[p]而且多奥总是[n]随地便便…",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "bars_str.c",
@@ -6676,8 +6750,7 @@
     "label": "message23",
     "id": "23",
     "text": "大臣さん？[p]働き者よねぇ[p]彼がつれづれ新聞を書いてるの[n]あなたも読むといいわ[p]最近の話題はなんといっても[n]勇者の装備とレベルアップ！[p]悪いモンスターを[n]バッサバッサとなぎ倒し！！[n]極悪ドラゴンぶちたおせ～っ！[p]‥‥あら[p]‥私とした事が[n]ちょっと興奮しちゃったわね",
-    "translation": "大臣先生？[p]他是个勤快人呢[p]他最近在写闲趣新闻，[n]你也可以去读读看呀[p]最近的话题不管怎么说当然是[n]勇者的装备和等级提升啦！[p]把那些坏怪物[n]嘁哩喀嚓全部砍倒！！[n]把极恶之龙揍飞吧～！[p]‥‥哎呀[p]‥我怎么这么失态，[n]稍微有点太兴奋了呢",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "bars_str.c",
@@ -6747,8 +6820,7 @@
     "label": "message33",
     "id": "33",
     "text": "あら‥[y]！？[p] ‥じゃないわよねぇ[n]だって[y]は[n]死んじゃったんだもんね‥[p]あ～驚いた",
-    "translation": "哎呀‥[y]！？[p] ‥不可能是他呢[n]因为[y][n]早就已经走了‥[p]呼～真是吓我一跳",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "bars_str.c",
@@ -7021,8 +7093,7 @@
     "label": "message72",
     "id": "72",
     "text": "‥あ、そうそう[n]私のカードあげてないわよね？[n]はい、どうぞ",
-    "translation": "‥啊，对了对了[n]我还没给过你名片吧？[n]来，请收下",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "bars_str.c",
@@ -7078,8 +7149,7 @@
     "label": "message00",
     "id": "0",
     "text": "なに？",
-    "translation": "怎么了？",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
@@ -7114,8 +7184,7 @@
     "label": "message05",
     "id": "5",
     "text": "昔はよくタオの散歩に来てたわよ[p]けど…散歩させるのも[n]年寄りにはキツイわよね[p]やたらタオって[n]ピッピするし…",
-    "translation": "以前她经常带多奥来散步的哦[p]不过…带狗散步[n]对老年人来说也挺吃力的吧[p]而且多奥总是[n]随地便便…",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
@@ -7136,8 +7205,7 @@
     "label": "message08",
     "id": "8",
     "text": "大臣さん？[p]働き者よねぇ[p]彼がつれづれ新聞を書いてるの[n]あなたも読むといいわ[p]最近の話題はなんといっても[n]勇者の装備とレベルアップ！[p]悪いモンスターを[n]バッサバッサとなぎ倒し！！[n]極悪ドラゴンぶちたおせ～っ！[p]‥‥あら[p]‥私とした事が[n]ちょっと興奮しちゃったわね",
-    "translation": "大臣先生？[p]他是个勤快人呢[p]他最近在写闲趣新闻，[n]你也可以去读读看呀[p]最近的话题不管怎么说当然是[n]勇者的装备和等级提升啦！[p]把那些坏怪物[n]嘁哩喀嚓全部砍倒！！[n]把极恶之龙揍飞吧～！[p]‥‥哎呀[p]‥我怎么这么失态，[n]稍微有点太兴奋了呢",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
@@ -7158,8 +7226,7 @@
     "label": "message11",
     "id": "11",
     "text": "あら‥[y]！？[p] ‥じゃないわよねぇ[n]だって[y]は[n]死んじゃったんだもんね‥[p]あ～驚いた",
-    "translation": "哎呀‥[y]！？[p] ‥不可能是他呢[n]因为[y][n]早就已经走了‥[p]呼～真是吓我一跳",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
@@ -7208,7 +7275,8 @@
     "label": "message18",
     "id": "18",
     "text": "イビリーの相棒だろ？[n]あまり町にゃ出てこねえ",
-    "translation": "是伊比利的搭档吧？[n]不怎么来镇上"
+    "translation": "是伊比利的搭档吧？[n]不怎么来镇上",
+    "stage": 1
   },
   {
     "file": "fnsi_str.c",
@@ -7243,42 +7311,48 @@
     "label": "message23",
     "id": "23",
     "text": "ああ、あのガキか！[n]ガキはどいつもこいつも[n]気に食わねえな",
-    "translation": "哦，是那个小鬼啊！[n]不管是哪个小鬼[n]都让人看不顺眼啊"
+    "translation": "哦，是那个小鬼啊！[n]不管是哪个小鬼[n]都让人看不顺眼啊",
+    "stage": 1
   },
   {
     "file": "fnsi_str.c",
     "label": "message24",
     "id": "24",
     "text": "町外れのバアさんだろ？[p]昔は孫と一緒に[n]暮らしてたけどよぉ‥[p]色々あってな‥[p]可哀相だから[n]本当の事、話してやれんのよ",
-    "translation": "这个是镇外的老太婆吧？[p]以前是跟孙子[n]一起生活的‥[p]发生了各种事啊‥[p]太可怜了[n]实在没法把真相告诉她啊"
+    "translation": "这个是镇外的老太婆吧？[p]以前是跟孙子[n]一起生活的‥[p]发生了各种事啊‥[p]太可怜了[n]实在没法把真相告诉她啊",
+    "stage": 1
   },
   {
     "file": "fnsi_str.c",
     "label": "message25",
     "id": "25",
     "text": "ベイカーって奴はよぉ[n]どうもウジウジしていけねぇな",
-    "translation": "贝卡这家伙，我告诉你[n]整天都是磨磨唧唧的，简直受不了"
+    "translation": "贝卡这家伙，我告诉你[n]整天都是磨磨唧唧的，简直受不了",
+    "stage": 1
   },
   {
     "file": "fnsi_str.c",
     "label": "message26",
     "id": "26",
     "text": "俺は食パンの方が好きだぜ[n]何か違いを感じるしな[p]‥うまさが胃の中から[n]語りかけてくるって味だな[p]すげぇうまい",
-    "translation": "老子还是更喜欢吐司[n]反正就是感觉要好一些[p]‥那种好吃[n]就是你直接从胃里能感觉到的[p]真是绝了"
+    "translation": "老子还是更喜欢吐司[n]反正就是感觉要好一些[p]‥那种好吃[n]就是你直接从胃里能感觉到的[p]真是绝了",
+    "stage": 1
   },
   {
     "file": "fnsi_str.c",
     "label": "message27",
     "id": "27",
     "text": "あの頭でっかちの事か？[p]なかなか面白いこと[n]言う奴でよぉ[p]あいつに言わせりゃ[n]空に天井があるんだとよ[p]この世界が[n]閉じられた箱の中だって[n]わめき散らしてたぜ",
-    "translation": "说那个大脑袋吗？[p]那家伙说话反正挺有意思的[p]按他说的话[n]这天空还加了个天花板盖了[p]还整天嚷嚷着什么来着[n]说什么，这个世界[n]是在个封闭的箱子里之类的"
+    "translation": "说那个大脑袋吗？[p]那家伙说话反正挺有意思的[p]按他说的话[n]这天空还加了个天花板盖了[p]还整天嚷嚷着什么来着[n]说什么，这个世界[n]是在个封闭的箱子里之类的",
+    "stage": 1
   },
   {
     "file": "fnsi_str.c",
     "label": "message28",
     "id": "28",
     "text": "なんだそりゃ？[p]どれどれ[n]ちょっと見せてみろ‥",
-    "translation": "那是什么？[p]来[n]给我看看‥"
+    "translation": "那是什么？[p]来[n]给我看看‥",
+    "stage": 1
   },
   {
     "file": "fnsi_str.c",
@@ -7292,7 +7366,8 @@
     "label": "message30",
     "id": "30",
     "text": "なんだそりゃ？[n]ちょっと見せてみな‥",
-    "translation": "那是什么？[n]给我看看‥"
+    "translation": "那是什么？[n]给我看看‥",
+    "stage": 1
   },
   {
     "file": "fnsi_str.c",
@@ -7404,7 +7479,8 @@
     "label": "message46",
     "id": "46",
     "text": "いけすかねえ奴じゃ",
-    "translation": "真让人火大"
+    "translation": "真让人火大",
+    "stage": 1
   },
   {
     "file": "fnsi_str.c",
@@ -7607,91 +7683,104 @@
     "label": "message75",
     "id": "75",
     "text": "この前、あの人[n]僕の寝室に入ろうとするんです[n]もう、慌てて慌てて‥",
-    "translation": "之前就是那个人[n]还试图进入我的卧室[n]而且还是慌慌张张的‥"
+    "translation": "之前就是那个人[n]还试图进入我的卧室[n]而且还是慌慌张张的‥",
+    "stage": 1
   },
   {
     "file": "fnsi_str.c",
     "label": "message76",
     "id": "76",
     "text": "つれづれ新聞の雑談コーナーは[n]王様が書いてるんですよね[p]でも、あれって[n]本当の話かな～[p]あなたはもう読みました？",
-    "translation": "闲趣新闻的杂谈专栏[n]是国王陛下写的对吧[p]不过，上面写的[n]是真的吗～[p]您读过了么？"
+    "translation": "闲趣新闻的杂谈专栏[n]是国王陛下写的对吧[p]不过，上面写的[n]是真的吗～[p]您读过了么？",
+    "stage": 1
   },
   {
     "file": "fnsi_str.c",
     "label": "message77",
     "id": "77",
     "text": "つれづれ新聞の一面って[n]大臣さんが作ってるんでしょ？[p]なかなか興味ぶかい[n]情報がのってますよね[p]もう読みました？[p]勇者は順調に[n]冒険してるそうです[p]レベルアップした勇者は[n]雷の魔法を憶えたという話！[p]すごいですよねぇ！[p]月の光を食べた悪い竜を[n]倒しに行くなんて！[p]勇敢ですよねぇ～！",
-    "translation": "闲趣新闻的头版头条[n]都是大臣制作的吧？[p]上面刊登的情报真是相当有趣呢[p]您读过了吗？[p]听说勇者大人冒险很顺利[p]升级后的勇者[n]据说学会了雷电魔法！[p]真厉害啊！[p]居然要去打倒[n]吞噬月光的恶龙！[p]真勇敢啊～！"
+    "translation": "闲趣新闻的头版头条[n]都是大臣制作的吧？[p]上面刊登的情报真是相当有趣呢[p]您读过了吗？[p]听说勇者大人冒险很顺利[p]升级后的勇者[n]据说学会了雷电魔法！[p]真厉害啊！[p]居然要去打倒[n]吞噬月光的恶龙！[p]真勇敢啊～！",
+    "stage": 1
   },
   {
     "file": "fnsi_str.c",
     "label": "message78",
     "id": "78",
     "text": "フレッドさんですか？[n]あまり知りません[n]町にも出て来ないですし‥",
-    "translation": "您说弗雷德先生吗？[n]我不太了解[n]他也不怎么来镇上‥"
+    "translation": "您说弗雷德先生吗？[n]我不太了解[n]他也不怎么来镇上‥",
+    "stage": 1
   },
   {
     "file": "fnsi_str.c",
     "label": "message79",
     "id": "79",
     "text": "ぼ、僕は好きなタイプですよ[p]僕のこと[n]かばってくれますし‥",
-    "translation": "我、我是挺喜欢她的哦[p]毕竟每次都是她为我挺身而出‥"
+    "translation": "我、我是挺喜欢她的哦[p]毕竟每次都是她为我挺身而出‥",
+    "stage": 1
   },
   {
     "file": "fnsi_str.c",
     "label": "message80",
     "id": "80",
     "text": "ええ[n]毎週山びこの日には[n]お酒を飲みに行きます",
-    "translation": "是的[n]每周的山响之日[n]我都会去喝两杯"
+    "translation": "是的[n]每周的山响之日[n]我都会去喝两杯",
+    "stage": 1
   },
   {
     "file": "fnsi_str.c",
     "label": "message81",
     "id": "81",
     "text": "昔、ケンカしましてね‥[p]僕に嫁さんもらえって[n]しつこいんです[p]それでつい[n]言いあっちゃって‥[p]最近は一緒に[n]飲まなくなりました‥",
-    "translation": "之前和他吵过架‥[p]他总是满嘴胡话[n]说着让我赶紧找个媳妇[p]所以就不由得吵起来了‥[p]最近已经[n]不怎么一起喝酒了‥"
+    "translation": "之前和他吵过架‥[p]他总是满嘴胡话[n]说着让我赶紧找个媳妇[p]所以就不由得吵起来了‥[p]最近已经[n]不怎么一起喝酒了‥",
+    "stage": 1
   },
   {
     "file": "fnsi_str.c",
     "label": "message82",
     "id": "82",
     "text": "はい、僕もそれ持ってますよ[n]友達の印なんです[p]恐い人です[p]いやな人です[p]すぐ怒るし‥[p]すぐ説教するし‥[p]‥けど、友達なんです",
-    "translation": "是的，我也有那个哦[n]那是朋友的证明[p]他有时很可怕[p]有时很讨厌[p]又动不动就生气‥[p]说教味重的要死‥[p]‥不过，我们还是朋友"
+    "translation": "是的，我也有那个哦[n]那是朋友的证明[p]他有时很可怕[p]有时很讨厌[p]又动不动就生气‥[p]说教味重的要死‥[p]‥不过，我们还是朋友",
+    "stage": 1
   },
   {
     "file": "fnsi_str.c",
     "label": "message83",
     "id": "83",
     "text": "おもちゃですか？[p]へ～",
-    "translation": "是玩具吗？[p]这样啊～"
+    "translation": "是玩具吗？[p]这样啊～",
+    "stage": 1
   },
   {
     "file": "fnsi_str.c",
     "label": "message84",
     "id": "84",
     "text": "昔はよくパンを買いに[n]町まで出て来ていたのですが‥[n]最近は見ませんねぇ[p]‥孫も死んじゃったし[n]‥とても可哀相な人ですよね",
-    "translation": "她以前经常为了买面包[n]而来到镇上‥[n]最近都没见到了呢[p]‥孙子也去世了[n]‥真是个可怜人啊"
+    "translation": "她以前经常为了买面包[n]而来到镇上‥[n]最近都没见到了呢[p]‥孙子也去世了[n]‥真是个可怜人啊",
+    "stage": 1
   },
   {
     "file": "fnsi_str.c",
     "label": "message85",
     "id": "85",
     "text": "ああ、あの変人博士ですか‥[p]あの人が言うには[n]この世界は箱の中に[n]あるそうです[p]しかも、月の光が消えたのも[n]竜のせいじゃないって言うんです[p]そんなはずありませんよね[p]だって、勇者が悪い竜を[n]倒してくれるんでしょ？",
-    "translation": "啊，那个怪人博士吗‥[p]听那个人说[n]这个世界其实处在一个箱子之中[p]而且他还说月光消失[n]不是龙造成的[p]怎么可能嘛[p]不然，来打倒恶龙的勇者[n]怎么会出现呢，对吧？"
+    "translation": "啊，那个怪人博士吗‥[p]听那个人说[n]这个世界其实处在一个箱子之中[p]而且他还说月光消失[n]不是龙造成的[p]怎么可能嘛[p]不然，来打倒恶龙的勇者[n]怎么会出现呢，对吧？",
+    "stage": 1
   },
   {
     "file": "fnsi_str.c",
     "label": "message86",
     "id": "86",
     "text": "早めにおめしあがり下さい",
-    "translation": "请趁热食用"
+    "translation": "请趁热食用",
+    "stage": 1
   },
   {
     "file": "fnsi_str.c",
     "label": "message87",
     "id": "87",
     "text": "おや[y]！？[p]‥‥じゃないですよね[p][y]と[n]同じ服を着ているから[n]間違えちゃいましたよ[p]あ～驚いた[p]ここらじゃ見ない顔ですね‥[n]旅のかたですか？[p]僕はパン屋の[n]ベイカーといいます[p]毎日焼いてるので[n]食べに来てくださいね",
-    "translation": "哎呀，是[y]！？[p]‥‥不对[p]看您穿着和[y][n]一样的衣服[n]不小心认错人了[p]啊～吓死我了[p]这一带没见过您呢‥[n]是旅行的人吗？[p]我是面包店的[n]贝卡[p]我每天都会烤面包[n]请一定来尝尝哦"
+    "translation": "哎呀，是[y]！？[p]‥‥不对[p]看您穿着和[y][n]一样的衣服[n]不小心认错人了[p]啊～吓死我了[p]这一带没见过您呢‥[n]是旅行的人吗？[p]我是面包店的[n]贝卡[p]我每天都会烤面包[n]请一定来尝尝哦",
+    "stage": 1
   },
   {
     "file": "fnsi_str.c",
@@ -8160,7 +8249,7 @@
     "label": "message154",
     "id": "154",
     "text": "お年寄りには[n]親切にしてあげなあかんよ",
-    "translation": "对老人家[n]记得要和和气气的啊"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
@@ -8608,91 +8697,103 @@
     "label": "message01",
     "id": "1",
     "text": "この前、あの人[n]僕の寝室に入ろうとするんです[n]もう、慌てて慌てて‥",
-    "translation": "之前就是那个人[n]还试图进入我的卧室[n]而且还是慌慌张张的‥"
+    "translation": "之前就是那个人[n]还试图进入我的卧室[n]而且还是慌慌张张的‥",
+    "stage": 1
   },
   {
     "file": "shop_str.c",
     "label": "message02",
     "id": "2",
     "text": "つれづれ新聞の雑談コーナーは[n]王様が書いてるんですよね[p]でも、あれって[n]本当の話かな～[p]あなたはもう読みました？",
-    "translation": "闲趣新闻的杂谈专栏[n]是国王陛下写的对吧[p]不过，上面写的[n]是真的吗～[p]您读过了么？"
+    "translation": "闲趣新闻的杂谈专栏[n]是国王陛下写的对吧[p]不过，上面写的[n]是真的吗～[p]您读过了么？",
+    "stage": 1
   },
   {
     "file": "shop_str.c",
     "label": "message03",
     "id": "3",
     "text": "つれづれ新聞の一面って[n]大臣さんが作ってるんでしょ？[p]なかなか興味ぶかい[n]情報がのってますよね[p]もう読みました？[p]勇者は順調に[n]冒険してるそうです[p]レベルアップした勇者は[n]雷の魔法を憶えたという話！[p]すごいですよねぇ！[p]月の光を食べた悪い竜を[n]倒しに行くなんて！[p]勇敢ですよねぇ～！",
-    "translation": "闲趣新闻的头版头条[n]都是大臣制作的吧？[p]上面刊登的情报真是相当有趣呢[p]您读过了吗？[p]听说勇者大人冒险很顺利[p]升级后的勇者[n]据说学会了雷电魔法！[p]真厉害啊！[p]居然要去打倒[n]吞噬月光的恶龙！[p]真勇敢啊～！"
+    "translation": "闲趣新闻的头版头条[n]都是大臣制作的吧？[p]上面刊登的情报真是相当有趣呢[p]您读过了吗？[p]听说勇者大人冒险很顺利[p]升级后的勇者[n]据说学会了雷电魔法！[p]真厉害啊！[p]居然要去打倒[n]吞噬月光的恶龙！[p]真勇敢啊～！",
+    "stage": 1
   },
   {
     "file": "shop_str.c",
     "label": "message04",
     "id": "4",
     "text": "フレッドさんですか？[n]あまり知りません[n]町にも出て来ないですし‥",
-    "translation": "您说弗雷德先生吗？[n]我不太了解[n]他也不怎么来镇上‥"
+    "translation": "您说弗雷德先生吗？[n]我不太了解[n]他也不怎么来镇上‥",
+    "stage": 1
   },
   {
     "file": "shop_str.c",
     "label": "message05",
     "id": "5",
     "text": "ぼ、僕は好きなタイプですよ[p]僕のこと[n]かばってくれますし‥",
-    "translation": "我、我是挺喜欢她的哦[p]毕竟每次都是她为我挺身而出‥"
+    "translation": "我、我是挺喜欢她的哦[p]毕竟每次都是她为我挺身而出‥",
+    "stage": 1
   },
   {
     "file": "shop_str.c",
     "label": "message06",
     "id": "6",
     "text": "ええ[n]毎週山びこの日には[n]お酒を飲みに行きます",
-    "translation": "是的[n]每周的山响之日[n]我都会去喝两杯"
+    "translation": "是的[n]每周的山响之日[n]我都会去喝两杯",
+    "stage": 1
   },
   {
     "file": "shop_str.c",
     "label": "message07",
     "id": "7",
     "text": "昔、ケンカしましてね‥[p]僕に嫁さんもらえって[n]しつこいんです[p]それでつい[n]言いあっちゃって‥[p]最近は一緒に[n]飲まなくなりました‥",
-    "translation": "之前和他吵过架‥[p]他总是满嘴胡话[n]说着让我赶紧找个媳妇[p]所以就不由得吵起来了‥[p]最近已经[n]不怎么一起喝酒了‥"
+    "translation": "之前和他吵过架‥[p]他总是满嘴胡话[n]说着让我赶紧找个媳妇[p]所以就不由得吵起来了‥[p]最近已经[n]不怎么一起喝酒了‥",
+    "stage": 1
   },
   {
     "file": "shop_str.c",
     "label": "message08",
     "id": "8",
     "text": "はい、僕もそれ持ってますよ[n]友達の印なんです[p]恐い人です[p]いやな人です[p]すぐ怒るし‥[p]すぐ説教するし‥[p]‥けど、友達なんです",
-    "translation": "是的，我也有那个哦[n]那是朋友的证明[p]他有时很可怕[p]有时很讨厌[p]又动不动就生气‥[p]说教味重的要死‥[p]‥不过，我们还是朋友"
+    "translation": "是的，我也有那个哦[n]那是朋友的证明[p]他有时很可怕[p]有时很讨厌[p]又动不动就生气‥[p]说教味重的要死‥[p]‥不过，我们还是朋友",
+    "stage": 1
   },
   {
     "file": "shop_str.c",
     "label": "message09",
     "id": "9",
     "text": "おもちゃですか？[p]へ～",
-    "translation": "是玩具吗？[p]这样啊～"
+    "translation": "是玩具吗？[p]这样啊～",
+    "stage": 1
   },
   {
     "file": "shop_str.c",
     "label": "message10",
     "id": "10",
     "text": "昔はよくパンを買いに[n]町まで出て来ていたのですが‥[n]最近は見ませんねぇ[p]‥孫も死んじゃったし[n]‥とても可哀相な人ですよね",
-    "translation": "她以前经常为了买面包[n]而来到镇上‥[n]最近都没见到了呢[p]‥孙子也去世了[n]‥真是个可怜人啊"
+    "translation": "她以前经常为了买面包[n]而来到镇上‥[n]最近都没见到了呢[p]‥孙子也去世了[n]‥真是个可怜人啊",
+    "stage": 1
   },
   {
     "file": "shop_str.c",
     "label": "message11",
     "id": "11",
     "text": "ああ、あの変人博士ですか‥[p]あの人が言うには[n]この世界は箱の中に[n]あるそうです[p]しかも、月の光が消えたのも[n]竜のせいじゃないって言うんです[p]そんなはずありませんよね[p]だって、勇者が悪い竜を[n]倒してくれるんでしょ？",
-    "translation": "啊，那个怪人博士吗‥[p]听那个人说[n]这个世界其实处在一个箱子之中[p]而且他还说月光消失[n]不是龙造成的[p]怎么可能嘛[p]不然，来打倒恶龙的勇者[n]怎么会出现呢，对吧？"
+    "translation": "啊，那个怪人博士吗‥[p]听那个人说[n]这个世界其实处在一个箱子之中[p]而且他还说月光消失[n]不是龙造成的[p]怎么可能嘛[p]不然，来打倒恶龙的勇者[n]怎么会出现呢，对吧？",
+    "stage": 1
   },
   {
     "file": "shop_str.c",
     "label": "message12",
     "id": "12",
     "text": "早めにおめしあがり下さい",
-    "translation": "请趁热食用"
+    "translation": "请趁热食用",
+    "stage": 1
   },
   {
     "file": "shop_str.c",
     "label": "message13",
     "id": "13",
     "text": "開いてますよ。どうぞ",
-    "translation": "门是开着的。请进"
+    "translation": "门是开着的。请进。"
   },
   {
     "file": "shop_str.c",
@@ -8706,7 +8807,8 @@
     "label": "message15",
     "id": "15",
     "text": "おや、[y]！？[p]‥‥じゃないですよね[p][y]と[n]同じ服を着ているから[n]間違えちゃいましたよ[p]あ～驚いた[p]ここらじゃ見ない顔ですね‥[n]旅のかたですか？[p]僕はパン屋の[n]ベイカーといいます[p]毎日焼いてるので[n]食べに来てくださいね",
-    "translation": "哎呀，是[y]！？[p]‥‥不对[p]看您穿着和[y][n]一样的衣服[n]不小心认错人了[p]啊～吓死我了[p]这一带没见过您呢‥[n]是旅行的人吗？[p]我是面包店的[n]贝卡[p]我每天都会烤面包[n]请一定来尝尝哦"
+    "translation": "哎呀，是[y]！？[p]‥‥不对[p]看您穿着和[y][n]一样的衣服[n]不小心认错人了[p]啊～吓死我了[p]这一带没见过您呢‥[n]是旅行的人吗？[p]我是面包店的[n]贝卡[p]我每天都会烤面包[n]请一定来尝尝哦",
+    "stage": 1
   },
   {
     "file": "shop_str.c",
@@ -8762,7 +8864,8 @@
     "label": "message23",
     "id": "23",
     "text": "この町の酒好き？[p]酒はイビリーが[n]強いんじゃねぇの",
-    "translation": "这镇上的酒鬼？[p]喝酒的话[n]还是伊比利比较厉害吧"
+    "translation": "这镇上的酒鬼？[p]喝酒的话[n]还是伊比利比较厉害吧",
+    "stage": 1
   },
   {
     "file": "shop_str.c",
@@ -8783,42 +8886,48 @@
     "label": "message26",
     "id": "26",
     "text": "ああ、あのガキか！[n]ガキはどいつもこいつも[n]気に食わねえな",
-    "translation": "哦，是那个小鬼啊！[n]不管是哪个小鬼[n]都让人看不顺眼啊"
+    "translation": "哦，是那个小鬼啊！[n]不管是哪个小鬼[n]都让人看不顺眼啊",
+    "stage": 1
   },
   {
     "file": "shop_str.c",
     "label": "message27",
     "id": "27",
     "text": "町外れのバアさんだろ？[p]昔は孫と一緒に[n]暮らしてたけどよぉ‥[p]色々あってな‥[p]可哀相だから[n]本当の事、話してやれんのよ",
-    "translation": "这个是镇外的老太婆吧？[p]以前是跟孙子[n]一起生活的‥[p]发生了各种事啊‥[p]太可怜了[n]实在没法把真相告诉她啊"
+    "translation": "这个是镇外的老太婆吧？[p]以前是跟孙子[n]一起生活的‥[p]发生了各种事啊‥[p]太可怜了[n]实在没法把真相告诉她啊",
+    "stage": 1
   },
   {
     "file": "shop_str.c",
     "label": "message28",
     "id": "28",
     "text": "ベイカーって奴はよぉ[n]どうもウジウジしていけねぇな",
-    "translation": "贝卡这家伙，我告诉你[n]整天都是磨磨唧唧的，简直受不了"
+    "translation": "贝卡这家伙，我告诉你[n]整天都是磨磨唧唧的，简直受不了",
+    "stage": 1
   },
   {
     "file": "shop_str.c",
     "label": "message29",
     "id": "29",
     "text": "俺は食パンの方が好きだぜ[n]何か違いを感じるしな[p]‥うまさが胃の中から[n]語りかけてくるって味だな[p]すげぇうまい",
-    "translation": "老子还是更喜欢吐司[n]反正就是感觉要好一些[p]‥那种好吃[n]就是你直接从胃里能感觉到的[p]真是绝了"
+    "translation": "老子还是更喜欢吐司[n]反正就是感觉要好一些[p]‥那种好吃[n]就是你直接从胃里能感觉到的[p]真是绝了",
+    "stage": 1
   },
   {
     "file": "shop_str.c",
     "label": "message30",
     "id": "30",
     "text": "あの頭でっかちの事か？[p]なかなか面白いこと[n]言う奴でよぉ[p]あいつに言わせりゃ[n]空に天井があるんだとよ[p]この世界が[n]閉じられた箱の中だって[n]わめき散らしてたぜ",
-    "translation": "说那个大脑袋吗？[p]那家伙说话反正挺有意思的[p]按他说的话[n]这天空还加了个天花板盖了[p]还整天嚷嚷着什么来着[n]说什么，这个世界[n]是在个封闭的箱子里之类的"
+    "translation": "说那个大脑袋吗？[p]那家伙说话反正挺有意思的[p]按他说的话[n]这天空还加了个天花板盖了[p]还整天嚷嚷着什么来着[n]说什么，这个世界[n]是在个封闭的箱子里之类的",
+    "stage": 1
   },
   {
     "file": "shop_str.c",
     "label": "message31",
     "id": "31",
     "text": "なんだそりゃ？[p]どれどれ[n]ちょっと見せてみろ‥",
-    "translation": "那是什么？[p]来[n]给我看看‥"
+    "translation": "那是什么？[p]来[n]给我看看‥",
+    "stage": 1
   },
   {
     "file": "shop_str.c",
@@ -8832,7 +8941,8 @@
     "label": "message33",
     "id": "33",
     "text": "なんだそりゃ？[n]ちょっと見せてみな‥",
-    "translation": "那是什么？[n]给我看看‥"
+    "translation": "那是什么？[n]给我看看‥",
+    "stage": 1
   },
   {
     "file": "shop_str.c",
@@ -8888,7 +8998,8 @@
     "label": "message41",
     "id": "41",
     "text": "いけすかねえ奴じゃ",
-    "translation": "真让人火大"
+    "translation": "真让人火大",
+    "stage": 1
   },
   {
     "file": "shop_str.c",
@@ -8972,8 +9083,7 @@
     "label": "message53",
     "id": "53",
     "text": "なに？",
-    "translation": "怎么了？",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "shop_str.c",
@@ -9008,8 +9118,7 @@
     "label": "message58",
     "id": "58",
     "text": "昔はよくタオの散歩に来てたわよ[p]けど…散歩させるのも[n]年寄りにはキツイわよね[p]やたらタオって[n]ピッピするし…",
-    "translation": "以前她经常带多奥来散步的哦[p]不过…带狗散步[n]对老年人来说也挺吃力的吧[p]而且多奥总是[n]随地便便…",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "shop_str.c",
@@ -9030,8 +9139,7 @@
     "label": "message61",
     "id": "61",
     "text": "大臣さん？[p]働き者よねぇ[p]彼がつれづれ新聞を書いてるの[n]あなたも読むといいわ[p]最近の話題はなんといっても[n]勇者の装備とレベルアップ！[p]悪いモンスターを[n]バッサバッサとなぎ倒し！！[n]極悪ドラゴンぶちたおせ～っ！[p]‥‥あら[p]‥私とした事が[n]ちょっと興奮しちゃったわね",
-    "translation": "大臣先生？[p]他是个勤快人呢[p]他最近在写闲趣新闻，[n]你也可以去读读看呀[p]最近的话题不管怎么说当然是[n]勇者的装备和等级提升啦！[p]把那些坏怪物[n]嘁哩喀嚓全部砍倒！！[n]把极恶之龙揍飞吧～！[p]‥‥哎呀[p]‥我怎么这么失态，[n]稍微有点太兴奋了呢",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "shop_str.c",
@@ -9108,8 +9216,7 @@
     "label": "message72",
     "id": "72",
     "text": "‥あ、そうそう[n]私のカードあげてないわよね？[n]はい、どうぞ",
-    "translation": "‥啊，对了对了[n]我还没给过你名片吧？[n]来，请收下",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "shop_str.c",
@@ -12672,16 +12779,14 @@
     "label": "message46",
     "id": "46",
     "text": "そうそう[n]そうやって使うんじゃ[p]なかなか物分かりの[n]よい奴じゃな[p]どのカードでも、[n]どんなアイテムでも[n]同じ要領じゃよ[p]町に出てわしの評判を[n]聞いてみてはどうじゃ？",
-    "translation": "对对[n]就是这么用的[p]看来你的悟性还挺不错的[p]不管是哪张卡，[n]还是什么道具，[n]方法都是一样的[p]要不用这个，去镇上[n]打听打听我的名声如何？",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
     "label": "message47",
     "id": "47",
     "text": "…むむむ[n]それは、ちっとばかし[n]難しい質問じゃな…[p]他の質問なら[n]答えられるんじゃが…",
-    "translation": "…唔唔唔[n]这个嘛，稍微[n]有点难住老夫了…[p]要不换个别的问题[n]说不定老夫倒能答上…",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_ekkn_str.c",
@@ -22369,16 +22474,14 @@
     "label": "message48",
     "id": "48",
     "text": "そうそう[n]そうやって使うんじゃ[p]なかなか物分かりの[n]よい奴じゃな[p]どのカードでも、[n]どんなアイテムでも[n]同じ要領じゃよ[p]町に出てわしの評判を[n]聞いてみてはどうじゃ？",
-    "translation": "对对[n]就是这么用的[p]看来你的悟性还挺不错的[p]不管是哪张卡，[n]还是什么道具，[n]方法都是一样的[p]要不用这个，去镇上[n]打听打听我的名声如何？",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message49",
     "id": "49",
     "text": "…むむむ[n]それは、ちっとばかし[n]難しい質問じゃな…[p]他の質問なら[n]答えられるんじゃが…",
-    "translation": "…唔唔唔[n]这个嘛，稍微[n]有点难住老夫了…[p]要不换个别的问题[n]说不定老夫倒能答上…",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
@@ -22406,7 +22509,7 @@
     "label": "message53",
     "id": "53",
     "text": "大臣ってば[n]自分の計画ばっかし[n]進めるんじゃ[p]ズルイと思わんか？[p]ちっともわしの提案[n]聞いてくれんの",
-    "translation": "大臣老是光顾着[n]推行自己的计划[p]不觉得这样有点狡猾吗？[p]平时老夫的建议[n]他压根听不进去"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
@@ -22434,8 +22537,7 @@
     "label": "message57",
     "id": "57",
     "text": "孫の[y]が[n]事故で死んでしまったそうじゃ‥[n]悲しい話じゃ‥",
-    "translation": "听说她的孙子[y][n]出了事故去世了‥[n]真是令人悲伤啊‥",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
@@ -22463,16 +22565,14 @@
     "label": "message61",
     "id": "61",
     "text": "うまそうじゃな‥‥",
-    "translation": "看着真香啊‥‥",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message62",
     "id": "62",
     "text": "うまそうじゃな‥‥",
-    "translation": "看着真香啊‥‥",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
@@ -22514,16 +22614,14 @@
     "label": "message68",
     "id": "68",
     "text": "なるほど‥[n]カードをもらいましたか‥[n]王様も物好きですな[p]‥王家のカードは[n]名誉市民の印でもあります[p]これであなたも[n]この町の名誉市民[p]まあ、あまり[n]ハメをはずさぬよう[n]お気をつけて",
-    "translation": "原来如此‥[n]您得到卡片了吗‥[n]陛下还真是兴致盎然[p]‥王室的卡片[n]也是荣誉市民的象征[p]这样一来您也是[n]这座城镇的荣誉市民了[p]不过，还请[n]不要太过得意忘形[n]请多加注意",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message69",
     "id": "69",
     "text": "…おっと、それでは[n]わたくしも[n]一枚…[p]わたくしが[n]この国の政治をとりしきって[n]おります大臣です[p]どうぞおみしりおきを",
-    "translation": "…这么说来，那么[n]我也奉上一张吧…[p]鄙人正是[n]掌管这个国家政务的大臣[p]很荣幸与你相识",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
@@ -22558,7 +22656,7 @@
     "label": "message74",
     "id": "74",
     "text": "はい、わたくし[n]世の為、人の為[n]一生懸命、働いております",
-    "translation": "是的，在下一直在[n]为世间、为百姓[n]尽心竭力，鞠躬尽瘁"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
@@ -22579,16 +22677,14 @@
     "label": "message77",
     "id": "77",
     "text": "‥‥すぐにワタシの部屋から[n]本を持ち出すのです[p]いつも叱っているのですが[n]きりがないんですよ",
-    "translation": "‥‥他老是从我的房间[n]把给书拿出去[p]不知道提醒多少次了[n]但就是改不了",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message78",
     "id": "78",
     "text": "はて‥どなたでしょうか？",
-    "translation": "嗯‥这是哪位？",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
@@ -22602,32 +22698,28 @@
     "label": "message80",
     "id": "80",
     "text": "この国の民は働き者です[n]すばらしいことです",
-    "translation": "这个国家的子民都很勤劳[n]这是好事",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message81",
     "id": "81",
     "text": "この国の民は働き者です[n]すばらしいことです",
-    "translation": "这个国家的子民都很勤劳[n]这是好事",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message82",
     "id": "82",
     "text": "この国の民は働き者です[n]すばらしいことです",
-    "translation": "这个国家的子民都很勤劳[n]这是好事",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message83",
     "id": "83",
     "text": "この国の民は働き者です[n]すばらしいことです",
-    "translation": "这个国家的子民都很勤劳[n]这是好事",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
@@ -36655,16 +36747,14 @@
     "label": "message47",
     "id": "47",
     "text": "そうそう[n]そうやって使うんじゃ[p]なかなか物分かりの[n]よい奴じゃな[p]どのカードでも、[n]どんなアイテムでも[n]同じ要領じゃよ[p]町に出てわしの評判を[n]聞いてみてはどうじゃ？",
-    "translation": "对对[n]就是这么用的[p]看来你的悟性还挺不错的[p]不管是哪张卡，[n]还是什么道具，[n]方法都是一样的[p]要不用这个，去镇上[n]打听打听我的名声如何？",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message48",
     "id": "48",
     "text": "…むむむ[n]それは、ちっとばかし[n]難しい質問じゃな…[p]他の質問なら[n]答えられるんじゃが…",
-    "translation": "…唔唔唔[n]这个嘛，稍微[n]有点难住老夫了…[p]要不换个别的问题[n]说不定老夫倒能答上…",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str.c",
@@ -36692,8 +36782,7 @@
     "label": "message52",
     "id": "52",
     "text": "大臣ってば[n]自分の計画ばっかし[n]進めるんじゃ[p]ズルイと思わんか？[p]ちっともわしの提案[n]聞いてくれんの",
-    "translation": "大臣老是光顾着[n]推行自己的计划[p]不觉得这样有点狡猾吗？[p]平时老夫的建议[n]他压根听不进去",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str.c",
@@ -36721,8 +36810,7 @@
     "label": "message56",
     "id": "56",
     "text": "孫の[m]が[n]事故で死んでしまったそうじゃ‥[n]悲しい話じゃ‥",
-    "translation": "听说她的孙子[m][n]出了事故去世了‥[n]真是令人悲伤啊‥",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str.c",
@@ -36750,16 +36838,14 @@
     "label": "message60",
     "id": "60",
     "text": "うまそうじゃな‥‥",
-    "translation": "看着真香啊‥‥",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message61",
     "id": "61",
     "text": "うまそうじゃな‥‥",
-    "translation": "看着真香啊‥‥",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str.c",
@@ -36794,8 +36880,7 @@
     "label": "message66",
     "id": "66",
     "text": "なるほど‥[n]カードをもらいましたか‥[n]王様も物好きですな[p]‥王家のカードは[n]名誉市民の印でもあります[p]これであなたも[n]この町の名誉市民[p]まあ、あまり[n]ハメをはずさぬよう[n]お気をつけて",
-    "translation": "原来如此‥[n]您得到卡片了吗‥[n]陛下还真是兴致盎然[p]‥王室的卡片[n]也是荣誉市民的象征[p]这样一来您也是[n]这座城镇的荣誉市民了[p]不过，还请[n]不要太过得意忘形[n]请多加注意",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str.c",
@@ -36837,8 +36922,7 @@
     "label": "message72",
     "id": "72",
     "text": "はい、わたくし[n]世の為、人の為[n]一生懸命、働いております",
-    "translation": "是的，在下一直在[n]为世间、为百姓[n]尽心竭力，鞠躬尽瘁",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str.c",
@@ -36859,16 +36943,14 @@
     "label": "message75",
     "id": "75",
     "text": "‥‥すぐにワタシの部屋から[n]本を持ち出すのです[p]いつも叱っているのですが[n]きりがないんですよ",
-    "translation": "‥‥他老是从我的房间[n]把给书拿出去[p]不知道提醒多少次了[n]但就是改不了",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message76",
     "id": "76",
     "text": "はて‥どなたでしょうか？",
-    "translation": "嗯‥这是哪位？",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str.c",
@@ -36882,32 +36964,28 @@
     "label": "message78",
     "id": "78",
     "text": "この国の民は働き者です[n]すばらしいことです",
-    "translation": "这个国家的子民都很勤劳[n]这是好事",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message79",
     "id": "79",
     "text": "この国の民は働き者です[n]すばらしいことです",
-    "translation": "这个国家的子民都很勤劳[n]这是好事",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message80",
     "id": "80",
     "text": "この国の民は働き者です[n]すばらしいことです",
-    "translation": "这个国家的子民都很勤劳[n]这是好事",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str.c",
     "label": "message81",
     "id": "81",
     "text": "この国の民は働き者です[n]すばらしいことです",
-    "translation": "这个国家的子民都很勤劳[n]这是好事",
-    "stage": 1
+    "translation": ""
   },
   {
     "file": "s10_str.c",
@@ -40470,21 +40548,21 @@
     "label": "item_name",
     "id": "26",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "itemdata.c",
     "label": "item_name",
     "id": "27",
     "text": "釣りざお",
-    "translation": "钓鱼竿"
+    "translation": ""
   },
   {
     "file": "itemdata.c",
     "label": "item_name",
     "id": "28",
     "text": "釣りのえさ",
-    "translation": "鱼饵"
+    "translation": ""
   },
   {
     "file": "itemdata.c",
@@ -40652,7 +40730,7 @@
     "label": "item_name",
     "id": "52",
     "text": "タオの好物",
-    "translation": "多奥喜欢的玩具"
+    "translation": ""
   },
   {
     "file": "itemdata.c",
