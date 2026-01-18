@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "file": "love_str.c",
     "label": "message00",
@@ -25,7 +25,7 @@
     "label": "message03",
     "id": "3",
     "text": "ワンダの指輪を[n]見つけてあげたのね",
-    "translation": "找到了[n]旺达的戒指"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -186,7 +186,7 @@
     "label": "message26",
     "id": "26",
     "text": "虹マシーン作動成功",
-    "translation": "成功启动彩虹发生器"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -207,14 +207,14 @@
     "label": "message29",
     "id": "29",
     "text": "フェミのお説教を聞きました",
-    "translation": "听取费米的说教"
+    "translation": ""
   },
   {
     "file": "love_str.c",
     "label": "message30",
     "id": "30",
     "text": "モミのお説教を聞きました",
-    "translation": "听取莫米的抗议"
+    "translation": ""
   },
   {
     "file": "love_str.c",
@@ -1061,7 +1061,7 @@
     "label": "zukan50",
     "id": "49",
     "text": "【マッカーさん】[n]チェーンスモーカーで、紫煙に敏感なＧＨＱあがりの元帥気取り。",
-    "translation": "【马克阿瑟】[n]烟不离手的老烟民，对紫色烟雾敏感，前ＧＨＱ军官，还爱摆元帅的派头。"
+    "translation": "【马克阿瑟】[n]烟不离手的老烟民，对紫色烟雾敏感，前ＧＨＱ军官还爱摆元帅派头的家伙。"
   },
   {
     "file": "monster.c",
@@ -3448,7 +3448,7 @@
     "label": "message41",
     "id": "41",
     "text": "勇者[y][n]ついにラストダンジョンを発見す[p][L]なんとラスダンの入り口は[n][L]狂人博士シュタインヘイガーの[n][L]実験プラントだった！？[p][L]勇者は現在最後のバトルに向けて[n][L]ＨＰを回復しているもよう",
-    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口，[n][L]竟是疯狂博士施泰因黑格[n][L]的实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战恢复着ＨＰ"
+    "translation": ""
   },
   {
     "file": "ana_str.c",
@@ -3889,126 +3889,126 @@
     "label": "message00",
     "id": "0",
     "text": "おお‥[n]とってきてくれたのかい。[n]うれしいねェ。",
-    "translation": "哦‥[n]你帮我拿来了啊。[n]不错不错。"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message01",
     "id": "1",
     "text": "ああ‥[p]これはアタシが[n]昔パン屋の近くでなくした[n]指輪じゃないか。",
-    "translation": "啊‥[p]这不是我[n]以前在面包店附近[n]弄丢的戒指吗。"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message02",
     "id": "2",
     "text": "あんたが持ってても[n]しょうがないよ。[n]アタシんだからね。そうだろ。",
-    "translation": "不过你拿着它[n]也没什么用吧。[n]毕竟东西该物归原主。对吧。"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message03",
     "id": "3",
     "text": "‥もう未練はないよ[n]フローレンスに返しておくれ",
-    "translation": "‥我已经没什么留恋了[n]把它还给佛罗伦斯吧"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message04",
     "id": "4",
     "text": "じゃあお礼に[n]あたしのお気に入りの[n]ＭＤをあげようかねぇ[p]気が向いた時に聞いておくれ",
-    "translation": "那作为谢礼[n]这里就把我最喜欢的[n]ＭＤ送给你吧[p]有空的时候记得听听"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message05",
     "id": "5",
     "text": "月の光を食べてしまった悪い竜を[n]倒しに行くんだってねぇ‥[p]なんなら私のブロマイドも[n]上げようか？",
-    "translation": "听说那人是要去打倒[n]吞噬了月光的恶龙‥[p]话说，我手头这个闪卡[n]你要不要？"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message06",
     "id": "6",
     "text": "なんだい、それは？",
-    "translation": "那是什么东西？"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message07",
     "id": "7",
     "text": "王様について知りたいのかい？[p]そういう事は[n]お城の人に聞くと[n]いいかもしれないねぇ[p]飲んでる時は口が軽くなるから[n]色々聞いてみるといいよ",
-    "translation": "想了解国王的事？[p]这种事[n]问问城堡里的人[n]或许更不错[p]他们喝醉时嘴就松了[n]那时再试试打听些事情吧"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message08",
     "id": "8",
     "text": "大臣について知りたいのかい？[p]そういう事は[n]お城の人に聞くと[n]いいかもしれないねぇ[p]飲んでる時は口が軽くなるから[n]色々聞いてみるといいよ",
-    "translation": "想了解大臣的事？[p]这种事[n]问问城堡里的人[n]或许更不错[p]他们喝醉时嘴就松了[n]那时再试试打听些事情吧"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message09",
     "id": "9",
     "text": "イビリーかい？[n]ここにはよく来るよ[p]ちかごろは[n]三日月の日に来てたねぇ",
-    "translation": "伊比利吗？[n]是这里的常客啊[p]最近的话[n]他都是新月之日来的"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message10",
     "id": "10",
     "text": "フレッドって人は[n]朝が弱いらしいね[p]私も朝は弱いんだよ[p]だいたい朝おきない人ってのは[n]夜に何かやってるもんさ",
-    "translation": "弗雷德那家伙[n]好像早上就是起不来[p]我也一样，早上不行[p]一般来说早上起不来的人[n]都是在晚上有搞什么名堂"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message11",
     "id": "11",
     "text": "かわいそうにねぇ[n]今は一人で暮らしてるみたいだよ[n]ばあさん一人じゃ心配だねぇ‥",
-    "translation": "真是可怜呢[n]她现在好像一个人生活[n]老奶奶一个人真让人担心啊‥"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message12",
     "id": "12",
     "text": "ははははは[n]あんたも[n]もらったのかい？[p]きっと、気に入られたんだ[p]悪ぶってるけど[n]純情な人なんだよ",
-    "translation": "哈哈哈哈[n]你也收到了吗？[p]他肯定是看上你了[p]虽然装得很凶[n]但其实他还挺纯情的"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message13",
     "id": "13",
     "text": "あの娘も恋をする年頃さ‥[n]好きな人の一人や二人[n]いるだろうねぇ‥",
-    "translation": "那丫头也到了谈恋爱的年纪了‥[n]喜欢的人有一个两个[n]也不奇怪吧‥"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message14",
     "id": "14",
     "text": "おいしそうなパンだねぇ[p]ベイカーは[n]毎週山びこの日に[n]飲みにくるよ‥[p]いつも泥酔いになって[n]帰るんだよ‥[p]戸締まり忘れてるん[n]じゃないのかねぇ[p]あたしゃ心配で心配で‥",
-    "translation": "看起来很好吃的面包啊[p]贝卡的话[n]每周山响之日[n]都会来喝酒‥[p]每次都是喝得烂醉[n]才回去‥[p]就怕他是不是[n]会忘了锁门啊[p]这件事我也老是担心‥"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message15",
     "id": "15",
     "text": "おいしそうなパンだねぇ[p]ベイカーは[n]毎週山びこの日に[n]飲みにくるよ‥[p]いつも泥酔いになって[n]帰るんだよ‥[p]戸締まり忘れてるん[n]じゃないのかねぇ[p]あたしゃ心配で心配で‥",
-    "translation": "看起来很好吃的面包啊[p]贝卡的话[n]每周山响之日[n]都会来喝酒‥[p]每次都是喝得烂醉[n]才回去‥[p]就怕他是不是[n]会忘了锁门啊[p]这件事我也老是担心‥"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message16",
     "id": "16",
     "text": "ヘイガー博士かい？[p]知能指数が下がるから[n]酒は飲みたくないんだってさ‥[p]‥‥ああいうことばかり[n]言ってるから[n]皆に嫌われるんだ‥[p]そんな悪い人じゃ[n]ないんだけどねぇ‥",
-    "translation": "黑格博士吗？[p]他说喝酒会降低智商[n]所以不想喝‥[p]‥‥就因为总说那种话[n]所以大家才讨厌他‥[p]其实他也不是[n]什么坏人就是了‥"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message17",
     "id": "17",
     "text": "‥時々は[n]飲みにきておくれ",
-    "translation": "‥偶尔[n]也来喝一杯吧"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
@@ -4043,70 +4043,70 @@
     "label": "message22",
     "id": "22",
     "text": "さて、なに出そうかねェ。",
-    "translation": "好了，要杯什么？"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message23",
     "id": "23",
     "text": "オレンジジュース　　４０ネカ",
-    "translation": "橙汁　　４０才贝"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message24",
     "id": "24",
     "text": "ブラッディーワンダ　９０ネカ",
-    "translation": "血腥旺达　９０才贝"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message25",
     "id": "25",
     "text": "ごちそうさま",
-    "translation": "吃饱喝足了"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message26",
     "id": "26",
     "text": "そうかい。",
-    "translation": "这样啊。"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message27",
     "id": "27",
     "text": "今の坊やの”うでっぷし”じゃあ[n]アタシをひっぱり出すのは[n]無理だろうねェ。",
-    "translation": "就凭你小子现在的“腕力”[n]想把我拽出去[n]怕是不可能吧。"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message28",
     "id": "28",
     "text": "坊や！ああ、それは！",
-    "translation": "哎呀小哥！啊，那个是！"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message29",
     "id": "29",
     "text": "アタシの指輪だよ‥！[n]ああ、うれしいよ！",
-    "translation": "是我的戒指‥！[n]啊啊，真是太高兴了！"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message30",
     "id": "30",
     "text": "それがどうかしたのかい？",
-    "translation": "那东西怎么了？"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message31",
     "id": "31",
     "text": "なんだい[n]金が足りないじゃないか[p]ひやかしなら帰っとくれ",
-    "translation": "搞什么[n]钱都没带够啊[p]要是只看不买就赶紧给我回去"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
@@ -4120,252 +4120,252 @@
     "label": "message33",
     "id": "33",
     "text": "さあ坊や、夜が明けるよ。[n]アタシゃ寝るからね。[n]おやすみ。",
-    "translation": "好啦小子，天要亮了。[n]我要睡了哦。[n]晚安。"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message34",
     "id": "34",
     "text": "あら、来てたのかい。おはよう。",
-    "translation": "哎呀，你已经来了啊。早上好。"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message35",
     "id": "35",
     "text": "ところでアンタ[n]はじめて見る顔だねェ。",
-    "translation": "话说你是？[n]是一张生面孔呢。"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message36",
     "id": "36",
     "text": "顔って言っても[n]なんにもないけどねェ。[n]むこうが透けて見えるよ。",
-    "translation": "但要说是面孔[n]其实好像又什么也没有。[n]都能直接看到对面了。"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message37",
     "id": "37",
     "text": "坊やは初めてだから[n]知らないだろうけどね‥",
-    "translation": "小哥你是第一次来[n]所以不知道吧‥"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message38",
     "id": "38",
     "text": "こう見えてもアタシ[n]若い頃は、そりゃあスマートで[n]ずいぶんチヤホヤされてねェ",
-    "translation": "别看我这样[n]年轻的时候，那可是苗条的很[n]倍受追捧的呢"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message39",
     "id": "39",
     "text": "今はもう、[n]こんなに広がっちゃってねェ[n]ここから出られないんだよ",
-    "translation": "现在已经[n]横着长得这么宽了[n]出都出不去了"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message40",
     "id": "40",
     "text": "これはこれで楽しいけどね。[n]仕事にはさしつかえないし。[n]でも心残りが‥",
-    "translation": "不过这样也有这样的乐趣啦。[n]也不耽误工作。[n]不过就是有件心事‥"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message41",
     "id": "41",
     "text": "昔、パン屋の近くで[n]指輪をなくしてねェ[n]そりゃあきれいな指輪だったよ",
-    "translation": "以前，我在面包店附近[n]弄丢了一枚戒指[n]那可是相当漂亮的戒指"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message42",
     "id": "42",
     "text": "サンライズ・パールでね、[n]朝だけキラッと光るんだよ[n]そりゃあキレイなもんさ",
-    "translation": "是用朝日珍珠做的，[n]只在早晨才会闪闪发光[n]简直美得没边了"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message43",
     "id": "43",
     "text": "あんたもほどほどにしときな",
-    "translation": "还是稍微量力而行点吧"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message44",
     "id": "44",
     "text": "酒は飲んでも[n]飲まれちゃダメだよ",
-    "translation": "酒可以喝[n]但别被酒给喝了啊"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message45",
     "id": "45",
     "text": "飲み過ぎると[n]ベイカーさんみたいに[n]失敗するよ",
-    "translation": "喝过头的话[n]就会像贝卡师傅那样[n]搞砸事情哦"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message46",
     "id": "46",
     "text": "あの人ったら酔っ払って[n]家の鍵をかけ忘れてる[n]時があるそうなんだよ[p]あたしゃ心配で心配で‥",
-    "translation": "听说那个人喝醉了[n]有时会忘了锁家门呢[p]我可是担心得不得了‥"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message47",
     "id": "47",
     "text": "ねぇあんた[n]ちょっと小耳に[n]はさんだんだけどネ",
-    "translation": "我说你呀[n]我稍微听到点[n]关于你的风声哦"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message48",
     "id": "48",
     "text": "フローレンスが[n]戻ったって本当かい？",
-    "translation": "听说佛罗伦斯回来了[n]是真的吗？"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message49",
     "id": "49",
     "text": "そうかい。[n]だったらいいんだ…",
-    "translation": "是吗。[n]那就好…"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message50",
     "id": "50",
     "text": "そうかい…[n]噂は本当だったんだね",
-    "translation": "是吗…[n]看来传闻是真的啊"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message51",
     "id": "51",
     "text": "それなら頼みがあるんだけどさ。",
-    "translation": "那有件事想拜托你。"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message52",
     "id": "52",
     "text": "これをさ",
-    "translation": "把这个"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message53",
     "id": "53",
     "text": "あの人に返しておくれ",
-    "translation": "替我交还给那个人就行"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message54",
     "id": "54",
     "text": "この指輪を返しても[n]私にゃあの人の[n]忘れ形見がいるからね",
-    "translation": "就算还了这枚戒指[n]我这里还揣着[n]对那个人的思念呢"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message55",
     "id": "55",
     "text": "頼んだよ  ",
-    "translation": "拜托你了  "
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message56",
     "id": "56",
     "text": "‥うう‥‥[n]‥‥‥フローレンス‥[n]‥ムニャムニャ‥",
-    "translation": "‥呜呜‥‥[n]‥‥‥佛罗伦斯‥[n]‥吧唧吧唧‥"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message57",
     "id": "57",
     "text": "あら、来てたのかい。おはよう。",
-    "translation": "哎呀，你已经来了啊。早上好。"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message58",
     "id": "58",
     "text": "さあ坊や、夜が明けるよ。[n]アタシゃ寝るからね。[n]おやすみ。",
-    "translation": "好啦小子，天要亮了。[n]我要睡了哦。[n]晚安。"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message59",
     "id": "59",
     "text": "今の坊やの”うでっぷし”じゃあ[n]アタシをひっぱり出すのは[n]無理だろうねェ。",
-    "translation": "就凭你小子现在的“腕力”[n]想把我拽出去[n]怕是不可能吧。"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message60",
     "id": "60",
     "text": "坊や！ああ、それは！",
-    "translation": "哎呀小哥！啊，那个是！"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message61",
     "id": "61",
     "text": "アタシの指輪だよ‥！[n]ああ、うれしいよ！",
-    "translation": "是我的戒指‥！[n]啊啊，真是太高兴了！"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message62",
     "id": "62",
     "text": "それがどうかしたのかい？",
-    "translation": "那东西怎么了？"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message63",
     "id": "63",
     "text": "そうだ思いだした。ニッカとボッカには会ったかい？",
-    "translation": "对了我突然想起来，你见过尼卡和波卡了吗？"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message64",
     "id": "64",
     "text": "うん",
-    "translation": "嗯"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message65",
     "id": "65",
     "text": "いや",
-    "translation": "没有"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message66",
     "id": "66",
     "text": "２人は大工なんだけどね、家を建てたはいいけど、買い手がいないらしいよ",
-    "translation": "那两人是木匠，虽然盖好了房子，但好像正愁没买家呢"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message67",
     "id": "67",
     "text": "家を欲しければ、頼んでみるといい。ワンダから話しを聞いたといえば安くしてくれるよ",
-    "translation": "如果你想要房子，可以去找他们谈谈。只要说是从旺达那里听说的，他们就会给你便宜点的"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message68",
     "id": "68",
     "text": "そうかい。ならいいんだ",
-    "translation": "是吗。那就好"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
@@ -4379,28 +4379,28 @@
     "label": "message70",
     "id": "70",
     "text": "早く悪い竜を倒せるといいわね",
-    "translation": "真希望能早点打倒恶龙呢"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message71",
     "id": "71",
     "text": "酒場に来るお客さんは[n]みんな気のいい人ばかりよ",
-    "translation": "来酒馆的客人[n]大家都是些好心人"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message72",
     "id": "72",
     "text": "この前ガセさんに[n]お風呂に入ると気持ちいいわよ[n]って声をかけたの…[p]でも、凄い勢いで逃げちゃった…[p]おかしいわよね",
-    "translation": "之前我跟伽世先生说[n]去泡个澡会很舒服哦～[p]结果他嗖的一下[n]就逃走了…[p]真奇怪呀"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message73",
     "id": "73",
     "text": "ノージくんはこの国に[n]勉強しに来たって言うけど[p]子供は遊ぶのが[n]勉強みたいなものよね",
-    "translation": "虽然诺奇君说他是来这个国家[n]学习的[p]但对孩子来说[n]玩耍不就是学习嘛"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
@@ -4414,14 +4414,14 @@
     "label": "message75",
     "id": "75",
     "text": "王様？[p]のんびりしてて[n]いい人よねぇ",
-    "translation": "国王大人？[p]感觉他一直悠哉悠哉的[n]是个好人呀"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message76",
     "id": "76",
     "text": "ヘイガー博士の事？[p]変な事ばっか言うから[n]みんなに嫌われてるわよ[p]しかも、月の光が消えたのは[n]竜のせいじゃないって言うのよ！[p]そんなはずないわよね～[p]だって、勇者が悪い竜を[n]倒してくれるんでしょ？",
-    "translation": "你是说黑格博士吗？[p]因为他老是说些奇怪的话，[n]大家都不喜欢他呢[p]而且，他居然说月光消失[n]不是因为那条龙！[p]怎么可能会那样嘛～[p]毕竟，勇者会把坏龙[n]打倒给我们看的，对吧？"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
@@ -4435,14 +4435,14 @@
     "label": "message78",
     "id": "78",
     "text": "え？私に？",
-    "translation": "哎？给我的？"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message79",
     "id": "79",
     "text": "これ、ほんと？[p]へ～[p]そっか～[p]うふふ[p]じゃあ、私のお返事も[n]彼に渡してくれる？",
-    "translation": "这个，是真的吗？[p]诶～[p]是这样啊～[p]呵呵[p]那么，能请你也把我的回信[n]交给他吗？"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
@@ -4456,21 +4456,21 @@
     "label": "message81",
     "id": "81",
     "text": "私、フローラというの[p]公園で、花屋をやってるのよ",
-    "translation": "我叫做芙萝拉[p]在公园那边经营着一家花店哦"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message82",
     "id": "82",
     "text": "太らないようにしないとね",
-    "translation": "最近得注意点不要再发胖了"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message83",
     "id": "83",
     "text": "なんだい、それ？",
-    "translation": "那是什么？"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
@@ -4554,21 +4554,21 @@
     "label": "message95",
     "id": "95",
     "text": "うちのパンですね‥それ‥",
-    "translation": "这个‥是我们家的面包吧‥"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message96",
     "id": "96",
     "text": "おいしいなー。ここのお酒は。",
-    "translation": "这里的酒。真是好喝啊ー。"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message97",
     "id": "97",
     "text": "ところで‥[n]パンは食べてくれました？",
-    "translation": "话说回来‥[n]面包吃了吗？"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
@@ -4589,189 +4589,189 @@
     "label": "message100",
     "id": "100",
     "text": "‥そうですか[p]‥けどまあ、どちらにしても[n]メデタイ！メデタイ！[p]ママ！[n]メデタイから[n]もう一杯ください！",
-    "translation": "‥是吗[p]‥不过嘛，不管怎样[n]可喜可贺！可喜可贺！[p]妈妈桑！[n]可喜可贺[n]再来一杯！"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message101",
     "id": "101",
     "text": "やめときな[n]それ以上飲んだら身体を壊すよ",
-    "translation": "适可而止吧[n]再喝下去身体会搞坏的"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message102",
     "id": "102",
     "text": "そんなこと言わないで[n]もう少し・・・",
-    "translation": "别那么说嘛[n]再喝一点点・・・"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message103",
     "id": "103",
     "text": "ところで[n]あんたとこのパン・・・",
-    "translation": "话说[n]你家的面包・・・"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message104",
     "id": "104",
     "text": "時々アルコールの味がするねぇ‥[p]二日酔いで作ってるせい[n]じゃないのかい？",
-    "translation": "偶尔会有股酒精味呢‥[p]该不会是宿醉之后[n]跑去做的吧？"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message105",
     "id": "105",
     "text": "え！　いや・・その・・",
-    "translation": "呃！　不・・那个・・"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message106",
     "id": "106",
     "text": "ま、好きにおし[n]パンが食えなくても[n]世の中、困りゃしないさ",
-    "translation": "害，你爱怎样就怎样吧[n]就算一天两天缺席，大家吃不上[n]面包也不是什么要紧事"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message107",
     "id": "107",
     "text": "そ、そのようですね‥",
-    "translation": "说、说的也是呢‥"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message108",
     "id": "108",
     "text": "ほんとに・・[n]飲みっぷりのわりに[n]気が弱いんだから・・",
-    "translation": "真是的・・[n]明明酒量不错[n]胆子却这么小・・"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message109",
     "id": "109",
     "text": "こわいですね、ママは",
-    "translation": "好可怕啊，妈妈桑"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message110",
     "id": "110",
     "text": "私、ベイカーといいます[p]パン屋やってるんですよ",
-    "translation": "我叫贝卡[p]是开面包店的"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message111",
     "id": "111",
     "text": "私ですか‥[p]パン屋ですよ[n]パン屋‥[p]見てわからないんですか‥[p]ウイ～～ッ",
-    "translation": "我吗‥[p]我是开面包店的啊[n]面包店‥[p]看不出来吗‥[p]呜咿～～"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message112",
     "id": "112",
     "text": "なんだ？",
-    "translation": "怎么了？"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message113",
     "id": "113",
     "text": "勇者～勇者～[n]帰らぬ勇者～[p]ウイ～～[p]‥まあ、あいつも可哀相な奴だ[p]幻のドラゴンを探して剣を[n]振り回しているのだからな‥[p]あいつが町を出て[n]どれくらいになるだろうか‥[p]勇者の装備は[n]城に伝わる呪い鎧‥[p]‥あれを着ると戦いに[n]心を奪われてしまうのだ[p]固い鉄の鎧があいつの[n]心を閉ざしてしまうのだ[p]あいつは死ぬまで[n]冒険の旅を続けるだろう[p]絶対に脱ぐことのできない[n]鉄の衣を身につけ‥[p]ウイ～っ[p]‥勇者[y][n]いったい今頃[n]どこをさ迷っているのやら‥‥[p]ウイ～っ",
-    "translation": "勇者～勇者～[n]一去不归的勇者～[p]呜咿～～[p]‥不过，那家伙也挺可怜的[p]为了寻找传说中的恶龙[n]挥舞着剑到处跑‥[p]他离开城镇[n]到底有多久了呢‥[p]勇者的装备[n]是城堡流传下来的诅咒铠甲‥[p]‥穿上那个，心就会被[n]战斗的意志给夺走[p]坚硬的铁甲会把那家伙的[n]心给封锁起来[p]他到死都会[n]继续冒险之旅吧[p]穿着那绝对无法脱下的[n]铁衣‥[p]呜咿～～[p]‥勇者[y][n]现在这会儿[n]到底在什么地方徘徊呢‥‥[p]呜咿～～"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message114",
     "id": "114",
     "text": "城の内部事情については[n]話せん決まりだ[n]ウイ～ッ[p]‥‥‥‥‥[p]愛か‥[p]愛ってなんだろな？[p]王様が鳥を可愛がるのは[n]愛だと思うか‥？[p]もし、鳥が[n]王様に愛されて[n]幸せというならば‥[p]‥‥みな鳥になればいい[n]鳥になって餌をもらえばいいのだ[p]‥今日はちょっと[n]飲みすぎてしまったみたいだ[n]‥よけいな事を話しすぎた[p]酒の席のこぼれ話‥[n]どうか忘れてくれ‥",
-    "translation": "城堡内部的情况[n]按规定是不能说的啊[n]呜咿～[p]‥‥‥‥‥[p]爱吗‥[p]爱是什么呢？[p]国王宠爱鸟儿[n]你觉得那是爱吗‥？[p]如果，鸟儿被国王爱着[n]就叫幸福的话‥[p]‥‥大家都变成鸟就好了[n]变成鸟，得到饲料就好了[p]‥今天好像[n]有点喝过头了[n]‥说了多余的话[p]都是些酒席上的闲话‥[n]请忘了吧‥[n]"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message115",
     "id": "115",
     "text": "城の内部事情については[n]話せん決まりだ‥[n]ウイ～ッ[p]‥ところで最近[n]ずっと考えてる事があるのだが[n]ちょっと聞いてくれないか？[p]ウイ～ッ[p]‥‥‥愛って[p]愛ってなんだろう？[p]私の夢は家族と[n]一緒に暮らす事だ[p]やすらぎのある家庭‥[n]穏やかな太陽の日‥[n]家族で町を散歩する‥[p]私にとって愛とは[n]家族の事なのだ‥[p]けれど私はバツイチのイビリー[p]ウイ～ッ[p]‥愛と家族と平和と安心[p]‥どうだろう？[n]大臣の世直し計画は町の者達を[n]幸せにしているだろうか？[p]どうだ？[n]おまえはどう思う？[p]ウイ～っ[n]ウイ～っ[p]愛ってなんだ‥[p]ウイ～っ",
-    "translation": "城堡内部的情况[n]按规定不能说‥[n]呜咿～～[p]‥不过最近[n]有件事我一直在想[n]能听我说说吗？[p]呜咿～～[p]‥‥‥爱呀[p]爱是什么呢？[p]我的梦想是和家人[n]一起生活[p]安宁的家庭‥[n]风和日丽的日子‥[n]和家人一起在城里散步‥[p]对我来说爱[n]就是家人的事‥[p]但我是个离过婚的伊比利[p]呜咿～～[p]‥爱与家人与和平与安心[p]‥怎么样？[n]大臣的救世计划[n]让镇上的人过得幸福了吗？[p]你觉得呢？[n]你怎么想？[p]呜咿～～[n]呜咿～～[p]爱是什么呢‥[p]呜咿～～"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message116",
     "id": "116",
     "text": "‥‥ふ[n]あいつは気楽でいい[p]私もあいつみたいになれれば[n]どんなにいいだろう‥",
-    "translation": "‥‥哼[n]那家伙无忧无虑的真好[p]要是我也能像他那样[n]该有多好‥"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message117",
     "id": "117",
     "text": "‥‥町の小鳥達について[n]聞きたいのか？[p]‥誰もが餌をもらって[n]‥安心しているみたいだな[p]ウイ～ッ[p]月が消えたあの夜‥‥[n]今では誰もあの日の[n]不安と混乱を憶えてはいない‥[p]勇者とドラゴンの物語が[n]町の小鳥達に安らぎをもたらした[n]という事か‥[p]ウイ～ッ",
-    "translation": "‥‥想打听镇上的小鸟？[p]‥现在大家都能分到饲料[n]‥都安下心来了[p]呜咿～～[p]月光消失的那个夜晚‥‥[n]如今已经没人记得那天的[n]不安与混乱了‥[p]勇者与龙的故事[n]给镇上的小鸟们带来了安宁[n]应该就是这么回事吧‥[p]呜咿～～"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message118",
     "id": "118",
     "text": "気はやさしくて[n]お人好し[p]がんこもので[n]ロマンチスト[p]‥ま、そんな感じの人だ",
-    "translation": "性格温柔[n]是个老好人[p]顽固[n]又是个浪漫主义者[p]‥总之，就是那种感觉的人"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message119",
     "id": "119",
     "text": "まあ、人それぞれ[n]色々な生き方が[n]あるという事だな[p]噴水のそばで寝るのも[n]いいんじゃないのか？[p]俺はベッドで寝るけどな",
-    "translation": "所以，就是说[n]每个人[n]都有各自的活法啊[p]在喷泉旁边睡觉[n]不也挺好吗？[p]我虽然是在床上睡啦"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message120",
     "id": "120",
     "text": "ノージか‥[p]あいつを見ていると[n]息子の事を思い出すよ",
-    "translation": "诺奇吗‥[p]看着他[n]就容易让我想起我家儿子"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message121",
     "id": "121",
     "text": "‥‥‥‥‥",
-    "translation": "‥‥‥‥‥"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message122",
     "id": "122",
     "text": "‥‥町の小鳥達について[n]聞きたいのか？[p]‥誰もが餌をもらって[n]‥安心しているみたいだな[p]ウイ～ッ[p]月が消えたあの夜‥‥[n]今では誰もあの日の[n]不安と混乱を憶えてはいない‥[p]勇者とドラゴンの物語が[n]町の小鳥達に安らぎをもたらした[n]という事か‥[p]ウイ～ッ",
-    "translation": "‥‥想打听镇上的小鸟？[p]‥现在大家都能分到饲料[n]‥都安下心来了[p]呜咿～～[p]月光消失的那个夜晚‥‥[n]如今已经没人记得那天的[n]不安与混乱了‥[p]勇者与龙的故事[n]给镇上的小鸟们带来了安宁[n]应该就是这么回事吧‥[p]呜咿～～"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message123",
     "id": "123",
     "text": "‥‥町の小鳥達について[n]聞きたいのか？[p]‥誰もが餌をもらって[n]‥安心しているみたいだな[p]ウイ～ッ[p]月が消えたあの夜‥‥[n]今では誰もあの日の[n]不安と混乱を憶えてはいない‥[p]勇者とドラゴンの物語が[n]町の小鳥達に安らぎをもたらした[n]という事か‥[p]ウイ～ッ",
-    "translation": "‥‥想打听镇上的小鸟？[p]‥现在大家都能分到饲料[n]‥都安下心来了[p]呜咿～～[p]月光消失的那个夜晚‥‥[n]如今已经没人记得那天的[n]不安与混乱了‥[p]勇者与龙的故事[n]给镇上的小鸟们带来了安宁[n]应该就是这么回事吧‥[p]呜咿～～"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message124",
     "id": "124",
     "text": "ヘイガー博士か？[p]ちょと、前の話だが[n]何やら訳の分からぬ事を[n]口走りはじめてな[p]空の天井が[n]落ちるとか落ちないとか‥[p]結局それ以来[n]町に出てこなくなった",
-    "translation": "黑格博士吗？[p]说起来，之前[n]他开始说些莫名其妙的话[p]说什么天上的天花板[n]要掉下来之类的‥[p]结果打那以后[n]就不来镇上了"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message125",
     "id": "125",
     "text": "イビリーだ[p]仕事は門番、趣味はエアプレーン[n]そして、バツイチ",
-    "translation": "本人伊比利[p]工作是门卫，爱好是做飞机[n]还有，离过一次婚"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message126",
     "id": "126",
     "text": "バツイチ、バツイチ！",
-    "translation": "离过婚啊，离过婚！"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
@@ -4785,14 +4785,14 @@
     "label": "message128",
     "id": "128",
     "text": "知らない",
-    "translation": "不知道"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message129",
     "id": "129",
     "text": "ワンダの指輪を受け取った！",
-    "translation": "收下了旺达的戒指！"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
@@ -4813,28 +4813,28 @@
     "label": "message132",
     "id": "132",
     "text": "‥ああ、そうだ[p]私のカードもあげとこう",
-    "translation": "‥啊，对了[p]我的名片也给你一张吧"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message133",
     "id": "133",
     "text": "‥そうそう[p]あたしのカードも[n]受けとっておくれよ",
-    "translation": "‥对了对了[p]我的名片[n]也请收下吧"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message134",
     "id": "134",
     "text": "ウイ～～～ッ",
-    "translation": "呜咿～～～"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
     "label": "message135",
     "id": "135",
     "text": "ウイ～～～ッ",
-    "translation": "呜咿～～～"
+    "translation": ""
   },
   {
     "file": "bar_str.c",
@@ -4862,28 +4862,28 @@
     "label": "message01",
     "id": "1",
     "text": "早く悪い竜を倒せるといいわね",
-    "translation": "要是能早点打倒那条坏龙就好了呢"
+    "translation": ""
   },
   {
     "file": "loft_str.c",
     "label": "message02",
     "id": "2",
     "text": "酒場に来るお客さんは[n]みんな気のいい人ばかりよ",
-    "translation": "来酒馆的客人[n]大家都是些好心人"
+    "translation": ""
   },
   {
     "file": "loft_str.c",
     "label": "message03",
     "id": "3",
     "text": "この前ガセさんに[n]お風呂に入ると気持ちいいわよ[n]って声をかけたの…[p]でも、凄い勢いで逃げちゃった…[p]おかしいわよね",
-    "translation": "之前我跟伽世先生说[n]去泡个澡会很舒服哦～[p]结果他嗖的一下[n]就逃走了…[p]真奇怪呀"
+    "translation": ""
   },
   {
     "file": "loft_str.c",
     "label": "message04",
     "id": "4",
     "text": "ノージくんはこの国に[n]勉強しに来たって言うけど[p]子供は遊ぶのが[n]勉強みたいなものよね",
-    "translation": "虽然诺奇君说他是来这个国家[n]学习的[p]但对孩子来说[n]玩耍不就是学习嘛"
+    "translation": ""
   },
   {
     "file": "loft_str.c",
@@ -4897,14 +4897,14 @@
     "label": "message06",
     "id": "6",
     "text": "王様？[p]のんびりしてて[n]いい人よねぇ",
-    "translation": "国王大人？[p]感觉他一直悠哉悠哉的[n]是个好人呀"
+    "translation": ""
   },
   {
     "file": "loft_str.c",
     "label": "message07",
     "id": "7",
     "text": "ヘイガー博士の事？[p]変な事ばっか言うから[n]みんなに嫌われてるわよ[p]しかも、月の光が消えたのは[n]竜のせいじゃないって言うのよ！[p]そんなはずないわよね～[p]だって、勇者が悪い竜を[n]倒してくれるんでしょ？",
-    "translation": "你是说黑格博士吗？[p]因为他老是说些奇怪的话，[n]大家都不喜欢他呢[p]而且，他居然说月光消失[n]不是因为那条龙！[p]怎么可能会那样嘛～[p]毕竟，勇者会把坏龙[n]打倒给我们看的，对吧？"
+    "translation": ""
   },
   {
     "file": "loft_str.c",
@@ -4918,14 +4918,14 @@
     "label": "message09",
     "id": "9",
     "text": "え？私に？",
-    "translation": "哎？给我的？"
+    "translation": ""
   },
   {
     "file": "loft_str.c",
     "label": "message10",
     "id": "10",
     "text": "これ、ほんと？[p]へ～[p]そっか～[p]うふふ[p]じゃあ、私のお返事も[n]彼に渡してくれる？",
-    "translation": "这个，是真的吗？[p]诶～[p]是这样啊～[p]呵呵[p]那么，能请你也把我的回信[n]交给他吗？"
+    "translation": ""
   },
   {
     "file": "loft_str.c",
@@ -4967,14 +4967,14 @@
     "label": "message16",
     "id": "16",
     "text": "フローラのＭＤをゲット！",
-    "translation": "获得了芙萝拉的ＭＤ！"
+    "translation": ""
   },
   {
     "file": "loft_str.c",
     "label": "message17",
     "id": "17",
     "text": "スースー",
-    "translation": "咻…咻…"
+    "translation": ""
   },
   {
     "file": "hana_str.c",
@@ -5044,7 +5044,7 @@
     "label": "message09",
     "id": "9",
     "text": "ヘイガー博士の事？[p]変な事ばっか言うから[n]みんなに嫌われてるわよ[p]しかも、月の光が消えたのは[n]竜のせいじゃないって言うのよ！[p]そんなはずないわよね～[p]だって、勇者が悪い竜を[n]倒してくれるんでしょ？",
-    "translation": "你是说黑格博士吗？[p]因为他老是说些奇怪的话，[n]大家都不喜欢他呢[p]而且，他居然说月光消失[n]不是因为那条龙！[p]怎么可能会那样嘛～[p]毕竟，勇者会把坏龙[n]打倒给我们看的，对吧？"
+    "translation": "你是说海格博士吗？[p]因为他老是说些奇怪的话，[n]大家都不喜欢他呢[p]而且，他居然说月光消失[n]不是因为那条龙！[p]怎么可能会那样嘛～[p]毕竟，勇者会把坏龙[n]打倒给我们看的，对吧？"
   },
   {
     "file": "hana_str.c",
@@ -5114,7 +5114,7 @@
     "label": "message19",
     "id": "19",
     "text": "私ね[n]この城下町を[n]お花でうめたいの",
-    "translation": "我呀[n]一直想让这座城镇[n]被鲜花填满"
+    "translation": "我呀[n]一直想让这座城下町[n]被鲜花填满"
   },
   {
     "file": "hana_str.c",
@@ -5520,7 +5520,7 @@
     "label": "message00",
     "id": "0",
     "text": "ほほうサンライズパールか？[p]ワンダが指輪をなくしたと[n]あわてていたぞ[n]持っていってやりな",
-    "translation": "嚯嚯，是朝日珍珠吗？[p]旺达正为丢了戒指[n]急得团团转呢[n]你给她送去吧"
+    "translation": "嚯嚯，是旭日珍珠吗？[p]旺达正为丢了戒指[n]急得团团转呢[n]你给她送去吧"
   },
   {
     "file": "kot_str.c",
@@ -5667,7 +5667,7 @@
     "label": "message21",
     "id": "21",
     "text": "またな",
-    "translation": "再见了"
+    "translation": "再会"
   },
   {
     "file": "kot_str.c",
@@ -5688,7 +5688,7 @@
     "label": "message24",
     "id": "24",
     "text": "な、なんじゃオマエ[n]もう来てたのか？[n]早い時間からご苦労なこった",
-    "translation": "什、什么啊你小子[n]这么早就已经来了？[n]倒是辛苦你了"
+    "translation": "什、什么啊你小子[n]这么早就已经来了？[n]真是辛苦你了"
   },
   {
     "file": "kot_str.c",
@@ -6304,168 +6304,168 @@
     "label": "message00",
     "id": "0",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "pans_str.c",
     "label": "message01",
     "id": "1",
     "text": "それじゃ、おやすみ",
-    "translation": "那么，晚安啦"
+    "translation": ""
   },
   {
     "file": "pans_str.c",
     "label": "message02",
     "id": "2",
     "text": "[n][n]とうとう　見られちゃったね",
-    "translation": "[n][n]终究　还是被人看见了啊"
+    "translation": ""
   },
   {
     "file": "pans_str.c",
     "label": "message03",
     "id": "3",
     "text": "[n][n]僕は見てのとおりだよ",
-    "translation": "[n][n]正如你所见"
+    "translation": ""
   },
   {
     "file": "pans_str.c",
     "label": "message04",
     "id": "4",
     "text": "[n][n]そうなんだ　パン人間なのさ",
-    "translation": "[n][n]没错，我就是面包制成的人"
+    "translation": ""
   },
   {
     "file": "pans_str.c",
     "label": "message05",
     "id": "5",
     "text": "[n][n]そこにころがってるパンは‥",
-    "translation": "[n][n]那边滚着的那些面包‥"
+    "translation": ""
   },
   {
     "file": "pans_str.c",
     "label": "message06",
     "id": "6",
     "text": "[n][n]昨日の僕のアタマさ",
-    "translation": "[n][n]都是昨天的我的脑袋"
+    "translation": ""
   },
   {
     "file": "pans_str.c",
     "label": "message07",
     "id": "7",
     "text": "[n][n]そしてお店で売るのさ",
-    "translation": "[n][n]然后，就都拿到店里卖掉了"
+    "translation": ""
   },
   {
     "file": "pans_str.c",
     "label": "message08",
     "id": "8",
     "text": "[n][n]前の日の僕をね‥",
-    "translation": "[n][n]把前一天的我‥"
+    "translation": ""
   },
   {
     "file": "pans_str.c",
     "label": "message09",
     "id": "9",
     "text": "[n][n]でも僕はうれしいんだ　だって‥",
-    "translation": "[n][n]不过，我很开心哦　因为‥"
+    "translation": ""
   },
   {
     "file": "pans_str.c",
     "label": "message10",
     "id": "10",
     "text": "[n][n]消化されながらでも",
-    "translation": "[n][n]哪怕会被一口口消化掉"
+    "translation": ""
   },
   {
     "file": "pans_str.c",
     "label": "message11",
     "id": "11",
     "text": "[n][n]「おいしい」って聞こえるもの",
-    "translation": "[n][n]也至少能听到大家口口生生说的「好吃」"
+    "translation": ""
   },
   {
     "file": "pans_str.c",
     "label": "message12",
     "id": "12",
     "text": "[n][n]僕はみんなの元気の素なんだ",
-    "translation": "[n][n]我成为了大家活力的源泉"
+    "translation": ""
   },
   {
     "file": "pans_str.c",
     "label": "message13",
     "id": "13",
     "text": "[n][n]ああ、もうすぐ夜が明ける",
-    "translation": "[n][n]啊，天快要亮了"
+    "translation": ""
   },
   {
     "file": "pans_str.c",
     "label": "message14",
     "id": "14",
     "text": "[n][n]記憶がうすれてきたよ‥",
-    "translation": "[n][n]记忆开始变得模糊了‥"
+    "translation": ""
   },
   {
     "file": "pans_str.c",
     "label": "message15",
     "id": "15",
     "text": "[n][n]朝が来て、ベイカーになると",
-    "translation": "[n][n]等天亮之后，变回面包师的贝卡"
+    "translation": ""
   },
   {
     "file": "pans_str.c",
     "label": "message16",
     "id": "16",
     "text": "[n][n]パン人間の事は忘れてしまうんだ",
-    "translation": "[n][n]就会彻底忘记这些面包人的事情了"
+    "translation": ""
   },
   {
     "file": "pans_str.c",
     "label": "message17",
     "id": "17",
     "text": "[n][n]だから次に会う時は‥",
-    "translation": "[n][n]所以下次再见面的时候‥"
+    "translation": ""
   },
   {
     "file": "pans_str.c",
     "label": "message18",
     "id": "18",
     "text": "[n][n]またいつものベイカーだよ",
-    "translation": "[n][n]我又会是那个平常的贝卡哦"
+    "translation": ""
   },
   {
     "file": "pans_str.c",
     "label": "message19",
     "id": "19",
     "text": "[n][n]この事は秘密にしてね",
-    "translation": "[n][n]这件事，请替我保密"
+    "translation": ""
   },
   {
     "file": "pans_str.c",
     "label": "message20",
     "id": "20",
     "text": "[n][n]これからもモグモグしてくれよ",
-    "translation": "[n][n]今后也要继续香喷喷地吃掉我哦"
+    "translation": ""
   },
   {
     "file": "pans_str.c",
     "label": "message21",
     "id": "21",
     "text": "[n][n]約束だよ‥",
-    "translation": "[n][n]这是我们的约定‥"
+    "translation": ""
   },
   {
     "file": "pans_str.c",
     "label": "message22",
     "id": "22",
     "text": "じゃ、準備があるから、またあとで。",
-    "translation": "好啦，我还有准备要做，回头再见吧。"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message00",
     "id": "0",
     "text": "なんだい、それ？",
-    "translation": "那是什么？"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
@@ -6563,7 +6563,7 @@
     "label": "message14",
     "id": "14",
     "text": "こ、こんにちわ",
-    "translation": "早，早上好"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
@@ -6577,28 +6577,28 @@
     "label": "message16",
     "id": "16",
     "text": "早く悪い竜を倒せるといいわね",
-    "translation": "要是能早点打倒那条坏龙就好了呢"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message17",
     "id": "17",
     "text": "子供の頃はワンダとよく[n]この公園をお散歩したわ",
-    "translation": "小时候，我常和旺达[n]在这个公园一起散步呢"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message18",
     "id": "18",
     "text": "この前ガセさんに[n]お風呂に入ると気持ちいいわよ[n]って声をかけたの…[p]でも、凄い勢いで逃げちゃった…[p]おかしいわよね",
-    "translation": "之前我跟伽世先生说[n]去泡个澡会很舒服哦～[p]结果他嗖的一下[n]就逃走了…[p]真奇怪呀"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message19",
     "id": "19",
     "text": "ノージくんはこの国に[n]勉強しに来たって言うけど[p]子供は遊ぶのが[n]勉強みたいなものよね",
-    "translation": "虽然诺奇君说他是来这个国家[n]学习的[p]但对孩子来说[n]玩耍不就是学习嘛"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
@@ -6612,14 +6612,14 @@
     "label": "message21",
     "id": "21",
     "text": "この公園には鳥さんが[n]たくさんいるでしょ？[p]みんな王様の友達なのよ",
-    "translation": "这个公园里有很多小鸟对吧？[p]它们可都是国王的朋友哦"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message22",
     "id": "22",
     "text": "ヘイガー博士の事？[p]変な事ばっか言うから[n]みんなに嫌われてるわよ[p]しかも、月の光が消えたのは[n]竜のせいじゃないって言うのよ！[p]そんなはずないわよね～[p]だって、勇者が悪い竜を[n]倒してくれるんでしょ？",
-    "translation": "你是说黑格博士吗？[p]因为他老是说些奇怪的话，[n]大家都不喜欢他呢[p]而且，他居然说月光消失[n]不是因为那条龙！[p]怎么可能会那样嘛～[p]毕竟，勇者会把坏龙[n]打倒给我们看的，对吧？"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
@@ -6633,63 +6633,63 @@
     "label": "message24",
     "id": "24",
     "text": "え？私に？",
-    "translation": "哎？给我的？"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message25",
     "id": "25",
     "text": "これ、ほんと？[p]へ～[p]そっか～[p]うふふ[p]じゃあ、私のお返事も[n]彼に渡してくれる？",
-    "translation": "这个，是真的吗？[p]诶～[p]是这样啊～[p]呵呵[p]那么，能请你也把我的回信[n]交给他吗？"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message26",
     "id": "26",
     "text": "すごい音がしたから[n]来てみたんだけど、[n]あなた大丈夫？",
-    "translation": "刚才听到好大的声响[n]所以过来看看，[n]你没事吧？"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message27",
     "id": "27",
     "text": "だいじょぶ",
-    "translation": "没事"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message28",
     "id": "28",
     "text": "死にそう",
-    "translation": "要死了"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message29",
     "id": "29",
     "text": "よかった[p]勇者さんて[n]ちょっと荒っぽいわよね",
-    "translation": "太好了[p]勇者先生[n]是有点粗鲁呢"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message30",
     "id": "30",
     "text": "…けど、あの人が[n]月の光を取り戻して[n]くれるんですって[p]竜を倒しに行く[n]この町の英雄さんなの",
-    "translation": "…但是，听说那个人[n]会为我们取回月光的[p]他是要去打倒恶龙的[n]这座城镇的英雄哦"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message31",
     "id": "31",
     "text": "ふふふ‥[n]ふざける余裕があれば平気ね",
-    "translation": "呵呵呵‥[n]还有闲心开玩笑，看来是没事呢"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message32",
     "id": "32",
     "text": "…あの人が竜を倒しに行くのよ[n]強そうでしょ？",
-    "translation": "…那个人要去屠龙哦[n]看起来很厉害对吧？"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
@@ -6703,119 +6703,119 @@
     "label": "message34",
     "id": "34",
     "text": "私、フローラというの。[n]公園で花屋をやってるのよ",
-    "translation": "我叫做芙萝拉。[n]在公园那边经营着一家花店哦"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message35",
     "id": "35",
     "text": "もうちょっと[n]いいところに[n]住みたいんだけどね",
-    "translation": "不过其实[n]也更希望能住在[n]稍微好一点的地方呢"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message36",
     "id": "36",
     "text": "なんだ？",
-    "translation": "怎么了？"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message37",
     "id": "37",
     "text": "‥‥‥‥‥",
-    "translation": "‥‥‥‥‥"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message38",
     "id": "38",
     "text": "城の内部事情については[n]話せん決まりだ",
-    "translation": "关于城堡内部的事情[n]按规矩是不能说的"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message39",
     "id": "39",
     "text": "城の内部事情については[n]話せん決まりだ",
-    "translation": "关于城堡内部的事情[n]按规矩是不能说的"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message40",
     "id": "40",
     "text": "毎朝、私が起こさないと[n]仕事に出てこないのだ[p]困ったものだ",
-    "translation": "每天早上，我不去叫醒他的话[n]他就不来上班[p]真让人头疼"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message41",
     "id": "41",
     "text": "この前、シリをなぜたら[n]平手で一発やられました‥[p]さすがワンダの娘だ[n]そう思わないか？",
-    "translation": "上次，我摸了摸希莉的头[n]就挨了一巴掌‥[p]不愧是旺达的女儿[n]你不这么觉得吗？"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message42",
     "id": "42",
     "text": "気はやさしくて[n]お人好し[p]がんこもので[n]ロマンチスト[p]‥ま、そんな感じの人だ",
-    "translation": "性格温柔[n]是个老好人[p]顽固[n]又是个浪漫主义者[p]‥总之，就是那种感觉的人"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message43",
     "id": "43",
     "text": "まあ、人それぞれ[n]色々な生き方が[n]あるという事だな[p]噴水のそばで寝るのも[n]いいんじゃないのか？[p]俺はベッドで寝るけどな",
-    "translation": "所以，就是说[n]每个人[n]都有各自的活法啊[p]在喷泉旁边睡觉[n]不也挺好吗？[p]我虽然是在床上睡啦"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message44",
     "id": "44",
     "text": "ノージか‥[p]あいつを見ていると[n]息子の事を思い出すよ",
-    "translation": "诺奇吗‥[p]看着他[n]就容易让我想起我家儿子"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message45",
     "id": "45",
     "text": "‥‥‥‥‥",
-    "translation": "‥‥‥‥‥"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message46",
     "id": "46",
     "text": "昔は飲み友達だったんだが‥[n]最近は一緒に飲まなくなったよ[p]ワンダが言うには、[n]毎週、山びこの日に[n]飲みに来てるという話だ‥",
-    "translation": "以前是酒友来着‥[n]最近不一起喝了[p]听旺达说，[n]他每周山响之日[n]都会来喝酒‥"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message47",
     "id": "47",
     "text": "昔は飲み友達だったんだが‥[n]最近は一緒に飲まなくなったよ[p]ワンダが言うには、[n]毎週、山びこの日に[n]飲みに来てるという話だ‥",
-    "translation": "以前是酒友来着‥[n]最近不一起喝了[p]听旺达说，[n]他每周山响之日[n]都会来喝酒‥"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message48",
     "id": "48",
     "text": "ヘイガー博士か？[p]ちょと、前の話だが[n]何やら訳の分からぬ事を[n]口走りはじめてな[p]空の天井が[n]落ちるとか落ちないとか‥[p]結局それ以来[n]町に出てこなくなった",
-    "translation": "黑格博士吗？[p]说起来，之前[n]他开始说些莫名其妙的话[p]说什么天上的天花板[n]要掉下来之类的‥[p]结果打那以后[n]就不来镇上了"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message49",
     "id": "49",
     "text": "私の名前はイビリー[n]よろしく。",
-    "translation": "我叫伊比利[n]请多指教啊。"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message50",
     "id": "50",
     "text": "門番もたいへんなんだぞ",
-    "translation": "门卫也很辛苦的"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
@@ -6829,140 +6829,140 @@
     "label": "message52",
     "id": "52",
     "text": "飲みに行くんです",
-    "translation": "去喝一杯"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message53",
     "id": "53",
     "text": "すこし酔いましたよ",
-    "translation": "有点喝醉了哦"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message54",
     "id": "54",
     "text": "メモがおいてある[p]「留守やで」",
-    "translation": "地上有一个字条[p]「家里没人」"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message55",
     "id": "55",
     "text": "おばんです[n][m]はん[n]よう来はりましたな[p]ところで、あんさん[n]調子はどないです？",
-    "translation": "晚上好[n][m][n]来得正好呀[p]话说您[n]近来可好啊？"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message56",
     "id": "56",
     "text": "ぼちぼちです",
-    "translation": "还凑合吧"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message57",
     "id": "57",
     "text": "ラブが集まらない",
-    "translation": "收集不到爱"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message58",
     "id": "58",
     "text": "わしも、ぼちぼちですわ[p]今年で創業３年目[p]わしはね[n]昔、王様から手紙もろて[n]ここで商売はじめたんよ[p]ところで、あんさん[n]旅行はどうや？[p]まあ、あんさんやったら[n]商売抜きで[n]つれてったってもええけどね",
-    "translation": "咱嘛，也还凑合吧[p]今年是创业第三年咯[p]咱以前啊[n]从国王那儿收到信[n]才在这里开始做生意的[p]话说回来[n]你的旅行怎么样啦？[p]不过，如果是您的话[n]就算不谈生意[n]我带您去一趟也没问题"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message59",
     "id": "59",
     "text": "ほな、ちょっとコツを[n]教えましょか？[p]生き物の死骸を[n]探すんですわ[p]すると近くに[n]そいつの魂が[n]フラフラしとるはず[p]そいつを[n]すかさずキャッチ[n]してくんなはれ[p]まあ、後は色んな人に話しかけて[n]面白そうな話があったら[n]首をつっこんで見る事ですわ[p]誰かに何か頼まれたら[n]ちゃんとメモっとかな[n]あきませんよ[p]人間ちゅうのは[n]忘れっぽいからね[p]ほな、さいなら",
-    "translation": "那，要不咱教您点诀窍？[p]去寻找生物的死骸[p]这样的话，应该会有它的灵魂[n]就在附近晃悠[p]看准时机[n]把它抓住[n]带回来就行啦[p]之后就是多跟各种人搭话[n]要是有听起来有趣的故事[n]就凑过去看看[p]要是谁拜托了您什么事[n]可要好好记下来[n]不然会忘的哦[p]人啊[n]是很健忘的嘛[p]那之后再聊啦"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message60",
     "id": "60",
     "text": "ぜひ行ってみたい",
-    "translation": "很想去看看"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message61",
     "id": "61",
     "text": "遠慮しておきます",
-    "translation": "还是算了吧"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message62",
     "id": "62",
     "text": "よっしゃ！[p]ほな、予約しときます[p]特等席やからね[n]ええ旅になると思います[p]集合場所はこの事務局前[n]朝日とともに出発するからね[n]遅れたらあかんよ[p]ウロウロしててもええけど[n]乗り遅れたら予約が[n]取り消されるからね[p]気ぃつけや",
-    "translation": "好嘞！[p]那咱就给您预订上啦[p]可是特等席哦[n]咱想会是一趟很棒的旅程的[p]集合地点就在这个事务所前[n]会伴着朝阳出发的[n]可别迟到啊[p]四处逛逛也行[n]但要是没赶上[n]预订可就要取消咯[p]注意点啊"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message63",
     "id": "63",
     "text": "まじめな子やね[p]んじゃ、気がむいたら[n]また来てみ[n]いつでも連れてったるからね[p]ほな、さいなら",
-    "translation": "这么认真啊[p]那，有兴趣的时候[n]再来看看吧[n]咱随时都能带您去的[p]那之后再聊啦"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message64",
     "id": "64",
     "text": "わしも、ぼちぼちですわ[p]せやけど最近、故郷が[n]懐かしゅうてねえ[p]そろそろバリバリ島まで[n]帰ろかなあ～[n]なんて思っとるんですわ[p]なんせ、わしの地元には[n]どえらい酒があるんですわ[n]それがムチャウマなんです",
-    "translation": "咱嘛，也还凑合吧[p]不过最近[n]有点想念故乡了呀[p]差不多也该回[n]巴里巴里岛了吧～[n]正这么想着呢[p]毕竟，在咱的老家[n]美酒可是超棒的[n]味道简直是绝品"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message65",
     "id": "65",
     "text": "まだ出発とちゃうよ[p]予約してあるからね[p]夜明け前には[n]ちゃんと来なあかんよ",
-    "translation": "还没出发呢[p]已经给您预订好了[p]天亮之前[n]可要好好过来啊"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message66",
     "id": "66",
     "text": "おはようございます[n]ヨシダ観光事務局で[n]ございます[p]あてんしょんぷり～ず[n]あてんしょんぷり～ず[p]御搭乗のお客様～[n]時間ですよって～[n]乗り込みなはれ～",
-    "translation": "早上好[n]这里是吉田观光事务所[p]请注意～[n]请注意～[p]搭乘的客人～[n]时间到了哟～[n]请上车吧～"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message67",
     "id": "67",
     "text": "まいどおおきに[n][m]はん[p]御搭乗のお客様に[n]ごれんらく～[n]ごれんらく～[p]予定到着時間は明後日の朝[n]所要時間は時計一回りと半です[p]ほな[n]バリバリ島に向かって～[n]出発進行～",
-    "translation": "非常感谢[n][m]先生[p]通知搭乘的客人～[n]通知～[n]通知～[p]预定抵达时间是后天早上[n]所需时间是一圈半钟头[p]那么[n]朝着巴里巴里岛～[n]出发前进～"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message68",
     "id": "68",
     "text": "おひさしぶりやね[n][m]はん[p]アルコールは[n]ぬけました？[p]調子はどないです？[p]……わしのほうは[n]さっぱりやね[p]…最近、事務局を[n]休業する事になってね[p]ひまなんよ[p]…せやからね、もっかい[n]大学で勉強しなおそうかなって[n]思っとるんよ[p]あんさんも一緒にどうです？",
-    "translation": "好久不见啦[n][m]先生[p]酒醒了吗？[p]最近怎么样啊？[p]……咱这边嘛[n]不怎么样啊[p]…最近，决定[n]让事务所停业了[p]闲得很呢[p]…所以啊，咱想着[n]要不重新回大学[n]去学习学习[p]您要不要也一起来？"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message69",
     "id": "69",
     "text": "ふ～ん[n]若いうちに勉強しとかな[n]ボケルで気ぃつけなあかんよ",
-    "translation": "唔～嗯[n]年轻时不学习[n]会变痴呆的，可得注意啊"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message70",
     "id": "70",
     "text": "ほな、授業がある時は[n]さそいに行くさかい[n]家でまっとりや[p]いっしょに勉強しましょ",
-    "translation": "那，有课的时候[n]咱会去叫您的[n]就在家等着吧[p]咱们一起学习吧"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message71",
     "id": "71",
     "text": "商売はんじょ～大繁盛～[n]めざすは宇宙の[n]ナ～ン～バ～ワ～ン",
-    "translation": "生意嘛～大繁盛～[n]目标是宇宙的[n]Ｎｏ. １～"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
@@ -6983,35 +6983,35 @@
     "label": "message74",
     "id": "74",
     "text": "‥ああ、そうだ[p]私のカードもあげとこう",
-    "translation": "‥啊，对了[p]我的名片也给你一张吧"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message75",
     "id": "75",
     "text": "ウイ～～～ッ",
-    "translation": "呜咿～～～"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message76",
     "id": "76",
     "text": "ヒックッ[n]ヒックッ[p]‥べつに泣いてなんか[n]いません‥[p]ヒックッ[n]ヒックッ",
-    "translation": "呜…[n]呜…[p]…我才没[n]哭呢…[p]呜…[n]呜…"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message77",
     "id": "77",
     "text": "[n]見たわよ[p][n]いいから黙ってこっちに来なさい",
-    "translation": "[n]我可都看见了[p][n]少废话，给我跟过来"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
     "label": "message78",
     "id": "78",
     "text": "あなたが女の色香に[n]興味津々なのは分かるわ[n]男なんて皆一緒だもの[p]だからといってすべての女が[n]あなたに寝顔を見せると思ったら[n]大間違いなのよこの青二才！[p]おまけにあんたの事だから[n]夜明けのコーヒーを一緒にとか[n]そういう妄想まで抱いたりして‥[p]「朝食はベッドで食べる？」とか[n]そういうセリフを言いたくて[n]もう爆発寸前なんでしょ！？[p]それであんな土臭い小娘の[n]せめて寝顔を拝めたらなんて[n]軟弱者もいいところだわ！！[p]これは忠告よ[n]あなたのした事をよく考えなさい[n]かわいいセクハラ坊や‥",
-    "translation": "你这这小鬼头[n]我知道你就馋女人的美色[n]毕竟男人都是一个德行[p]可你要是以为全天下的女人[n]都会对你卸下心防展露睡颜[n]那可就大错特错了，你这毛头小子！[p]更何况就你这样的[n]指不定还在痴心妄想什么[n]共度良宵之类的好事吧‥[p]怕是早就憋着想说[n]「早餐要在床上一起吃吗？」[n]之类的台词，都快憋炸了吧！？[p]结果居然对着那单纯的小丫头[n]妄想“至少要看看她睡颜”[n]真是没出息到极点了！！[p]我警告你[n]好好掂量掂量自己干的好事[n]满脑子龌龊念头的臭小子的臭小子‥"
+    "translation": ""
   },
   {
     "file": "bars_str.c",
@@ -7046,7 +7046,7 @@
     "label": "message03",
     "id": "3",
     "text": "この前ガセさんに[n]お風呂に入ると気持ちいいわよ[n]って声をかけたの…[p]でも、凄い勢いで逃げちゃった…[p]おかしいわよね",
-    "translation": "之前我跟伽世先生说[n]去泡个澡会很舒服哦～[p]结果他嗖的一下[n]就逃走了…[p]真奇怪呀"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
@@ -7074,7 +7074,7 @@
     "label": "message07",
     "id": "7",
     "text": "ヘイガー博士の事？[p]変な事ばっか言うから[n]みんなに嫌われてるわよ[p]しかも、月の光が消えたのは[n]竜のせいじゃないって言うのよ！[p]そんなはずないわよね～[p]だって、勇者が悪い竜を[n]倒してくれるんでしょ？",
-    "translation": "你是说黑格博士吗？[p]因为他老是说些奇怪的话，[n]大家都不喜欢他呢[p]而且，他居然说月光消失[n]不是因为那条龙！[p]怎么可能会那样嘛～[p]毕竟，勇者会把坏龙[n]打倒给我们看的，对吧？"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
@@ -7522,7 +7522,7 @@
     "label": "message71",
     "id": "71",
     "text": "ヘイガー博士か？[p]ちょと、前の話だが[n]何やら訳の分からぬ事を[n]口走りはじめてな[p]空の天井が[n]落ちるとか落ちないとか‥[p]結局それ以来[n]町に出てこなくなった",
-    "translation": "黑格博士吗？[p]说起来，之前[n]他开始说些莫名其妙的话[p]说什么天上的天花板[n]要掉下来之类的‥[p]结果打那以后[n]就不来镇上了"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
@@ -7718,7 +7718,7 @@
     "label": "message99",
     "id": "99",
     "text": "さいでっか[n]ほな、さいなら",
-    "translation": "那行吧[n]之后再聊啦"
+    "translation": "那行吧[n]咱先告辞啦"
   },
   {
     "file": "fnsi_str.c",
@@ -7802,7 +7802,7 @@
     "label": "message111",
     "id": "111",
     "text": "ほな、さいなら[p]今度、わしの家に[n]遊びにきたらええで[n]歓迎するさかいな",
-    "translation": "那之后再聊啦[p]下次来咱家[n]再玩玩儿呗[n]咱肯定好好招待"
+    "translation": "那咱就先告辞啦[p]下次来咱家[n]再玩玩儿呗[n]咱肯定好好招待"
   },
   {
     "file": "fnsi_str.c",
@@ -7816,7 +7816,7 @@
     "label": "message113",
     "id": "113",
     "text": "ほな、さいなら",
-    "translation": "那就之后再聊啦"
+    "translation": "那咱就先告辞啦"
   },
   {
     "file": "fnsi_str.c",
@@ -7921,14 +7921,14 @@
     "label": "message128",
     "id": "128",
     "text": "？？月？？日　[z7]山响之日",
-    "translation": "？？月？？日　[z7]山响之日"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message129",
     "id": "129",
     "text": "今日のお天気[n]晴れ",
-    "translation": "今日天气[n]晴"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
@@ -7970,28 +7970,28 @@
     "label": "message135",
     "id": "135",
     "text": "勇者[y][n]ついにラストダンジョンを発見す[p][L]なんとラスダンの入り口は[n][L]狂人博士シュタインヘイガーの[n][L]実験プラントだった！？[p][L]勇者は現在最後のバトルに向けて[n][L]ＨＰを回復しているもよう",
-    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口，[n][L]竟是疯狂博士施泰因黑格[n][L]的实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战恢复着ＨＰ"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message136",
     "id": "136",
     "text": "それはわしも持っとるよ[n]王様のネームカードやろ？[p]この国の楽しい習慣やね[p]………………[p]ピヨ？[p]あんさん[n]なんやら裏に書いてあるで[n]なんやそれ？",
-    "translation": "这个东西咱也有哦[n]是国王的名片吧？[p]这个国家的习俗真是有趣[p]………………[p]咦？[p]你这位[n]背面好像写了些什么[n]是什么啊？"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message137",
     "id": "137",
     "text": "～カード裏のメモ～[p][L]…内緒の話じゃ[p][L]夜、わしの部屋に来るのじゃ[n][L]二人っきりの秘密の話じゃ…[p][L]くれぐれも大臣に[n][L]さとられぬようにな…[n][L]　　　　　　　　　おうさま",
-    "translation": "～名片背面的字条～[p][L]…说个秘密[p][L]晚上来老夫房间吧[n][L]就我们俩说些悄悄话…[p][L]千万要小心别被[n][L]大臣给发现了…[n][L]　　　　　　　　　国王"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message138",
     "id": "138",
     "text": "まあ、わしはインテリやからね[n]何でも知っとるからね…[p]ところであんさん[n]今日はええ天気やね[p]ピ～ヨピヨピヨ[n]ピ～ヨピヨピヨ",
-    "translation": "哎呀，因为咱是文化鸟嘛[n]什么都一清二楚的…[p]话说回来您看[n]今天天气真不错呢[p]哔～哟哔哟哔哟[n]哔～哟哔哟哔哟"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
@@ -8019,7 +8019,7 @@
     "label": "message142",
     "id": "142",
     "text": "‥ああ、そうだ[p]私のカードもあげとこう",
-    "translation": "‥啊，对了[p]我的名片也给你一张吧"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
@@ -8054,49 +8054,49 @@
     "label": "message147",
     "id": "147",
     "text": "ネームカードやね[p]この国の楽しい習慣やね",
-    "translation": "这个是名片[p]是这个国家有趣的习俗"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message148",
     "id": "148",
     "text": "ネームカードやね[p]この国の楽しい習慣やね",
-    "translation": "这个是名片[p]是这个国家有趣的习俗"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message149",
     "id": "149",
     "text": "ネームカードやね[p]この国の楽しい習慣やね",
-    "translation": "这个是名片[p]是这个国家有趣的习俗"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message150",
     "id": "150",
     "text": "ネームカードやね[p]この国の楽しい習慣やね",
-    "translation": "这个是名片[p]是这个国家有趣的习俗"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message151",
     "id": "151",
     "text": "ネームカードやね[p]この国の楽しい習慣やね",
-    "translation": "这个是名片[p]是这个国家有趣的习俗"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message152",
     "id": "152",
     "text": "ガセの宝物やね",
-    "translation": "这个是伽世的宝贝"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message153",
     "id": "153",
     "text": "おもちゃやね",
-    "translation": "这个是玩具"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
@@ -8110,112 +8110,112 @@
     "label": "message155",
     "id": "155",
     "text": "わしの故郷の石と似とるね[p]故郷で石が見つかった時は[n]ヘイガーさんいう人が来てね[n]翻訳機で訳してくれたんよ[p]ヘイガーの翻訳機が[n]どこぞにあるんと[n]ちゃいますか？",
-    "translation": "这和咱家乡的石头很像啊[p]在家乡发现石头的时候[n]有位叫黑格的人来过[n]还用翻译机帮我们翻译了来着[p]黑格的翻译机[n]会不会就在[n]附近什么地方呢？"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message156",
     "id": "156",
     "text": "わしの故郷の石と似とるね[p]故郷で石が見つかった時は[n]ヘイガーさんいう人が来てね[n]翻訳機で訳してくれたんよ[p]ヘイガーの翻訳機が[n]どこぞにあるんと[n]ちゃいますか？",
-    "translation": "这和咱家乡的石头很像啊[p]在家乡发现石头的时候[n]有位叫黑格的人来过[n]还用翻译机帮我们翻译了来着[p]黑格的翻译机[n]会不会就在[n]附近什么地方呢？"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message157",
     "id": "157",
     "text": "わしの故郷の石と似とるね[p]故郷で石が見つかった時は[n]ヘイガーさんいう人が来てね[n]翻訳機で訳してくれたんよ[p]ヘイガーの翻訳機が[n]どこぞにあるんと[n]ちゃいますか？",
-    "translation": "这和咱家乡的石头很像啊[p]在家乡发现石头的时候[n]有位叫黑格的人来过[n]还用翻译机帮我们翻译了来着[p]黑格的翻译机[n]会不会就在[n]附近什么地方呢？"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message158",
     "id": "158",
     "text": "わしの故郷の石と似とるね[p]故郷で石が見つかった時は[n]ヘイガーさんいう人が来てね[n]翻訳機で訳してくれたんよ[p]ヘイガーの翻訳機が[n]どこぞにあるんと[n]ちゃいますか？",
-    "translation": "这和咱家乡的石头很像啊[p]在家乡发现石头的时候[n]有位叫黑格的人来过[n]还用翻译机帮我们翻译了来着[p]黑格的翻译机[n]会不会就在[n]附近什么地方呢？"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message159",
     "id": "159",
     "text": "わしの故郷の石と似とるね[p]故郷で石が見つかった時は[n]ヘイガーさんいう人が来てね[n]翻訳機で訳してくれたんよ[p]ヘイガーの翻訳機が[n]どこぞにあるんと[n]ちゃいますか？",
-    "translation": "这和咱家乡的石头很像啊[p]在家乡发现石头的时候[n]有位叫黑格的人来过[n]还用翻译机帮我们翻译了来着[p]黑格的翻译机[n]会不会就在[n]附近什么地方呢？"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message160",
     "id": "160",
     "text": "わしの故郷の石と似とるね[p]故郷で石が見つかった時は[n]ヘイガーさんいう人が来てね[n]翻訳機で訳してくれたんよ[p]ヘイガーの翻訳機が[n]どこぞにあるんと[n]ちゃいますか？",
-    "translation": "这和咱家乡的石头很像啊[p]在家乡发现石头的时候[n]有位叫黑格的人来过[n]还用翻译机帮我们翻译了来着[p]黑格的翻译机[n]会不会就在[n]附近什么地方呢？"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message161",
     "id": "161",
     "text": "わしの故郷の石と似とるね[p]故郷で石が見つかった時は[n]ヘイガーさんいう人が来てね[n]翻訳機で訳してくれたんよ[p]ヘイガーの翻訳機が[n]どこぞにあるんと[n]ちゃいますか？",
-    "translation": "这和咱家乡的石头很像啊[p]在家乡发现石头的时候[n]有位叫黑格的人来过[n]还用翻译机帮我们翻译了来着[p]黑格的翻译机[n]会不会就在[n]附近什么地方呢？"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message162",
     "id": "162",
     "text": "わしの故郷の石と似とるね[p]故郷で石が見つかった時は[n]ヘイガーさんいう人が来てね[n]翻訳機で訳してくれたんよ[p]ヘイガーの翻訳機が[n]どこぞにあるんと[n]ちゃいますか？",
-    "translation": "这和咱家乡的石头很像啊[p]在家乡发现石头的时候[n]有位叫黑格的人来过[n]还用翻译机帮我们翻译了来着[p]黑格的翻译机[n]会不会就在[n]附近什么地方呢？"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message163",
     "id": "163",
     "text": "わしの故郷の石と似とるね[p]故郷で石が見つかった時は[n]ヘイガーさんいう人が来てね[n]翻訳機で訳してくれたんよ[p]ヘイガーの翻訳機が[n]どこぞにあるんと[n]ちゃいますか？",
-    "translation": "这和咱家乡的石头很像啊[p]在家乡发现石头的时候[n]有位叫黑格的人来过[n]还用翻译机帮我们翻译了来着[p]黑格的翻译机[n]会不会就在[n]附近什么地方呢？"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message164",
     "id": "164",
     "text": "カクンテ人はそれを使って[n]儀式するんやて[p]不思議な奴らやねぇ",
-    "translation": "听说卡昆特人[n]就是用那个举行的仪式[p]真是群奇怪的家伙啊"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message165",
     "id": "165",
     "text": "カクンテ人はそれを使って[n]儀式するんやて[p]不思議な奴らやねぇ",
-    "translation": "听说卡昆特人[n]就是用那个举行的仪式[p]真是群奇怪的家伙啊"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message166",
     "id": "166",
     "text": "カクンテ人はそれを使って[n]儀式するんやて[p]不思議な奴らやねぇ",
-    "translation": "听说卡昆特人[n]就是用那个举行的仪式[p]真是群奇怪的家伙啊"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message167",
     "id": "167",
     "text": "カクンテ人はそれを使って[n]儀式するんやて[p]不思議な奴らやねぇ",
-    "translation": "听说卡昆特人[n]就是用那个举行的仪式[p]真是群奇怪的家伙啊"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message168",
     "id": "168",
     "text": "カクンテ人はそれを使って[n]儀式するんやて[p]不思議な奴らやねぇ",
-    "translation": "听说卡昆特人[n]就是用那个举行的仪式[p]真是群奇怪的家伙啊"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message169",
     "id": "169",
     "text": "きれいな服やねぇ[n]誰かにプレゼントしはったら[n]ええですよ[p]喜ばしてあげなはれ",
-    "translation": "衣服真漂亮啊[n]要是送给谁的话[n]最合适不过啦[p]送过去让对方开心开心吧"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message170",
     "id": "170",
     "text": "危険人物やで[n]あんさんも気ぃつけな[n]あきませんよ",
-    "translation": "危险人物啊[n]您也小心点啊[n]可不要大意"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
@@ -8236,7 +8236,7 @@
     "label": "message173",
     "id": "173",
     "text": "サンライズパールかぁ[p]ワンダが指輪なくしたって[n]言うてたけど、[n]それちゃうの？",
-    "translation": "这不是朝日珍珠么[p]咱记得旺达不是说[n]她的戒指掉了来着[n]不就是这个嘛？"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
@@ -8271,49 +8271,49 @@
     "label": "message178",
     "id": "178",
     "text": "店でうってみ[n]高くうれるさかい",
-    "translation": "你拿去店里卖卖看[n]能卖个好价钱呢"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message179",
     "id": "179",
     "text": "店でうってみ[n]高くうれるさかい",
-    "translation": "你拿去店里卖卖看[n]能卖个好价钱呢"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message180",
     "id": "180",
     "text": "店でうってみ[n]高くうれるさかい",
-    "translation": "你拿去店里卖卖看[n]能卖个好价钱呢"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message181",
     "id": "181",
     "text": "店でうってみ[n]高くうれるさかい",
-    "translation": "你拿去店里卖卖看[n]能卖个好价钱呢"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message182",
     "id": "182",
     "text": "店でうってみ[n]高くうれるさかい",
-    "translation": "你拿去店里卖卖看[n]能卖个好价钱呢"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message183",
     "id": "183",
     "text": "店でうってみ[n]高くうれるさかい",
-    "translation": "你拿去店里卖卖看[n]能卖个好价钱呢"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
     "label": "message184",
     "id": "184",
     "text": "店でうってみ[n]高くうれるさかい",
-    "translation": "你拿去店里卖卖看[n]能卖个好价钱呢"
+    "translation": ""
   },
   {
     "file": "fnsi_str.c",
@@ -8936,7 +8936,7 @@
     "label": "message56",
     "id": "56",
     "text": "この前ガセさんに[n]お風呂に入ると気持ちいいわよ[n]って声をかけたの…[p]でも、凄い勢いで逃げちゃった…[p]おかしいわよね",
-    "translation": "之前我跟伽世先生说[n]去泡个澡会很舒服哦～[p]结果他嗖的一下[n]就逃走了…[p]真奇怪呀"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
@@ -8964,7 +8964,7 @@
     "label": "message60",
     "id": "60",
     "text": "ヘイガー博士の事？[p]変な事ばっか言うから[n]みんなに嫌われてるわよ[p]しかも、月の光が消えたのは[n]竜のせいじゃないって言うのよ！[p]そんなはずないわよね～[p]だって、勇者が悪い竜を[n]倒してくれるんでしょ？",
-    "translation": "你是说黑格博士吗？[p]因为他老是说些奇怪的话，[n]大家都不喜欢他呢[p]而且，他居然说月光消失[n]不是因为那条龙！[p]怎么可能会那样嘛～[p]毕竟，勇者会把坏龙[n]打倒给我们看的，对吧？"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
@@ -9013,14 +9013,14 @@
     "label": "message67",
     "id": "67",
     "text": "あれ、鍵がかかってない！",
-    "translation": "咦，怎么门没有上锁！"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
     "label": "message68",
     "id": "68",
     "text": "サンライズパールをひろった！",
-    "translation": "捡到了朝日珍珠！"
+    "translation": ""
   },
   {
     "file": "shop_str.c",
@@ -10196,7 +10196,7 @@
     "label": "message62",
     "id": "62",
     "text": "勇者[y][n]ついにラストダンジョンを発見す[p][L]なんとラスダンの入り口は[n][L]狂人博士シュタインヘイガーの[n][L]実験プラントだった！？[p][L]勇者は現在最後のバトルに向けて[n][L]ＨＰを回復しているもよう",
-    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口，[n][L]竟是疯狂博士施泰因黑格[n][L]的实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战恢复着ＨＰ"
+    "translation": ""
   },
   {
     "file": "cyus_str.c",
@@ -10875,7 +10875,7 @@
     "label": "message93",
     "id": "93",
     "text": "サンライズパールじゃな…",
-    "translation": "这个是朝日珍珠啊…"
+    "translation": ""
   },
   {
     "file": "kin2_cyun_str.c",
@@ -13262,280 +13262,280 @@
     "label": "message00",
     "id": "0",
     "text": "キャッチ！[n]魂は花屋へ急ぐのであった。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message01",
     "id": "1",
     "text": "緊急閉鎖中",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message02",
     "id": "2",
     "text": "すごい！[n]ホンモノのスライムだあ！",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message03",
     "id": "3",
     "text": "ねえスライムくん[n]ボクはいじめたりしないよ。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message04",
     "id": "4",
     "text": "ほんと？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message05",
     "id": "5",
     "text": "ほんとうだよ！[n]ボクはもともとキミのこと[n]かわいいと思ってたんだ。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message06",
     "id": "6",
     "text": "キミに倒されるひとは[n]あんまりいないしね‥[n]あ、これはこっちの話。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message07",
     "id": "7",
     "text": "よかったあ‥[n]あいつのなかまだと[n]おもっちゃった。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message08",
     "id": "8",
     "text": "あついのや　さむいのや[n]しびれたりするのは、[n]もうコリゴリだよう。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message09",
     "id": "9",
     "text": "それじゃ、あんしんして[n]ぷるぷるするね！",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message10",
     "id": "10",
     "text": "ところでスライムくん、[n]そうだんがあるんだけど‥",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message11",
     "id": "11",
     "text": "びっくりみずって、だせない？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message12",
     "id": "12",
     "text": "あれは、[n]びっくりしたときしかでないの",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message13",
     "id": "13",
     "text": "いまもちょっとでちゃった。[n]はずかしい‥",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message14",
     "id": "14",
     "text": "そんなことより[n]あいつがいなけりゃ[n]もうあんしんだあ！",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message15",
     "id": "15",
     "text": "こんやもぷるぷるしてるんだ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message16",
     "id": "16",
     "text": "スライムくん、これちょっとみて",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message17",
     "id": "17",
     "text": "あいつだあ！",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message18",
     "id": "18",
     "text": "びっくり水をＧＥＴ！",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message19",
     "id": "19",
     "text": "ひさしぶりに[n]たっぷりだしちゃったあ！",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message20",
     "id": "20",
     "text": "ごめんね。[n]おどろかせちゃって。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message21",
     "id": "21",
     "text": "もうおどろかないよ。[n]そんなの。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message22",
     "id": "22",
     "text": "（現在工事中）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message23",
     "id": "23",
     "text": "それなあに？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message24",
     "id": "24",
     "text": "‥スラコチャン‥[n]‥‥サア‥‥[n]‥オイデ‥‥オイデ‥",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message25",
     "id": "25",
     "text": "（タチュケテクレテ[n]アリガトウ）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message26",
     "id": "26",
     "text": "（オヤクニ　タテタカチラ？）",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message27",
     "id": "27",
     "text": "‥スラーチャン‥[n]‥‥ダイ‥カツヤク‥[n]ダッタヨ‥",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message28",
     "id": "28",
     "text": "あら、かわいい子だわね‥",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message29",
     "id": "29",
     "text": "食べちゃいましょう。",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message30",
     "id": "30",
     "text": "スイッチ正解",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message31",
     "id": "31",
     "text": "スイッチまちがい",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message32",
     "id": "32",
     "text": "ハープ捕獲",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message33",
     "id": "33",
     "text": "[L]〈スラ子〉ＳＬＡＫＯ[n][L]恥ずかしがり屋な女の子スライム[n][L]人を見るとすぐ逃げる",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message34",
     "id": "34",
     "text": "わん",
-    "translation": "汪"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message35",
     "id": "35",
     "text": "閉鎖中",
-    "translation": "关闭中"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message36",
     "id": "36",
     "text": "閉鎖中",
-    "translation": "关闭中"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message37",
     "id": "37",
     "text": "閉鎖中",
-    "translation": "关闭中"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message38",
     "id": "38",
     "text": "＜レインボウ・ロックス＞[n]へようこそ！",
-    "translation": "欢迎来到[n]＜彩虹岩＞！"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message39",
     "id": "39",
     "text": "●レインボウ・ロックスの由来",
-    "translation": "●彩虹岩的由来"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
@@ -13549,308 +13549,308 @@
     "label": "message41",
     "id": "41",
     "text": "●ハズカシ岩について",
-    "translation": "●关于含羞岩"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message42",
     "id": "42",
     "text": "[L]かつてここは、岩だけの殺風景な場所でした。そこにある日突然、[n][L]大きな虹が現れたのです。",
-    "translation": "[L]这里曾经是一片只有岩石的荒凉之地。直到有一天，一道巨大的彩虹[n][L]突然出现在了这里。"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message43",
     "id": "43",
     "text": "[L]この虹は一年中消える事がありません。その色が岩に焼きついて、[n][L]虹色の岩になったのです。",
-    "translation": "[L]这道彩虹一年四季都不会消失。它的色彩烙印在岩石上，将它们变作[n][L]了彩虹之岩。"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message44",
     "id": "44",
     "text": "[L]この虹の色が焼きついて、岩まで[n][L]虹色になったのです。",
-    "translation": "[L]彩虹的颜色就此烙刻[n][L]连岩石都化作了彩虹色。"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message45",
     "id": "45",
     "text": "[L]このボードに描かれている虹のイラストをご覧ください。７色はこ[n][L]の順番で並んでいます。",
-    "translation": "[L]请看这块告示牌上画的彩虹图案。彩虹的７种颜色就是按照这个顺序[n][L]排列的。"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message46",
     "id": "46",
     "text": "[L]この順番に何か特別な意味がある[n][L]のでしょうか？",
-    "translation": "[L]这个排列顺序[n][L]是否蕴含着什么特别的意义呢？"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message47",
     "id": "47",
     "text": "[L]ハズカシ岩（はずかしいわ）[n][L]この近辺に生息している[n][L]亜鉱性多節足生物の一種。",
-    "translation": "[L]含羞岩[n][L]是栖息在这附近的[n][L]一种亚矿质多足生物。"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message48",
     "id": "48",
     "text": "[L]一見岩に似ていますが、人の気配を長時間感じると、気まずさに耐[n][L]え切れず動きだします。",
-    "translation": "[L]它乍一看和普通岩石没两样，但如果长时间察觉到人类的气息，就会[n][L]因为尴尬害羞而动起来。"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message49",
     "id": "49",
     "text": "[L]夜は寝ているので、動くことはありません。",
-    "translation": "[L]到了夜晚就会陷入睡眠，不再活动。"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message50",
     "id": "50",
     "text": "[L]カサカサ岩が動いて行き止まりに閉じ込められたら、次の日まで出[n][L]れないのでご注意ください。",
-    "translation": "[L]要是被沙沙岩挡住去路困得动弹不得[n][L]就得等到第二天才能出来，还请多加注意。"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message51",
     "id": "51",
     "text": "[L]虹色の岩に囲まれている事から、[n][L]ここはレインボウ・ロックスと[n][L]呼ばれています。",
-    "translation": "[L]这里因被彩虹色的岩石环绕[n][L]故而得名彩虹岩。"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message52",
     "id": "52",
     "text": "●虹について",
-    "translation": "●关于彩虹"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message53",
     "id": "53",
     "text": "●虹について",
-    "translation": "●关于彩虹"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message54",
     "id": "54",
     "text": "●虹について",
-    "translation": "●关于彩虹"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message55",
     "id": "55",
     "text": "[L]私は　考えた　　実は虹こそが[n][L]　　　外宇宙とのリンクポイント[n][L]　なのではないか？",
-    "translation": "[L]我曾这样猜想[n][L]说不定　其实彩虹才是[n][L]连接外太空的节点？"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message56",
     "id": "56",
     "text": "[L]　しかし　違っていた[n][L]　　機械的に　虹を作っても[n][L]ただキレイなだけだった",
-    "translation": "[L]　然而　事实并非如此[n][L]　　就算用机械制造出彩虹[n][L]除了美丽的彩虹外什么也没发生。"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message57",
     "id": "57",
     "text": "[L]　　実験は失敗であった[n][L]　　　　　　　　　[z16]Ｈ",
-    "translation": "[L]　　实验以失败告终[n][L]　　　　　　　　　[z16]Ｈ"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message58",
     "id": "58",
     "text": "　　　[z0][n]フローレンス[z1]ワンダ",
-    "translation": "　　　[z0][n]佛罗伦斯[z1]旺达"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message59",
     "id": "59",
     "text": "おいー[n]おまえー",
-    "translation": "喂ー[n]就是你ー"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message60",
     "id": "60",
     "text": "えこ４ごうじゃないかー[n]なんてことだー",
-    "translation": "这不是四号吗ー[n]真是吓我一跳ー"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message61",
     "id": "61",
     "text": "もりはー[n]いきているんだー[n]きがないてるぞー",
-    "translation": "森林ー[n]可是活着的啊ー[n]它正在哭泣呢ー"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message62",
     "id": "62",
     "text": "そんなー[n]らくがきをしてー[n]きをきずつけてー",
-    "translation": "像这样ー[n]在它身上乱涂乱画ー[n]给树上划出伤痕ー"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message63",
     "id": "63",
     "text": "ちのかよったー[n]にんげんのー[n]することかー",
-    "translation": "是拥有智慧的ー[n]人类ー[n]该干的事吗ー"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message64",
     "id": "64",
     "text": "[n]ええとー",
-    "translation": "[n]那个ー"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message65",
     "id": "65",
     "text": "このあとのー[n]いましめのせりふをー[n]わすれたー",
-    "translation": "之后那个ー[n]要背的抗议词ー[n]我给忘了ー"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message66",
     "id": "66",
     "text": "にいちゃんとー[n]ねえちゃんにー[n]どなられるー",
-    "translation": "回去要被哥哥ー[n]还有姐姐ー[n]骂了ー"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message67",
     "id": "67",
     "text": "[n]かえるー",
-    "translation": "[n]我走了ー"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message68",
     "id": "68",
     "text": "[n]（オラぁ　ちがうかんな）[p][n]（ドキョウ　すわってっからよ）[p][n]（ちっともハズかしくねえぞ）[p][n]（そんじゃな）",
-    "translation": "[n]（喂，我和它们可不一样）[p][n]（我可不害怕）[p][n]（我才不会害羞的）[p][n]（就这样，别打扰了）"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message69",
     "id": "69",
     "text": "[n]（エラいもんみたなあ）[p][n]（したぎをかぶるなんてな‥）[p][n]（さすがにうごいちまったわ）",
-    "translation": "[n]（真是长见识了）[p][n]（居然碰上个内裤套头上的家伙）[p][n]（实在太尴尬，还是挪个位子吧）"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message70",
     "id": "70",
     "text": "[n]レインボウ・ジェネレーター[n]起動確認",
-    "translation": "[n]彩虹发生器[n]启动完毕"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message71",
     "id": "71",
     "text": "[n]射界オールクリアー",
-    "translation": "[n]射界无遮挡"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message72",
     "id": "72",
     "text": "[n]射角計算終了",
-    "translation": "[n]射角计算完毕"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message73",
     "id": "73",
     "text": "レインボウ・エレメント[n]射霧カウントダウン",
-    "translation": "彩虹元素喷雾[n]喷射倒计时"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message74",
     "id": "74",
     "text": "[n]９",
-    "translation": "[n]９"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message75",
     "id": "75",
     "text": "[n]８",
-    "translation": "[n]８"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message76",
     "id": "76",
     "text": "[n]７",
-    "translation": "[n]７"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message77",
     "id": "77",
     "text": "[n]６",
-    "translation": "[n]６"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message78",
     "id": "78",
     "text": "[n]５",
-    "translation": "[n]５"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message79",
     "id": "79",
     "text": "[n]４",
-    "translation": "[n]４"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message80",
     "id": "80",
     "text": "[n]３",
-    "translation": "[n]３"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message81",
     "id": "81",
     "text": "[n]２",
-    "translation": "[n]２"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message82",
     "id": "82",
     "text": "[n]１",
-    "translation": "[n]１"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message83",
     "id": "83",
     "text": "[n]０",
-    "translation": "[n]０"
+    "translation": ""
   },
   {
     "file": "s01_str_field.c",
     "label": "message84",
     "id": "84",
     "text": "[n]（メモがある‥）[p][L]黄色い箱の後ろ！[n][L]宝物欲しいでショ？[n]　　　　　　　ビーハヴは大海賊",
-    "translation": "[n]（有张纸条……）[p][L]接着找黄色箱子的后面！[n][L]你想要宝藏对吧？[n]　　　　　　　大海盗比哈夫"
+    "translation": ""
   },
   {
     "file": "s02_str_field.c",
@@ -14025,56 +14025,56 @@
     "label": "message24",
     "id": "24",
     "text": "[n]（ふうむ‥　なになに‥？）[p][L]ラブパラソルからひたすら南。[n][L]つきあたったら岩の陰ネ。[n]　　　　　　　　大海賊ビーハヴ",
-    "translation": "[n]（嗯‥ 这是什么‥？）[p][L]从刻字的树下出发一直朝南走。[n][L]走到头，就看看岩石的背面。[n]　　　　　　　　大海盗比哈夫"
+    "translation": ""
   },
   {
     "file": "s02_str_field.c",
     "label": "message25",
     "id": "25",
     "text": "[n]（なにかあるぞ！）",
-    "translation": "[n]（有什么东西！）"
+    "translation": ""
   },
   {
     "file": "s02_str_field.c",
     "label": "message26",
     "id": "26",
     "text": "[n]（メモがある‥）[p][L]楽しかったぞ小僧。[n][L]お前の勇気と知恵に[n][L]心から賛辞を呈する。[p][L]またいつか[n][L]どこかで出会う日を[n][L]楽しみにしているよ。[p][L]７つの海は俺の海だ。[n][L]お前の海は見つかったかい？[n][L]　　　　　　　　大海賊ビーハヴ",
-    "translation": "[n]（有一张纸条‥）[p][L]小子，看你的冒险让人愉快。[n][L]我打心底里[n][L]赞赏你的勇气与智慧。[p][L]期待某天[n][L]在某处[n][L]与你再会吧。[p][L]普天七海皆是我的地盘。[n][L]你找到属于自己的那片海了吗？[n][L]　　　　　　　　大海盗比哈夫"
+    "translation": ""
   },
   {
     "file": "s02_str_field.c",
     "label": "message27",
     "id": "27",
     "text": "わん",
-    "translation": "汪"
+    "translation": ""
   },
   {
     "file": "s02_str_field.c",
     "label": "message28",
     "id": "28",
     "text": "[n]～つれづれ新聞　号外！～",
-    "translation": "[n]～闲趣新闻　号外！～"
+    "translation": ""
   },
   {
     "file": "s02_str_field.c",
     "label": "message29",
     "id": "29",
     "text": "たずね人[n]勇者[y][p][L]竜の城へ向かっていると[n][L]思われていた勇者は消息不明。[p][L]勇者を探せ[n][L]勇者を探せ[n][L]勇者を探せ",
-    "translation": "寻人启事[n]勇者[y][p][L]本应前往龙之城的勇者，[n][L]如今下落不明。[p][L]请寻找勇者[n][L]请寻找勇者[n][L]请寻找勇者"
+    "translation": ""
   },
   {
     "file": "s02_str_field.c",
     "label": "message30",
     "id": "30",
     "text": "勇者[y][n]ついにラストダンジョンを発見す[p][L]なんとラスダンの入り口は[n][L]狂人博士シュタインヘイガーの[n][L]実験プラントだった！？[p][L]勇者は現在最後のバトルに向けて[n][L]ＨＰを回復しているもよう",
-    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口，[n][L]竟是疯狂博士施泰因黑格[n][L]的实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战恢复着ＨＰ"
+    "translation": ""
   },
   {
     "file": "s02_str_field.c",
     "label": "message31",
     "id": "31",
     "text": "ワタシはオシベ‥[n]‥この花粉をぷんぷんして[n]やってくれ‥",
-    "translation": "我是雄蕊‥[n]‥快来尽情吮吸[n]我的花粉吧‥"
+    "translation": ""
   },
   {
     "file": "s04_str_field.c",
@@ -14088,7 +14088,7 @@
     "label": "message01",
     "id": "1",
     "text": "（何も見つからなかった）",
-    "translation": "（已经找不到什么了）"
+    "translation": ""
   },
   {
     "file": "s02_str.c",
@@ -14473,7 +14473,7 @@
     "label": "message51",
     "id": "51",
     "text": "勇者[y][n]ついにラストダンジョンを発見す[p][L]なんとラスダンの入り口は[n][L]狂人博士シュタインヘイガーの[n][L]実験プラントだった！？[p][L]勇者は現在最後のバトルに向けて[n][L]ＨＰを回復しているもよう",
-    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口，[n][L]竟是疯狂博士施泰因黑格[n][L]的实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战恢复着ＨＰ"
+    "translation": ""
   },
   {
     "file": "fld2_str.c",
@@ -16426,7 +16426,7 @@
     "label": "message141",
     "id": "141",
     "text": "勇者[y][n]ついにラストダンジョンを発見す[p][L]なんとラスダンの入り口は[n][L]狂人博士シュタインヘイガーの[n][L]実験プラントだった！？[p][L]勇者は現在最後のバトルに向けて[n][L]ＨＰを回復しているもよう",
-    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口，[n][L]竟是疯狂博士施泰因黑格[n][L]的实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战恢复着ＨＰ"
+    "translation": ""
   },
   {
     "file": "toum_gako_str.c",
@@ -19317,14 +19317,14 @@
     "label": "message00",
     "id": "0",
     "text": "ほらフレッドが寝坊してる…[n]毎日これなんですよ",
-    "translation": "你看，弗雷德又睡过头了…[n]他每天都是这样"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message01",
     "id": "1",
     "text": "王様から女王様の話しは聞きました？",
-    "translation": "你从国王那里听说女王的事了吗？"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
@@ -19345,168 +19345,168 @@
     "label": "message04",
     "id": "4",
     "text": "そうですか。あなたにも会わせたいくらい素晴らしい方でした",
-    "translation": "这样啊。她真的非常出色[n]真想让你也见见她"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message05",
     "id": "5",
     "text": "亡くなってしまったのが残念で…",
-    "translation": "去世了真是遗憾…"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message06",
     "id": "6",
     "text": "女王様が亡くなったことを忘れるために、口に出さないのでしょう",
-    "translation": "他是为了忘记女王去世的事，才绝口不提的吧"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message07",
     "id": "7",
     "text": "今日はもう寝るだけだよ",
-    "translation": "怎么今天一整天都在睡哦"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message08",
     "id": "8",
     "text": "今日はもう寝るだけだよ",
-    "translation": "怎么今天一整天都在睡哦"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message09",
     "id": "9",
     "text": "えっ、何処に行ってたかって？[n]べつに・・・",
-    "translation": "诶？问我刚才去哪了？[n]没什么…"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message10",
     "id": "10",
     "text": "いつもフレッドを怒っている手前[n]寝坊はできません[n]おやすみなさい",
-    "translation": "我天天都在训斥弗雷德[n]搞得自己都不敢睡过头了[n]那么晚安"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message11",
     "id": "11",
     "text": "わたしはこれからワンダの店です[n]超常連なので[n]行かないと怒られるんですよ",
-    "translation": "我现在要去旺达的店[n]我可是超级老主顾[n]不去的话会被她骂的"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message12",
     "id": "12",
     "text": "これフレッド！[n]勤務時間だぞ[n]起きろ！！",
-    "translation": "喂，弗雷德！[n]执勤时间到了！[n]快起来！！"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message13",
     "id": "13",
     "text": "うわっ！[n]また寝坊した！！",
-    "translation": "哇啊！[n]我又睡过头了！！"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message14",
     "id": "14",
     "text": "別れた女房との間に[n]息子がいるんです[p]そのぼうずと約束したんです[n]よく飛ぶ飛行機作ってやるって…",
-    "translation": "我和离了婚的妻子之间[n]有个儿子[p]我和那孩子约好了[n]说要给他做个很会飞的飞机…"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message15",
     "id": "15",
     "text": "そうだ！[n]毎週、太陽の日は[n]テラスで飛行機飛ばしてます[p]よければ[n]見に来てくださいよ",
-    "translation": "对了！[n]每周的太阳之日[n]我都在露台上放飞机[p]要是有兴趣的话[n]请来看看吧"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message16",
     "id": "16",
     "text": "すー・・・、すー・・・",
-    "translation": "呼・・・、呼・・・"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message17",
     "id": "17",
     "text": "ぐぉーぐぉー",
-    "translation": "咕噜…咕噜…"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message18",
     "id": "18",
     "text": "・・・",
-    "translation": "・・・"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message19",
     "id": "19",
     "text": "ＡＰＤ転送エラー",
-    "translation": "ＡＰＤ传输错误"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message20",
     "id": "20",
     "text": "ＡＰＤ開放エラー",
-    "translation": "ＡＰＤ打开失败"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message21",
     "id": "21",
     "text": "うわっ！",
-    "translation": "呜哇！"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message22",
     "id": "22",
     "text": "・・・[p]さてと・・・",
-    "translation": "・・・[p]好了・・・"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message23",
     "id": "23",
     "text": "ん？、何か聞こえたような・・・",
-    "translation": "嗯？好像听到了什么・・・"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message24",
     "id": "24",
     "text": "なに、これ？",
-    "translation": "这是什么？"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message25",
     "id": "25",
     "text": "もう寝てるのか[n]フレッドのやつ・・・",
-    "translation": "已经睡了吗[n]弗雷德这家伙・・・"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message26",
     "id": "26",
     "text": "ルルルルルル～♪[n]アッラ～♪  アッラ～♪",
-    "translation": "噜噜噜噜噜～♪[n]阿拉～♪ 阿拉～♪"
+    "translation": ""
   },
   {
     "file": "hei_str.c",
     "label": "message27",
     "id": "27",
     "text": "やっと息子との約束が[n]果たせました・・・",
-    "translation": "终于能履行[n]和儿子的约定了・・・"
+    "translation": ""
   },
   {
     "file": "hor2_str.c",
@@ -22103,112 +22103,112 @@
     "label": "message19",
     "id": "19",
     "text": "あっ[m]さん。[n]すいません[n]みっともないとこ見せちゃって",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message20",
     "id": "20",
     "text": "[n][n]毎晩、精がでますね",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message21",
     "id": "21",
     "text": "[n][n]す、すいません…[p][n][n]起こしてしまいましたか？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message22",
     "id": "22",
     "text": "[n][n]いいえ。それより、[p][n][n]あなたの歌を聴いて[p][n][n]勇気が湧いてきました[p][n][n]みなに聴かせてあげたいわ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message23",
     "id": "23",
     "text": "[n][n]とんでもないです。[p][n][n]私なんかまだまだ…",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message24",
     "id": "24",
     "text": "[n][n]それでは練習して[p][n][n]いつの日か必ず。[p][n][n]約束ですよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message25",
     "id": "25",
     "text": "[n][n]はい",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message26",
     "id": "26",
     "text": "という訳です",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message27",
     "id": "27",
     "text": "それで？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message28",
     "id": "28",
     "text": "ふーん",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message29",
     "id": "29",
     "text": "あれ以来[n]１日も欠かさず練習に励みました",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message30",
     "id": "30",
     "text": "そして今では[n]ある程度[n]納得いくまでになりました",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message31",
     "id": "31",
     "text": "早くみんなに[n]聞いて欲しいんですが",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message32",
     "id": "32",
     "text": "今となっては…[p]どのみちそんな勇気もないですしね…",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message33",
     "id": "33",
     "text": "あの、ちゃんと聞いてます？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message34",
     "id": "34",
     "text": "これは女王の王冠！[p]そうだ。歌わないと！[p][m]さん[n]土曜の夜[n]もう一度ここに来て下さい。[p]なんだか勇気が湧いてきました",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
@@ -22222,7 +22222,7 @@
     "label": "message36",
     "id": "36",
     "text": "これから歌の練習なんです。[p]ママ～[n]ルルルルルル～♪",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
@@ -22236,63 +22236,63 @@
     "label": "message38",
     "id": "38",
     "text": "でもね、ボクは歌の練習をしないといけないんです",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message39",
     "id": "39",
     "text": "なぜなら、約束があるから・・・",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message40",
     "id": "40",
     "text": "どんな約束か知りたいですか？",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message41",
     "id": "41",
     "text": "知りたい",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message42",
     "id": "42",
     "text": "知りたくない",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message43",
     "id": "43",
     "text": "それじゃおしえましょう",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message44",
     "id": "44",
     "text": "そんなこと言わずに聞いて下さいよ",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message45",
     "id": "45",
     "text": "実は・・・",
-    "translation": "废案"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
     "label": "message46",
     "id": "46",
     "text": "………",
-    "translation": "………"
+    "translation": ""
   },
   {
     "file": "s10_str_kai.c",
@@ -22789,7 +22789,7 @@
     "label": "message32",
     "id": "32",
     "text": "………あっ！[p]眠ってしまった",
-    "translation": "………啊！[p]刚刚又睡过去了"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
@@ -22971,7 +22971,7 @@
     "label": "message58",
     "id": "58",
     "text": "ヘイガー博士か？[p]ちょと、前の話だが[n]何やら訳の分からぬ事を[n]口走りはじめてな[p]空の天井が[n]落ちるとか落ちないとか‥[p]結局それ以来[n]町に出てこなくなった",
-    "translation": "黑格博士吗？[p]说起来，之前[n]他开始说些莫名其妙的话[p]说什么天上的天花板[n]要掉下来之类的‥[p]结果打那以后[n]就不来镇上了"
+    "translation": ""
   },
   {
     "file": "slou_str_kai.c",
@@ -24049,7 +24049,7 @@
     "label": "message29",
     "id": "29",
     "text": "勇者[y][n]ついにラストダンジョンを発見す[p][L]なんとラスダンの入り口は[n][L]狂人博士シュタインヘイガーの[n][L]実験プラントだった！？[p][L]勇者は現在最後のバトルに向けて[n][L]ＨＰを回復しているもよう",
-    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口，[n][L]竟是疯狂博士施泰因黑格[n][L]的实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战恢复着ＨＰ"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
@@ -24644,7 +24644,7 @@
     "label": "message84",
     "id": "84",
     "text": "勇者[y][n]ついにラストダンジョンを発見す[p][L]なんとラスダンの入り口は[n][L]狂人博士シュタインヘイガーの[n][L]実験プラントだった！？[p][L]勇者は現在最後のバトルに向けて[n][L]ＨＰを回復しているもよう",
-    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口，[n][L]竟是疯狂博士施泰因黑格[n][L]的实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战恢复着ＨＰ"
+    "translation": ""
   },
   {
     "file": "kaze_str.c",
@@ -24707,7 +24707,7 @@
     "label": "message07",
     "id": "7",
     "text": "サンライズパールじゃな…",
-    "translation": "这个是朝日珍珠啊…"
+    "translation": ""
   },
   {
     "file": "kin1_str.c",
@@ -24749,7 +24749,7 @@
     "label": "message13",
     "id": "13",
     "text": "…ほほう、[n]サンライズパールじゃな[p]じゃが、なんでおまえが[n]その指輪をもっとるんじゃ？",
-    "translation": "…嚯嚯[n]这不是朝日珍珠吗[p]不过，为什么这个戒指[n]现在在你的手里呢？"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
@@ -25407,7 +25407,7 @@
     "label": "message93",
     "id": "93",
     "text": "サンライズパールじゃな…",
-    "translation": "这个是朝日珍珠啊…"
+    "translation": ""
   },
   {
     "file": "kin2_str.c",
@@ -25470,7 +25470,7 @@
     "label": "message102",
     "id": "102",
     "text": "…ほほう、[n]サンライズパールじゃな[p]じゃが、なんでおまえが[n]その指輪をもっとるんじゃ？",
-    "translation": "…嚯嚯[n]这不是朝日珍珠吗[p]不过，为什么这个戒指[n]现在在你的手里呢？"
+    "translation": ""
   },
   {
     "file": "kin3_str.c",
@@ -26198,7 +26198,7 @@
     "label": "message93",
     "id": "93",
     "text": "サンライズパールじゃな…",
-    "translation": "这个是朝日珍珠啊…"
+    "translation": ""
   },
   {
     "file": "kin6_str.c",
@@ -27297,7 +27297,7 @@
     "label": "message63",
     "id": "63",
     "text": "勇者[y][n]ついにラストダンジョンを発見す[p][L]なんとラスダンの入り口は[n][L]狂人博士シュタインヘイガーの[n][L]実験プラントだった！？[p][L]勇者は現在最後のバトルに向けて[n][L]ＨＰを回復しているもよう",
-    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口，[n][L]竟是疯狂博士施泰因黑格[n][L]的实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战恢复着ＨＰ"
+    "translation": ""
   },
   {
     "file": "mds_str.c",
@@ -27759,7 +27759,7 @@
     "label": "message12",
     "id": "12",
     "text": "‥‥お[p]来たな？[p]大臣には悟られて[n]おらんじゃろうな？[p]あいつの耳にはいると、[n]金のむだづかいと言って[n]何でも反対するからのぉ‥[p]‥実は、おりいって[n]頼みたい事があるんじゃが[n]聞いてくれるかの？[p]わしの世直し計画[n]「月まで飛んでけプロジェクト」[n]を手伝ってくれんか？[p]実はわし、大臣のやっとる事では[n]な～んも解決せんと思っとるんよ[p]そこでヘイガー博士と共に[n]月面調査船を開発中なんじゃ[p]それが彼と最近[n]ぷっつり連絡が[n]途絶えてしまってな‥[p]いったいぜんたい[n]どうしたものやら‥[p]もし手伝う気があるなら[n]この手紙をヘイガー博士に[n]届けて欲しいんじゃ[p]博士の研究所は[n]トロピカルフィールドに[n]あるぞい[p]頭に百科事典詰まったような[n]姿をしとるから[n]見ればすぐわかるぞい",
-    "translation": "‥‥噢[p]你来了啊？[p]没被大臣察觉到吧？[p]要是传到他耳朵里，[n]他准会说是浪费钱[n]无脑的反对老夫‥[p]‥其实，老夫有件私事[n]想拜托你[n]愿意听听吗？[p]能帮帮老夫的救世计划[n]「飞向月球大计划」吗？[p]其实老夫觉得，大臣做的那些事[n]根本啥都解决不了[p]所以老夫正和黑格博士一起[n]开发月面调查船呢[p]可是最近和他[n]突然断了联系‥[p]到底[n]是怎么回事呢‥[p]如果你愿意帮忙的话[n]希望你能把这封信[n]送给黑格博士。[p]博士的研究所就在[n]热带原野[p]他长得就像[n]脑袋里塞满了百科全书似的[n]你一看就知道了"
+    "translation": "‥‥噢[p]你来了啊？[p]没被大臣察觉到吧？[p]要是传到他耳朵里，[n]他准会说是浪费钱[n]无脑的反对老夫‥[p]‥其实，老夫有件私事[n]想拜托你[n]愿意听听吗？[p]能帮帮老夫的救世计划[n]「飞向月球大计划」吗？[p]其实老夫觉得，大臣做的那些事[n]根本啥都解决不了[p]所以老夫正和海格博士一起[n]开发月面调查船呢[p]可是最近和他[n]突然断了联系‥[p]到底[n]是怎么回事呢‥[p]如果你愿意帮忙的话[n]希望你能把这封信[n]送给海格博士。[p]博士的研究所就在[n]热带平原[p]他长得就像[n]脑袋里塞满了百科全书似的[n]你一看就知道了"
   },
   {
     "file": "ou_str.c",
@@ -27787,7 +27787,7 @@
     "label": "message16",
     "id": "16",
     "text": "ヘイガー博士を助けて月探査の[n]ロケットを作るでチュピピ",
-    "translation": "帮助黑格博士[n]制造月面探查火箭吧啾哔哔"
+    "translation": "帮助海格博士[n]制造月面探查火箭吧啾哔哔"
   },
   {
     "file": "ou_str.c",
@@ -27822,7 +27822,7 @@
     "label": "message21",
     "id": "21",
     "text": "もし手伝う気があるなら[n]その手紙をヘイガー博士に[n]届けて欲しいんじゃ[p]博士の研究所は[n]トロピカルフィールドに[n]あるぞい",
-    "translation": "如果你愿意帮忙的话[n]希望你能把那封信[n]送给黑格博士[p]博士的研究所就在[n]热带原野"
+    "translation": "如果你愿意帮忙的话[n]希望你能把那封信[n]送给黑加博士[p]博士的研究所就在[n]热带平原"
   },
   {
     "file": "que_str.c",
@@ -29782,7 +29782,7 @@
     "label": "message00",
     "id": "0",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
@@ -29845,28 +29845,28 @@
     "label": "message09",
     "id": "9",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message10",
     "id": "10",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message11",
     "id": "11",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message12",
     "id": "12",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
@@ -29978,21 +29978,21 @@
     "label": "message28",
     "id": "28",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message29",
     "id": "29",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message30",
     "id": "30",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
@@ -30041,21 +30041,21 @@
     "label": "message37",
     "id": "37",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message38",
     "id": "38",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message39",
     "id": "39",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
@@ -30104,21 +30104,21 @@
     "label": "message46",
     "id": "46",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message47",
     "id": "47",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
     "label": "message48",
     "id": "48",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "chou_str.c",
@@ -30216,7 +30216,7 @@
     "label": "message00",
     "id": "0",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
@@ -30237,7 +30237,7 @@
     "label": "message03",
     "id": "3",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
@@ -30265,7 +30265,7 @@
     "label": "message07",
     "id": "7",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
@@ -30286,21 +30286,21 @@
     "label": "message10",
     "id": "10",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message11",
     "id": "11",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message12",
     "id": "12",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
@@ -30349,21 +30349,21 @@
     "label": "message19",
     "id": "19",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message20",
     "id": "20",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message21",
     "id": "21",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
@@ -30412,21 +30412,21 @@
     "label": "message28",
     "id": "28",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message29",
     "id": "29",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message30",
     "id": "30",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
@@ -30496,21 +30496,21 @@
     "label": "message40",
     "id": "40",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message41",
     "id": "41",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
     "label": "message42",
     "id": "42",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "clin_str.c",
@@ -30594,7 +30594,7 @@
     "label": "message00",
     "id": "0",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "club_str.c",
@@ -30629,7 +30629,7 @@
     "label": "message05",
     "id": "5",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "club_str.c",
@@ -30741,7 +30741,7 @@
     "label": "message21",
     "id": "21",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "club_str.c",
@@ -30902,21 +30902,21 @@
     "label": "message44",
     "id": "44",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message45",
     "id": "45",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message46",
     "id": "46",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "club_str.c",
@@ -30965,21 +30965,21 @@
     "label": "message53",
     "id": "53",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message54",
     "id": "54",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message55",
     "id": "55",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "club_str.c",
@@ -31028,21 +31028,21 @@
     "label": "message62",
     "id": "62",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message63",
     "id": "63",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "club_str.c",
     "label": "message64",
     "id": "64",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "club_str.c",
@@ -31280,7 +31280,7 @@
     "label": "message00",
     "id": "0",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
@@ -31301,7 +31301,7 @@
     "label": "message03",
     "id": "3",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
@@ -31329,7 +31329,7 @@
     "label": "message07",
     "id": "7",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
@@ -31378,7 +31378,7 @@
     "label": "message14",
     "id": "14",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
@@ -31399,21 +31399,21 @@
     "label": "message17",
     "id": "17",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message18",
     "id": "18",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message19",
     "id": "19",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
@@ -31462,21 +31462,21 @@
     "label": "message26",
     "id": "26",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message27",
     "id": "27",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message28",
     "id": "28",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
@@ -31525,21 +31525,21 @@
     "label": "message35",
     "id": "35",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message36",
     "id": "36",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message37",
     "id": "37",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
@@ -31588,21 +31588,21 @@
     "label": "message44",
     "id": "44",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message45",
     "id": "45",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
     "label": "message46",
     "id": "46",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ent_str.c",
@@ -31707,7 +31707,7 @@
     "label": "message00",
     "id": "0",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "lady_str.c",
@@ -32162,21 +32162,21 @@
     "label": "message00",
     "id": "0",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message01",
     "id": "1",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message02",
     "id": "2",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
@@ -32225,21 +32225,21 @@
     "label": "message09",
     "id": "9",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message10",
     "id": "10",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message11",
     "id": "11",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
@@ -32288,21 +32288,21 @@
     "label": "message18",
     "id": "18",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message19",
     "id": "19",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message20",
     "id": "20",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
@@ -32351,21 +32351,21 @@
     "label": "message27",
     "id": "27",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message28",
     "id": "28",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
     "label": "message29",
     "id": "29",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "ree_str.c",
@@ -32561,7 +32561,7 @@
     "label": "message00",
     "id": "0",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
@@ -32659,21 +32659,21 @@
     "label": "message14",
     "id": "14",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message15",
     "id": "15",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message16",
     "id": "16",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
@@ -32722,21 +32722,21 @@
     "label": "message23",
     "id": "23",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message24",
     "id": "24",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message25",
     "id": "25",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
@@ -32785,21 +32785,21 @@
     "label": "message32",
     "id": "32",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message33",
     "id": "33",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
     "label": "message34",
     "id": "34",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "robi_str.c",
@@ -33114,7 +33114,7 @@
     "label": "message24",
     "id": "24",
     "text": "……この世界のどこかに[n]司法書を盗んだ[n]犯人がいるのです",
-    "translation": "…偷走司法书的犯人[n]肯定就藏在[n]这个世界的某个角落"
+    "translation": "…藏着偷走司法书的犯人[n]肯定就藏在[n]这个世界的某个角落"
   },
   {
     "file": "tera_str.c",
@@ -33324,7 +33324,7 @@
     "label": "message54",
     "id": "54",
     "text": "応援に来てくれたのか[n]ありがたい…[p]前より飛ぶようになったぞ[n]もう少しなのだ",
-    "translation": "是来给我加油的吗[n]真是太谢谢了…[p]现在已经比之前飞得更好了[n]就差一点点了"
+    "translation": "是来给我加油的吗[n]真是感激…[p]现在已经比之前飞得更好了[n]就差一点点了"
   },
   {
     "file": "tera_str.c",
@@ -33338,14 +33338,14 @@
     "label": "message56",
     "id": "56",
     "text": "しかし[n]なかなかうまく飛ばんのだ[n]応援頼むぞ",
-    "translation": "可是[n]怎么都飞不太好啊[n]真是麻烦你还陪着我了"
+    "translation": "可是[n]怎么都飞不太好啊[n]真是辛苦你的帮助了"
   },
   {
     "file": "tera_str.c",
     "label": "message57",
     "id": "57",
     "text": "もう少し…　もう少し…[n]引き続き応援を頼むぞ",
-    "translation": "就差一点…　就差一点…[n]拜托了，继续给我加点油吧"
+    "translation": "就差一点…　就差一点…[n]拜托了，继续帮下忙吧"
   },
   {
     "file": "tera_str.c",
@@ -33366,7 +33366,7 @@
     "label": "message60",
     "id": "60",
     "text": "ありがとう[p]途中で投げ出さずに済んだのも[n]君が応援してくれたからだぞ",
-    "translation": "谢谢你[p]我没有半途而废[n]也多亏了你的加油啊"
+    "translation": "谢谢你[p]我没有半途而废[n]也多亏了你的支持啊"
   },
   {
     "file": "tera_str.c",
@@ -33548,7 +33548,7 @@
     "label": "message24",
     "id": "24",
     "text": "……この世界のどこかに[n]司法書を盗んだ[n]犯人がいるのです",
-    "translation": "…偷走司法书的犯人[n]肯定就藏在[n]这个世界的某个角落"
+    "translation": "…藏着偷走司法书的犯人[n]肯定就藏在[n]这个世界的某个角落"
   },
   {
     "file": "tera2_str.c",
@@ -33758,7 +33758,7 @@
     "label": "message54",
     "id": "54",
     "text": "応援に来てくれたのか[n]ありがたい…[p]前より飛ぶようになったぞ[n]もう少しなのだ",
-    "translation": "是来给我加油的吗[n]真是太谢谢了…[p]现在已经比之前飞得更好了[n]就差一点点了"
+    "translation": "是来给我加油的吗[n]真是感激…[p]现在已经比之前飞得更好了[n]就差一点点了"
   },
   {
     "file": "tera2_str.c",
@@ -33772,14 +33772,14 @@
     "label": "message56",
     "id": "56",
     "text": "しかし[n]なかなかうまく飛ばんのだ[n]応援頼むぞ",
-    "translation": "可是[n]怎么都飞不太好啊[n]真是麻烦你还陪着我了"
+    "translation": "可是[n]怎么都飞不太好啊[n]真是辛苦你的帮助了"
   },
   {
     "file": "tera2_str.c",
     "label": "message57",
     "id": "57",
     "text": "もう少し…　もう少し…[n]引き続き応援を頼むぞ",
-    "translation": "就差一点…　就差一点…[n]拜托了，继续给我加点油吧"
+    "translation": "就差一点…　就差一点…[n]拜托了，继续帮下忙吧"
   },
   {
     "file": "tera2_str.c",
@@ -33800,7 +33800,7 @@
     "label": "message60",
     "id": "60",
     "text": "ありがとう[p]途中で投げ出さずに済んだのも[n]君が応援してくれたからだぞ",
-    "translation": "谢谢你[p]我没有半途而废[n]也多亏了你的加油啊"
+    "translation": "谢谢你[p]我没有半途而废[n]也多亏了你的支持啊"
   },
   {
     "file": "tera2_str.c",
@@ -35151,7 +35151,7 @@
     "label": "message45",
     "id": "45",
     "text": "勇者[y][n]ついにラストダンジョンを発見す[p][L]なんとラスダンの入り口は[n][L]狂人博士シュタインヘイガーの[n][L]実験プラントだった！？[p][L]勇者は現在最後のバトルに向けて[n][L]ＨＰを回復しているもよう",
-    "translation": "勇者[y][n]终于发现了最终迷宫[p][L]没想到最终迷宫的入口，[n][L]竟是疯狂博士施泰因黑格[n][L]的实验工厂！？[p][L]据悉，勇者目前正为准备[n][L]最终决战恢复着ＨＰ"
+    "translation": ""
   },
   {
     "file": "toum_str.c",
@@ -37076,7 +37076,7 @@
     "label": "message35",
     "id": "35",
     "text": "………あっ！[p]眠ってしまった",
-    "translation": "………啊！[p]刚刚又睡过去了"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
@@ -37251,7 +37251,7 @@
     "label": "message60",
     "id": "60",
     "text": "ヘイガー博士か？[p]ちょと、前の話だが[n]何やら訳の分からぬ事を[n]口走りはじめてな[p]空の天井が[n]落ちるとか落ちないとか‥[p]結局それ以来[n]町に出てこなくなった",
-    "translation": "黑格博士吗？[p]说起来，之前[n]他开始说些莫名其妙的话[p]说什么天上的天花板[n]要掉下来之类的‥[p]结果打那以后[n]就不来镇上了"
+    "translation": ""
   },
   {
     "file": "slou_turo_str.c",
@@ -37811,7 +37811,7 @@
     "label": "message00",
     "id": "0",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
@@ -37895,7 +37895,7 @@
     "label": "message12",
     "id": "12",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
@@ -38014,7 +38014,7 @@
     "label": "message29",
     "id": "29",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "un1_str.c",
@@ -38266,7 +38266,7 @@
     "label": "message00",
     "id": "0",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
@@ -38385,7 +38385,7 @@
     "label": "message17",
     "id": "17",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "un2_str.c",
@@ -38448,7 +38448,7 @@
     "label": "message00",
     "id": "0",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
@@ -38574,7 +38574,7 @@
     "label": "message18",
     "id": "18",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "un3_str.c",
@@ -38784,7 +38784,7 @@
     "label": "message00",
     "id": "0",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "us_str.c",
@@ -38875,7 +38875,7 @@
     "label": "message13",
     "id": "13",
     "text": "勇者のブロマイド",
-    "translation": "勇者的闪卡"
+    "translation": ""
   },
   {
     "file": "us_str.c",
@@ -39022,14 +39022,14 @@
     "label": "message00",
     "id": "0",
     "text": "[n]バリバリ島",
-    "translation": "[n]巴里巴里岛"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message01",
     "id": "1",
     "text": "[n]お城",
-    "translation": "[n]城堡"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
@@ -39043,168 +39043,168 @@
     "label": "message03",
     "id": "3",
     "text": "[n]城下町",
-    "translation": "[n]城镇"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message04",
     "id": "4",
     "text": "[n]レインボウ・ロックス",
-    "translation": "[n]彩虹岩"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message05",
     "id": "5",
     "text": "[n]レインボウ・ロックス",
-    "translation": "[n]彩虹岩"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message06",
     "id": "6",
     "text": "[n][m]の家",
-    "translation": "[n][m]的家"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message07",
     "id": "7",
     "text": "[n]タオの隠れ家",
-    "translation": "[n]多奥的藏身小窝"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message08",
     "id": "8",
     "text": "[n]風車庵",
-    "translation": "[n]风车庵"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message09",
     "id": "9",
     "text": "[n]トロピカルフィールド",
-    "translation": "热带原野"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message10",
     "id": "10",
     "text": "[n]アメリカンハウス",
-    "translation": "[n]美国之屋"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message11",
     "id": "11",
     "text": "[n]玉屋",
-    "translation": "[n]玉屋"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message12",
     "id": "12",
     "text": "[n]おっさんの洞窟",
-    "translation": "[n]大叔的洞窟"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message13",
     "id": "13",
     "text": "[n]ホーンテッドハウス",
-    "translation": "[n]幽灵住宅"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message14",
     "id": "14",
     "text": "[n]キノコの森",
-    "translation": "[n]蘑菇森林"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message15",
     "id": "15",
     "text": "[n]キノコの森",
-    "translation": "[n]蘑菇森林"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message16",
     "id": "16",
     "text": "[n]キノコの森",
-    "translation": "[n]蘑菇森林"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message17",
     "id": "17",
     "text": "[n]アダーの家",
-    "translation": "[n]阿达的家"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message18",
     "id": "18",
     "text": "[n]風の谷",
-    "translation": "[n]风之谷"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message19",
     "id": "19",
     "text": "[n]黄昏キャニオン",
-    "translation": "[n]黄昏峡谷"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message20",
     "id": "20",
     "text": "[n]こもれびロード",
-    "translation": "[n]林荫小径"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message21",
     "id": "21",
     "text": "[n]ヤマネコ軒",
-    "translation": "[n]山猫轩"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message22",
     "id": "22",
     "text": "[n]貝クジラの入り江",
-    "translation": "[n]贝鲸湾"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message23",
     "id": "23",
     "text": "[n]テクノポリス",
-    "translation": "[n]铁克诺都市"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message24",
     "id": "24",
     "text": "[n]ヘイガー博士の研究所",
-    "translation": "[n]黑格博士的研究所"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message25",
     "id": "25",
     "text": "[n]バーン堂",
-    "translation": "[n]巴恩唱片店"
+    "translation": ""
   },
   {
     "file": "wa_str.c",
     "label": "message26",
     "id": "26",
     "text": "ニッカの家",
-    "translation": "尼卡的家"
+    "translation": ""
   },
   {
     "file": "ana_yume_str.c",
@@ -40296,7 +40296,7 @@
     "label": "item_name",
     "id": "14",
     "text": "タオの石板",
-    "translation": "多奥的石板"
+    "translation": ""
   },
   {
     "file": "itemdata.c",
@@ -40401,7 +40401,7 @@
     "label": "item_name",
     "id": "29",
     "text": "サンライズパール",
-    "translation": "朝日珍珠"
+    "translation": ""
   },
   {
     "file": "itemdata.c",
@@ -40569,7 +40569,7 @@
     "label": "item_name",
     "id": "53",
     "text": "白羽の矢",
-    "translation": "白羽之矢"
+    "translation": ""
   },
   {
     "file": "itemdata.c",
@@ -40618,7 +40618,7 @@
     "label": "item_name",
     "id": "60",
     "text": "翻訳フラワー",
-    "translation": "花朵翻译器"
+    "translation": ""
   },
   {
     "file": "itemdata.c",
@@ -40646,14 +40646,14 @@
     "label": "item_name",
     "id": "64",
     "text": "虫眼鏡",
-    "translation": "放大镜"
+    "translation": ""
   },
   {
     "file": "itemdata.c",
     "label": "item_name",
     "id": "65",
     "text": "クロロホルム",
-    "translation": "氯仿"
+    "translation": ""
   },
   {
     "file": "itemdata.c",
