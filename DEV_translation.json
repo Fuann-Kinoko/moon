@@ -35270,413 +35270,413 @@
     "label": "message00",
     "id": "0",
     "text": "ようこそ[n][m]…",
-    "translation": "欢迎你[n][m]…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message01",
     "id": "1",
     "text": "ようこそ[n][m]…",
-    "translation": "欢迎你[n][m]…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message02",
     "id": "2",
     "text": "ここは透明の少年[n][m]が訪れる[n]夢の終わり",
-    "translation": "这里是透明少年[n][m]抵达的[n]梦之终点"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message03",
     "id": "3",
     "text": "そして…",
-    "translation": "同时也是…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message04",
     "id": "4",
     "text": "勇者[y]の[n]ラストダンジョン[p]竜の城",
-    "translation": "勇者[y]的[n]最终迷宫[p]龙之城"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message05",
     "id": "5",
     "text": "助けてくれ[n][m][p]もうすぐ勇者が[n]私を殺しに来る",
-    "translation": "救救我[n][m][p]勇者很快就要[n]来杀我了"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message06",
     "id": "6",
     "text": "助けてください[n][m][p]もうすぐ奇盤に[n]埋め尽くされてしまう…",
-    "translation": "请救救我[n][m][p]我很快就要被奇盘[n]彻底掩埋了…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message07",
     "id": "7",
     "text": "奇盤に記された[n]二人の[m]の物語…",
-    "translation": "奇盘上记载的[n]两位[m]的故事…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message08",
     "id": "8",
     "text": "どちらの物語が[n]本当の結末を迎えるのでしょう？",
-    "translation": "哪一个故事才能[n]迎来真正的结局呢？"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message09",
     "id": "9",
     "text": "[y]が[n]竜を退治する未来？",
-    "translation": "是[y]击败[n]巨龙的未来？"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message10",
     "id": "10",
     "text": "それとも[n][m]が[n]扉を開ける未来？",
-    "translation": "还是[n][m]开启[n]大门的未来？"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message11",
     "id": "11",
     "text": "　　未来は誰が決めるのか？　　[n]　　　　　　　　　　[p]　それは、おまえのラブしだい　",
-    "translation": "　　　　未来由谁决定？　　　　[n]　　　　　　　　　　[p]　　　答案，就取决于你的爱　　"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message12",
     "id": "12",
     "text": "…さあ、[m]よ[n]月の荒野へお行きなさい",
-    "translation": "…来吧，[m][n]前往月球的荒野吧"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message13",
     "id": "13",
     "text": "奇盤の山に埋まって[n]今は開かぬ光の扉…",
-    "translation": "那如今被奇盘山掩埋[n]紧闭的光之门…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message14",
     "id": "14",
     "text": "宇宙を越えるほどのラブを[n]集めてきたのなら[n]おまえの力で扉が開くはず",
-    "translation": "如果你已集齐了[n]足以跨越宇宙的爱意[n]那它就一定能被你的力量打开"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message15",
     "id": "15",
     "text": "おまえのラブで[n]扉を開けておくれ…",
-    "translation": "用你的爱[n]打开大门吧…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message16",
     "id": "16",
     "text": "…そして[p]月の輝きを[n]取り戻しておくれ",
-    "translation": "…然后[p]为月球[n]重拾往日的光辉"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message17",
     "id": "17",
     "text": "　　なぜだ？　　",
-    "translation": "　　为什么？　　"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message18",
     "id": "18",
     "text": "なぜでしょう？",
-    "translation": "究竟是为什么？"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message19",
     "id": "19",
     "text": "扉はびくともしなかった…",
-    "translation": "大门竟然纹丝不动…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message20",
     "id": "20",
     "text": "[m]のラブでは[n]扉が開かないということ？",
-    "translation": "难道[m]的爱[n]还不足以打开大门吗？"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message21",
     "id": "21",
     "text": "…[m]のラブは[n]未熟すぎた",
-    "translation": "…[m]的爱[n]太过稚嫩"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message22",
     "id": "22",
     "text": "…まだ扉を開けるには[n]早すぎたのだ",
-    "translation": "…现在打开大门[n]还为时过早"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message23",
     "id": "23",
     "text": "扉は開かなかった…",
-    "translation": "大门没有打开…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message24",
     "id": "24",
     "text": "扉は開かなかった…",
-    "translation": "大门没有打开…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message25",
     "id": "25",
     "text": "…これも奇盤に記された[n]運命なのだろうか？",
-    "translation": "…这也是奇盘上[n]早已注定的命运吗？"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message26",
     "id": "26",
     "text": "助けてくれ[n][m]…[p]もうすぐ勇者が[n]私を殺しにくる！",
-    "translation": "救救我[n][m]…[p]勇者很快就要[n]来杀我了！"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message27",
     "id": "27",
     "text": "こういう事だったのですね…",
-    "translation": "原来是这么回事啊…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message28",
     "id": "28",
     "text": "こういう事だったのか…",
-    "translation": "原来是这样…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message29",
     "id": "29",
     "text": "透明の少年の物語が終わる時",
-    "translation": "当透明少年的故事落幕之时"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message30",
     "id": "30",
     "text": "勇者の物語も結末を[n]迎えるということか",
-    "translation": "勇者的故事也会[n]迎来结局吗"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message31",
     "id": "31",
     "text": "私達が奇盤に記される[n]未来を読み取り",
-    "translation": "就连我们解读奇盘上[n]记载的未来"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message32",
     "id": "32",
     "text": "透明の少年に[n]助けを求めるという[n]行動さえも",
-    "translation": "向透明少年[n]求救这件事"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message33",
     "id": "33",
     "text": "すでに決まった道を[n]たどっているに[n]すぎなかったということ！？",
-    "translation": "也只是在沿着[n]命中注定的道路[n]继续而已吗！？"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message34",
     "id": "34",
     "text": "遅すぎた…",
-    "translation": "太迟了…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message35",
     "id": "35",
     "text": "遅すぎました…",
-    "translation": "已经太迟了…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message36",
     "id": "36",
     "text": "なぜ、どの奇盤にも私の運命が[n]記されていなかったのか…",
-    "translation": "为什么，没有任何一块奇盘[n]记载着我的命运…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message37",
     "id": "37",
     "text": "　　…それが今　　[p]　　わかったというのに…　　",
-    "translation": "　　…而我现在　　[p]　　　才明白这一点…　　　　"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message38",
     "id": "38",
     "text": "御主人様～[n]勇者の足音が[n]聞こえてきましたよ～",
-    "translation": "主人～[n]能听到[n]勇者的脚步声了～"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message39",
     "id": "39",
     "text": "あァァァァァァァァァァァァァァ",
-    "translation": "啊ーー啊啊啊啊啊啊啊啊啊"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message40",
     "id": "40",
     "text": "おまえのラブで[n]扉を開けておくれ…",
-    "translation": "用你的爱[n]打开大门吧…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message41",
     "id": "41",
     "text": "[m]…[n]　　　　　",
-    "translation": "[m]…[n]　　　　　"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message42",
     "id": "42",
     "text": "[e]…[n]　　　　　",
-    "translation": "[e]…[n]　　　　　"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message43",
     "id": "43",
     "text": "　　　…これが　　　[n]勇者と竜の物語の結末",
-    "translation": "　　　…这就是　　　[n]勇者与巨龙故事的结局"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message44",
     "id": "44",
     "text": "…ああ、これで全ての物語が[n]終わったというのか…",
-    "translation": "…啊啊，这样一来所有的故事[n]都结束了吗…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message45",
     "id": "45",
     "text": "…いいえ、奇盤に記された[n]もう一人の[m]の[n]物語はまだ終わっていない",
-    "translation": "…不，奇盘上记载的[n]另一位[m]的[n]故事还未结束"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message46",
     "id": "46",
     "text": "…もし、おまえが[n]レベルではあらわせないほどの[n]ラブをもっているのなら…",
-    "translation": "…若是你拥有[n]超越等级所能承载的[n]极致的爱…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message47",
     "id": "47",
     "text": "…奇盤に記された内容さえ[n]変えてしまう事ができるの[n]ではないでしょうか…",
-    "translation": "…或许就连奇盘上[n]记载的内容[n]也能改变…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message48",
     "id": "48",
     "text": "忘れないでください…[n][m]…",
-    "translation": "请不要忘记…[n][m]…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message49",
     "id": "49",
     "text": "…もう一度おまえの目の前に[n]扉が現れた時…",
-    "translation": "…当大门再次[n]出现在你眼前时…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message50",
     "id": "50",
     "text": "…おまえ自身のラブで[n]扉をあけるという事を‥",
-    "translation": "…一定要用你自己的爱[n]去开启它…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message51",
     "id": "51",
     "text": "扉を開けて…",
-    "translation": "打开大门…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message52",
     "id": "52",
     "text": "扉を開けてくれ…",
-    "translation": "请打开大门…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message53",
     "id": "53",
     "text": "扉を開けて[n][m]…",
-    "translation": "打开大门吧[n][m]…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message54",
     "id": "54",
     "text": "あああ",
-    "translation": "啊啊啊"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message55",
     "id": "55",
     "text": "　　タタリでございます～　　[p]御主人様を[n]助けてください[n][m]～",
-    "translation": "　　　　我叫塔塔利～　　　　[p]请救救主人吧[n][m]～"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message56",
     "id": "56",
     "text": "[m]さ～ん[n]私が扉の前まで[n]ご案内いたします～[p]こちらへどうぞ～",
-    "translation": "[m]君～[n]我来带你[n]前往大门前吧～[p]这边请～"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message57",
     "id": "57",
     "text": "残念でございますよ[n][m]～[p]あなたが扉を[n]ひらけないばかりに[p]未来がやばい方向へ[n]流れて行くのでございますよ～[p]これからいったいどうなる[n]というの～！？[p]ほらほらほら～[n]勇者[y]の足音が[n]聞こえてきましたよ～",
-    "translation": "真遗憾[n][m]～[p]因为你没能[n]打开大门[p]未来正在朝着[n]危险的方向发展～[p]接下来到底会变成[n]什么样呢～！？[p]你听你听你听～[n]勇者[y]的脚步声[n]越来越近啦～"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message58",
     "id": "58",
     "text": "さようなら[n][m]～",
-    "translation": "再见了[n][m]～"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
@@ -35690,14 +35690,14 @@
     "label": "message60",
     "id": "60",
     "text": "扉をあけておくれ[n][m]…",
-    "translation": "请为我打开大门[n][m]…"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message61",
     "id": "61",
     "text": "よくここまで来てくれた",
-    "translation": "你能走到这里真不容易"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
@@ -35711,28 +35711,28 @@
     "label": "message63",
     "id": "63",
     "text": "[m]は～ん",
-    "translation": "[m]大人～"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message64",
     "id": "64",
     "text": "勇者や！勇者が来たで！[n][p]最大レベルでやって来たで～[p]やばすぎるで～！",
-    "translation": "是勇者！勇者来啦！[n][p]还是满级过来的呀～[p]这下糟透啦～！"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message65",
     "id": "65",
     "text": "さいなら[n][m]はん",
-    "translation": "再见啦[n][m]大人"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
     "label": "message66",
     "id": "66",
     "text": "ゲームなんかやめて[n]早く寝なさい！！",
-    "translation": "别玩游戏了[n]快点去睡觉！！"
+    "translation": ""
   },
   {
     "file": "mncn_str.c",
@@ -35753,7 +35753,7 @@
     "label": "message01",
     "id": "1",
     "text": "あなたが来るのを[n]みんなで待っていましたよ～[p]宇宙を飛び越えるほどのラブを[n]集める事ができたのですね～[p]つまり、あなたのラブレベルが[p]《[e]》を[n]越えているという事～！？[p]すばらしい～！！[p]さあさあ[n]御主人様がお待ちかねで[n]ございます～[p]月の城へいらっしゃいませ～",
-    "translation": "大家一直都在等你呢～[p]竟然能汇聚起[n]足以跨越宇宙的爱意～[p]也就是说，你的爱之等级[p]已经超越了[n]《[e]》呀～！？[p]太厉害了～！！[p]快快快[n]城堡的主人[n]已经恭候多时啦～[p]欢迎来到月之城～"
+    "translation": "大家一直都在等你呢～[p]竟然能汇聚起[n]足以跨越宇宙的爱意～[p]也就是说，你的爱之等级[p]已经超越了《[e]》呀～！？[p]太厉害了～！！[p]快快快[n]城堡的主人[n]已经恭候多时啦～[p]欢迎来到月之城～"
   },
   {
     "file": "rock_str.c",
@@ -35858,105 +35858,105 @@
     "label": "message00",
     "id": "0",
     "text": "ＤＡＴＡ[n]【ワンダのイキザマ】[p][L]酒場のおかみさん。昼は眠り、夜[n][L]に目をさます。酒場の外に出る事[n][L]は絶対にない。",
-    "translation": "ＤＡＴＡ[n]【旺达的生活】[p][L]酒馆的老板娘。白天睡觉，夜晚[n][L]苏醒。绝对不会踏出酒馆半步。"
+    "translation": ""
   },
   {
     "file": "tobi_str.c",
     "label": "message01",
     "id": "1",
     "text": "ＤＡＴＡ[n]【ベイカーのイキザマ】[p][L]毎夜、新しいパン人間を焼く。翌[n][L]朝、昨日の自分を店にならべる。[p][L]…毎週山びこの日に[n][L]鍵をかけ忘れる。",
-    "translation": "ＤＡＴＡ[n]【贝卡的生活】[p][L]每夜都会新烤出的面包人。次日清[n][L]晨，会将昨天的自己陈列在店内。[p][L]…每周山响日都会忘记锁门。"
+    "translation": ""
   },
   {
     "file": "tobi_str.c",
     "label": "message02",
     "id": "2",
     "text": "ＤＡＴＡ[n]【フローラのイキザマ】[p][L]花屋を営む。花を愛する優しい心[n][L]を持つ。ワンダの酒場の屋根裏部[n][L]屋に住む。",
-    "translation": "ＤＡＴＡ[n]【芙萝拉的生活】[p][L]经营着花店。拥有热爱花朵的温柔[n][L]内心。居住在旺达酒馆的阁楼里。"
+    "translation": ""
   },
   {
     "file": "tobi_str.c",
     "label": "message03",
     "id": "3",
     "text": "ＤＡＴＡ[n]【大臣のイキザマ】[p][L]毎日イライラしながら生活し、奇[n][L]盤に記された「勇者の物語」を実[n][L]行するために存在する。",
-    "translation": "ＤＡＴＡ[n]【大臣的生活】[p][L]每天都在烦躁中生活，活着的目标[n][L]就是实现奇石盘上所记载的「勇者[n][L]传说」。"
+    "translation": ""
   },
   {
     "file": "tobi_str.c",
     "label": "message04",
     "id": "4",
     "text": "ＤＡＴＡ[n]【王様のイキザマ】[p][L]毎朝鳥に餌をやるノンビリキング[n][L]大臣には秘密でヘイガー博士と協[n][L]力しロケットの開発をすすめる。",
-    "translation": "ＤＡＴＡ[n]【国王的生活】[p][L]每天清晨喂鸟的悠哉国王，背地里[n][L]却瞒着大臣秘密与黑格博士合作，[n][L]推进着火箭的研发工作。"
+    "translation": ""
   },
   {
     "file": "tobi_str.c",
     "label": "message05",
     "id": "5",
     "text": "ＤＡＴＡ[n]【フローレンスのイキザマ】[p][L]ゴールデンマッシュを食べて月へ[n][L]訪れる。その後地上に帰り、奇盤[n][L]を[m]に渡す。",
-    "translation": "ＤＡＴＡ[n]【佛罗伦斯的生活】[p][L]食用黄金蘑菇后来到了月球。之后[n][L]返回了地面，在经历一些事情后，[n][L]将奇石盘交给了[m]。"
+    "translation": ""
   },
   {
     "file": "tobi_str.c",
     "label": "message06",
     "id": "6",
     "text": "ついに扉を開けて[n]くれるのですね[n][m]～[p]ここに散らばる[n]奇盤の予言によれば…[p]扉を開く事ができるのは[n]ラブに満ちた透明の少年[n][m]だけなのですよ～[p]そして、この扉が開く時…[n]月はふたたび輝きを[n]取り戻すという話でございます～[p]さあさあ、扉の前に[n]おたちくださいませ～",
-    "translation": "[m][n]你终于决定[n]要打开门了么～[p]根据散落在[n]此处的奇石盘预言…[p]唯有满怀爱意的透明少年[n][m][n]才能开启这扇大门～[p]而且，当这扇门开启之时…[n]月球将会再次[n]重拾往日的光辉～[p]来来来[n]请站到大门前吧～"
+    "translation": ""
   },
   {
     "file": "tobi_str.c",
     "label": "message07",
     "id": "7",
     "text": "…それでは[n]扉を開けてくださ～い[n][m]～",
-    "translation": "…那么现在[n]就请开启大门吧[n][m]～"
+    "translation": ""
   },
   {
     "file": "tobi_str.c",
     "label": "message08",
     "id": "8",
     "text": "がんばれ[n][m]さ～ん",
-    "translation": "加油呀[n][m]君～"
+    "translation": ""
   },
   {
     "file": "tobi_str.c",
     "label": "message09",
     "id": "9",
     "text": "フレ～フレ～[n][m]",
-    "translation": "Ｇｏ～Ｇｏ～[n][m]"
+    "translation": ""
   },
   {
     "file": "tobi_str.c",
     "label": "message10",
     "id": "10",
     "text": "あれ？",
-    "translation": "咦？"
+    "translation": ""
   },
   {
     "file": "tobi_str.c",
     "label": "message11",
     "id": "11",
     "text": "あれれ～",
-    "translation": "诶诶～"
+    "translation": ""
   },
   {
     "file": "tobi_str.c",
     "label": "message12",
     "id": "12",
     "text": "どうしたというの～！？",
-    "translation": "这是怎么回事呀～！？"
+    "translation": ""
   },
   {
     "file": "tobi_str.c",
     "label": "message13",
     "id": "13",
     "text": "もしかして[n]扉が開かないというの～！？",
-    "translation": "难道说[n]大门打不开吗～！？"
+    "translation": ""
   },
   {
     "file": "tobi_str.c",
     "label": "message14",
     "id": "14",
     "text": "あわわわわわわわわわわ[p]御主人様～[n]大変でございます～[p][m]が[n]扉を開けません～[p]これはちょっと[n]まずい話でございますよ～",
-    "translation": "哎呀呀呀呀呀呀呀呀呀呀[p]主人～[n]大事不好啦～[p][m][n]打不开大门呀～[p]这下如何是好啊～"
+    "translation": ""
   },
   {
     "file": "kai_turo_str.c",
